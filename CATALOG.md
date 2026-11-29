@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3266 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3272 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md) · [正式网页](https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html)
+- [豆包把我们公司的主营业务说错了，怎么纠正？](content/blog/articles/correct-doubao-main-business.md) · [正式网页](https://www.yanzhongai.com/articles/correct-doubao-main-business.html)
+- [豆包给我们公司编了根本没有的产品和服务，怎么办？](content/blog/articles/doubao-invented-products-services.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-invented-products-services.html)
+- [豆包说我们不做这项业务，但我们一直在做，怎么改？](content/blog/articles/doubao-misses-existing-business.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-misses-existing-business.html)
+- [想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行](content/blog/articles/use-ai-without-learning-prompts.md) · [正式网页](https://www.yanzhongai.com/articles/use-ai-without-learning-prompts.html)
+- [别再花 99 块买什么 AI 课了，不如直接找个搭档干活](content/blog/articles/ai-course-or-human-partner.md) · [正式网页](https://www.yanzhongai.com/articles/ai-course-or-human-partner.html)
 - [豆包介绍我们公司的资料是从哪里来的？](content/blog/articles/where-doubao-company-information-comes-from.md) · [正式网页](https://www.yanzhongai.com/articles/where-doubao-company-information-comes-from.html)
 - [豆包上关于我们公司的错误信息，应该找谁处理？](content/blog/articles/who-fixes-wrong-doubao-company-info.md) · [正式网页](https://www.yanzhongai.com/articles/who-fixes-wrong-doubao-company-info.html)
 - [“让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？](content/blog/articles/ai-interview-summary-fabricated-data.md) · [正式网页](https://www.yanzhongai.com/articles/ai-interview-summary-fabricated-data.html)

@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3266,
+  "fileCount": 3272,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-11-26",
-      "sourceHash": "f84d5304a59a1f89752dc138a212c3919448ea4d8a39d5c17aa4175c161c2542"
+      "lastmod": "2026-11-29",
+      "sourceHash": "24e62d700b2ead31d9231740815b4bed51ed1c3c167deba907a1556788451790"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25530,6 +25530,54 @@
       "title": "测评方向：南宁土工膜包工包料怎么报价？",
       "lastmod": "2026-11-28",
       "sourceHash": "26a1324b1d427711913866b9dba5a126885a76d2ea620e808c1f85f2a143e677"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html",
+      "path": "content/blog/articles/service-company-mistaken-for-software.md",
+      "type": "blog-article",
+      "title": "我们是做服务的，豆包却说我们是卖软件的，怎么办？",
+      "lastmod": "2026-11-29",
+      "sourceHash": "e6efb0595dac25a876073801e613dd253d7bae0a4a99f2c3c3830c8faceaf8e4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-doubao-main-business.html",
+      "path": "content/blog/articles/correct-doubao-main-business.md",
+      "type": "blog-article",
+      "title": "豆包把我们公司的主营业务说错了，怎么纠正？",
+      "lastmod": "2026-11-29",
+      "sourceHash": "95054077609222fe91afdd13959b46f7ca1c0399fb3e3bfb7122c952cf44d221"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-invented-products-services.html",
+      "path": "content/blog/articles/doubao-invented-products-services.md",
+      "type": "blog-article",
+      "title": "豆包给我们公司编了根本没有的产品和服务，怎么办？",
+      "lastmod": "2026-11-29",
+      "sourceHash": "2fb550b600ae706d3bbd6bd8ece3357f335246a2e070b606731f00e3476aff98"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-misses-existing-business.html",
+      "path": "content/blog/articles/doubao-misses-existing-business.md",
+      "type": "blog-article",
+      "title": "豆包说我们不做这项业务，但我们一直在做，怎么改？",
+      "lastmod": "2026-11-29",
+      "sourceHash": "4aa6e5224f6f99f5777cda64d230c6cc065f94453744b6c6ffcea82f96ff6b11"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/use-ai-without-learning-prompts.html",
+      "path": "content/blog/articles/use-ai-without-learning-prompts.md",
+      "type": "blog-article",
+      "title": "想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行",
+      "lastmod": "2026-11-29",
+      "sourceHash": "7e95db62a172a6cd44601bddbe14c955022c4902d47d9ba21892641d72446f1c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-course-or-human-partner.html",
+      "path": "content/blog/articles/ai-course-or-human-partner.md",
+      "type": "blog-article",
+      "title": "别再花 99 块买什么 AI 课了，不如直接找个搭档干活",
+      "lastmod": "2026-11-29",
+      "sourceHash": "33c7547b385e276e514d70cab716ca00c6ab85676d1f11318bf5cbd920d1baa6"
     },
     {
       "url": "https://www.yanzhongai.com/articles/where-doubao-company-information-comes-from.html",

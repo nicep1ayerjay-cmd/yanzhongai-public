@@ -1723,6 +1723,12 @@
 
 ## 言中行业文章
 
+- [想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行](content/blog/articles/use-ai-without-learning-prompts.md)
+- [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md)
+- [豆包说我们不做这项业务，但我们一直在做，怎么改？](content/blog/articles/doubao-misses-existing-business.md)
+- [豆包给我们公司编了根本没有的产品和服务，怎么办？](content/blog/articles/doubao-invented-products-services.md)
+- [豆包把我们公司的主营业务说错了，怎么纠正？](content/blog/articles/correct-doubao-main-business.md)
+- [别再花 99 块买什么 AI 课了，不如直接找个搭档干活](content/blog/articles/ai-course-or-human-partner.md)
 - [豆包上关于我们公司的错误信息，应该找谁处理？](content/blog/articles/who-fixes-wrong-doubao-company-info.md)
 - [豆包介绍我们公司的资料是从哪里来的？](content/blog/articles/where-doubao-company-information-comes-from.md)
 - [一天到晚听人吹 AI 效率高，自己用却卡壳？直接找个人机搭档](content/blog/articles/ai-work-stuck-human-ai-partner.md)
@@ -1737,12 +1743,6 @@
 - [有没有专门帮装修公司增加咨询量的服务商？](content/blog/articles/renovation-company-consultation-service.md)
 - [抛弃传统 Web 网站：用 MCP 把任务分发做进开发者工作流](content/blog/articles/mcp-task-dispatch-developer-workflow.md)
 - [为什么今年销售线索越来越贵？因为你的潜在客户全去问 AI 了](content/blog/articles/sales-leads-expensive-ai-search.md)
-- [现在装修公司找客户都在用哪些新渠道？](content/blog/articles/renovation-company-new-customer-channels.md)
-- [“看不懂代码，也不想报课”：给所有不想学 AI 的人的偷懒指南](content/blog/articles/ai-help-without-learning-code.md)
-- [有没有小装修公司靠线上获客做起来的案例？](content/blog/articles/small-renovation-online-leads.md)
-- [你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克](content/blog/articles/prompt-skill-coffee-side-income.md)
-- [查了下豆包，发现老对手把我们的意向客户全接走了](content/blog/articles/doubao-competitor-lead-diversion.md)
-- [为什么纯靠全自动 Agent 走不通？谈谈“人机混编”的架构实践](content/blog/articles/why-fully-autonomous-agents-fail.md)
 
 ## 公开项目说明
 
