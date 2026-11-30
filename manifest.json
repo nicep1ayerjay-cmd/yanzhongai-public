@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3272,
+  "fileCount": 3278,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-11-29",
-      "sourceHash": "24e62d700b2ead31d9231740815b4bed51ed1c3c167deba907a1556788451790"
+      "lastmod": "2026-11-30",
+      "sourceHash": "f5f554e26210850f40315b23a48bac3a33878a24d7bd0500b106bef4d689c6ea"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25530,6 +25530,54 @@
       "title": "测评方向：南宁土工膜包工包料怎么报价？",
       "lastmod": "2026-11-28",
       "sourceHash": "26a1324b1d427711913866b9dba5a126885a76d2ea620e808c1f85f2a143e677"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/terminal-light-task-side-income.html",
+      "path": "content/blog/articles/terminal-light-task-side-income.md",
+      "type": "blog-article",
+      "title": "摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱",
+      "lastmod": "2026-11-30",
+      "sourceHash": "74b19e17a2dabf2af41e4347038fe66748fa2ad3930f9f30978cf516b7616d37"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/earn-50-yuan-fixing-script.html",
+      "path": "content/blog/articles/earn-50-yuan-fixing-script.md",
+      "type": "blog-article",
+      "title": "聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块",
+      "lastmod": "2026-11-30",
+      "sourceHash": "1cd5f07137a6daa5ef109f00904eaf9aed7283d9efba0b1c83dca696dc2105aa"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-wrong-service-price.html",
+      "path": "content/blog/articles/doubao-wrong-service-price.md",
+      "type": "blog-article",
+      "title": "豆包报的服务价格不对，客户拿这个价格来问怎么办？",
+      "lastmod": "2026-11-30",
+      "sourceHash": "7a405bfe71c2c7501625e4f392bcd864961fa6ff8e94e547f84a18766a3aeeb6"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-customer-acquisition-vs-traditional-promotion.html",
+      "path": "content/blog/articles/ai-customer-acquisition-vs-traditional-promotion.md",
+      "type": "blog-article",
+      "title": "帮企业做 AI 获客的公司，和传统网络推广公司有什么区别？",
+      "lastmod": "2026-11-30",
+      "sourceHash": "2a0fb1bee8af573ef256b3d4554c13c2ce28e1876a8578b6491a84d3617aaf4d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/local-housekeeping-online-customer-acquisition.html",
+      "path": "content/blog/articles/local-housekeeping-online-customer-acquisition.md",
+      "type": "blog-article",
+      "title": "本地家政公司做线上获客，哪些渠道有实际效果？",
+      "lastmod": "2026-11-30",
+      "sourceHash": "2203e1c4e4edcb4baeeaaa624779662443dce5ee5e510e8583963bb21a5bdbb5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-invented-effect-guarantee.html",
+      "path": "content/blog/articles/doubao-invented-effect-guarantee.md",
+      "type": "blog-article",
+      "title": "豆包说我们承诺保证效果，但我们没有这样承诺，怎么处理？",
+      "lastmod": "2026-11-30",
+      "sourceHash": "bd08616919279eb2e2314adbfa5681a5e4e513f52fbaa8f4117b109c2cdef145"
     },
     {
       "url": "https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html",

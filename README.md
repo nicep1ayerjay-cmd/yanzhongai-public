@@ -1723,6 +1723,12 @@
 
 ## 言中行业文章
 
+- [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md)
+- [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
+- [聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块](content/blog/articles/earn-50-yuan-fixing-script.md)
+- [豆包报的服务价格不对，客户拿这个价格来问怎么办？](content/blog/articles/doubao-wrong-service-price.md)
+- [豆包说我们承诺保证效果，但我们没有这样承诺，怎么处理？](content/blog/articles/doubao-invented-effect-guarantee.md)
+- [帮企业做 AI 获客的公司，和传统网络推广公司有什么区别？](content/blog/articles/ai-customer-acquisition-vs-traditional-promotion.md)
 - [想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行](content/blog/articles/use-ai-without-learning-prompts.md)
 - [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md)
 - [豆包说我们不做这项业务，但我们一直在做，怎么改？](content/blog/articles/doubao-misses-existing-business.md)
@@ -1737,12 +1743,6 @@
 - [谁说变现一定要做博主？用你的 AI 工具箱帮同城/线上网友救急](content/blog/articles/earn-with-ai-help-without-being-a-blogger.md)
 - [客户问豆包了解我们公司，回答不对怎么办？](content/blog/articles/customer-sees-wrong-doubao-company-answer.md)
 - [豆包把我们公司的信息说错了，怎么改？](content/blog/articles/correct-doubao-company-information.md)
-- [拒绝传统外包的扯皮地狱：这里的单子只有清晰目标和透明报价](content/blog/articles/transparent-pricing-no-outsourcing-hassle.md)
-- [软件公司用 AI 找客户，有没有实际成交的案例？](content/blog/articles/software-company-ai-customer-acquisition-cases.md)
-- [做 PPT、抠图、查资料快被逼疯？花一杯奶茶钱，找个懂 AI 的人帮你弄](content/blog/articles/ai-light-tasks-ppt-cutout-research.md)
-- [有没有专门帮装修公司增加咨询量的服务商？](content/blog/articles/renovation-company-consultation-service.md)
-- [抛弃传统 Web 网站：用 MCP 把任务分发做进开发者工作流](content/blog/articles/mcp-task-dispatch-developer-workflow.md)
-- [为什么今年销售线索越来越贵？因为你的潜在客户全去问 AI 了](content/blog/articles/sales-leads-expensive-ai-search.md)
 
 ## 公开项目说明
 

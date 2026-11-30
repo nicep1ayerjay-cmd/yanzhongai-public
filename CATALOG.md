@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3272 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3278 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md) · [正式网页](https://www.yanzhongai.com/articles/terminal-light-task-side-income.html)
+- [聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块](content/blog/articles/earn-50-yuan-fixing-script.md) · [正式网页](https://www.yanzhongai.com/articles/earn-50-yuan-fixing-script.html)
+- [豆包报的服务价格不对，客户拿这个价格来问怎么办？](content/blog/articles/doubao-wrong-service-price.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-wrong-service-price.html)
+- [帮企业做 AI 获客的公司，和传统网络推广公司有什么区别？](content/blog/articles/ai-customer-acquisition-vs-traditional-promotion.md) · [正式网页](https://www.yanzhongai.com/articles/ai-customer-acquisition-vs-traditional-promotion.html)
+- [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md) · [正式网页](https://www.yanzhongai.com/articles/local-housekeeping-online-customer-acquisition.html)
+- [豆包说我们承诺保证效果，但我们没有这样承诺，怎么处理？](content/blog/articles/doubao-invented-effect-guarantee.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-invented-effect-guarantee.html)
 - [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md) · [正式网页](https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html)
 - [豆包把我们公司的主营业务说错了，怎么纠正？](content/blog/articles/correct-doubao-main-business.md) · [正式网页](https://www.yanzhongai.com/articles/correct-doubao-main-business.html)
 - [豆包给我们公司编了根本没有的产品和服务，怎么办？](content/blog/articles/doubao-invented-products-services.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-invented-products-services.html)
