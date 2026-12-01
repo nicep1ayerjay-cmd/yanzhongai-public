@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3278 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3284 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/update-old-company-address-in-doubao.html)
+- [做企业服务的公司，除了转介绍，同行还靠什么拿客户？](content/blog/articles/b2b-service-acquisition-beyond-referrals.md) · [正式网页](https://www.yanzhongai.com/articles/b2b-service-acquisition-beyond-referrals.html)
+- [公司已经改名了，豆包为什么还显示以前的名字？](content/blog/articles/doubao-shows-old-company-name.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-shows-old-company-name.html)
+- [AI 给了 80 分的半成品，剩下的 20 分谁来帮你打通？](content/blog/articles/ai-output-last-twenty-percent.md) · [正式网页](https://www.yanzhongai.com/articles/ai-output-last-twenty-percent.html)
+- [财税公司有没有不用电话销售也能获客的成功案例？](content/blog/articles/tax-firm-acquisition-without-cold-calls.md) · [正式网页](https://www.yanzhongai.com/articles/tax-firm-acquisition-without-cold-calls.html)
+- [调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼](content/blog/articles/industry-expert-fixes-ai-prompts.md) · [正式网页](https://www.yanzhongai.com/articles/industry-expert-fixes-ai-prompts.html)
 - [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md) · [正式网页](https://www.yanzhongai.com/articles/terminal-light-task-side-income.html)
 - [聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块](content/blog/articles/earn-50-yuan-fixing-script.md) · [正式网页](https://www.yanzhongai.com/articles/earn-50-yuan-fixing-script.html)
 - [豆包报的服务价格不对，客户拿这个价格来问怎么办？](content/blog/articles/doubao-wrong-service-price.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-wrong-service-price.html)

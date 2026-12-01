@@ -1723,6 +1723,12 @@
 
 ## 言中行业文章
 
+- [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md)
+- [财税公司有没有不用电话销售也能获客的成功案例？](content/blog/articles/tax-firm-acquisition-without-cold-calls.md)
+- [调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼](content/blog/articles/industry-expert-fixes-ai-prompts.md)
+- [公司已经改名了，豆包为什么还显示以前的名字？](content/blog/articles/doubao-shows-old-company-name.md)
+- [做企业服务的公司，除了转介绍，同行还靠什么拿客户？](content/blog/articles/b2b-service-acquisition-beyond-referrals.md)
+- [AI 给了 80 分的半成品，剩下的 20 分谁来帮你打通？](content/blog/articles/ai-output-last-twenty-percent.md)
 - [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md)
 - [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
 - [聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块](content/blog/articles/earn-50-yuan-fixing-script.md)
@@ -1737,12 +1743,6 @@
 - [别再花 99 块买什么 AI 课了，不如直接找个搭档干活](content/blog/articles/ai-course-or-human-partner.md)
 - [豆包上关于我们公司的错误信息，应该找谁处理？](content/blog/articles/who-fixes-wrong-doubao-company-info.md)
 - [豆包介绍我们公司的资料是从哪里来的？](content/blog/articles/where-doubao-company-information-comes-from.md)
-- [一天到晚听人吹 AI 效率高，自己用却卡壳？直接找个人机搭档](content/blog/articles/ai-work-stuck-human-ai-partner.md)
-- [“让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？](content/blog/articles/ai-interview-summary-fabricated-data.md)
-- [AI 写的代码偏偏差最后 5% 跑不通？别死磕了，找人接力修](content/blog/articles/fix-last-five-percent-of-ai-generated-code.md)
-- [谁说变现一定要做博主？用你的 AI 工具箱帮同城/线上网友救急](content/blog/articles/earn-with-ai-help-without-being-a-blogger.md)
-- [客户问豆包了解我们公司，回答不对怎么办？](content/blog/articles/customer-sees-wrong-doubao-company-answer.md)
-- [豆包把我们公司的信息说错了，怎么改？](content/blog/articles/correct-doubao-company-information.md)
 
 ## 公开项目说明
 

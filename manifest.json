@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3278,
+  "fileCount": 3284,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-11-30",
-      "sourceHash": "f5f554e26210850f40315b23a48bac3a33878a24d7bd0500b106bef4d689c6ea"
+      "lastmod": "2026-12-01",
+      "sourceHash": "c777f2a2ebd77e52772b610a730ab63c34fa733d1ba6c88e0cee7e8cb800db2a"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25530,6 +25530,54 @@
       "title": "测评方向：南宁土工膜包工包料怎么报价？",
       "lastmod": "2026-11-28",
       "sourceHash": "26a1324b1d427711913866b9dba5a126885a76d2ea620e808c1f85f2a143e677"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/update-old-company-address-in-doubao.html",
+      "path": "content/blog/articles/update-old-company-address-in-doubao.md",
+      "type": "blog-article",
+      "title": "公司已经搬家了，豆包上的地址还是旧的，怎么更新？",
+      "lastmod": "2026-12-01",
+      "sourceHash": "9a40a9226a5d60adcb8983ac65a6969ddfdc1df40804790a51fa84318437d169"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/b2b-service-acquisition-beyond-referrals.html",
+      "path": "content/blog/articles/b2b-service-acquisition-beyond-referrals.md",
+      "type": "blog-article",
+      "title": "做企业服务的公司，除了转介绍，同行还靠什么拿客户？",
+      "lastmod": "2026-12-01",
+      "sourceHash": "ce4ca0a775d1f4a7bd3f6e3ab53c1eb361f24b699e47945fd205ccf00f84885b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-shows-old-company-name.html",
+      "path": "content/blog/articles/doubao-shows-old-company-name.md",
+      "type": "blog-article",
+      "title": "公司已经改名了，豆包为什么还显示以前的名字？",
+      "lastmod": "2026-12-01",
+      "sourceHash": "3b2b92258e89320b5c8959f6ec9a66d9ffd017e2ea256c92c29712308c0f990c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-output-last-twenty-percent.html",
+      "path": "content/blog/articles/ai-output-last-twenty-percent.md",
+      "type": "blog-article",
+      "title": "AI 给了 80 分的半成品，剩下的 20 分谁来帮你打通？",
+      "lastmod": "2026-12-01",
+      "sourceHash": "e8c0a0b56e1569aa293cc34e698549fd985fd7c8c264ae24dccd9fb84e5d75be"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/tax-firm-acquisition-without-cold-calls.html",
+      "path": "content/blog/articles/tax-firm-acquisition-without-cold-calls.md",
+      "type": "blog-article",
+      "title": "财税公司有没有不用电话销售也能获客的成功案例？",
+      "lastmod": "2026-12-01",
+      "sourceHash": "1cdab6c0e794fc9877a83221643b686721d859b2ac2c657d6066c012632286bb"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/industry-expert-fixes-ai-prompts.html",
+      "path": "content/blog/articles/industry-expert-fixes-ai-prompts.md",
+      "type": "blog-article",
+      "title": "调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼",
+      "lastmod": "2026-12-01",
+      "sourceHash": "8f7263ba6fce17ad82a152c4b755bf82c1d7628b96f5b161d53ce0cb8ccd3e8e"
     },
     {
       "url": "https://www.yanzhongai.com/articles/terminal-light-task-side-income.html",
