@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3284 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3290 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md) · [正式网页](https://www.yanzhongai.com/articles/humans-in-ai-automation-loop.html)
+- [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-still-uses-old-website-information.html)
+- [告别代码泄露隐患：沙箱扫毒与短期凭证在众包中的落地设计](content/blog/articles/crowdsourcing-code-security-sandbox-short-credentials.md) · [正式网页](https://www.yanzhongai.com/articles/crowdsourcing-code-security-sandbox-short-credentials.html)
+- [豆包把我们公司的官网链接放错了，怎么办？](content/blog/articles/correct-wrong-website-link-in-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/correct-wrong-website-link-in-doubao.html)
+- [豆包给出的公司联系电话是错的，怎么改？](content/blog/articles/correct-wrong-company-phone-in-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/correct-wrong-company-phone-in-doubao.html)
+- [我们早就不做以前的业务了，豆包怎么还在推荐？](content/blog/articles/doubao-recommends-discontinued-business.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-recommends-discontinued-business.html)
 - [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/update-old-company-address-in-doubao.html)
 - [做企业服务的公司，除了转介绍，同行还靠什么拿客户？](content/blog/articles/b2b-service-acquisition-beyond-referrals.md) · [正式网页](https://www.yanzhongai.com/articles/b2b-service-acquisition-beyond-referrals.html)
 - [公司已经改名了，豆包为什么还显示以前的名字？](content/blog/articles/doubao-shows-old-company-name.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-shows-old-company-name.html)

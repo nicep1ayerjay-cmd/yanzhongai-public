@@ -1723,6 +1723,12 @@
 
 ## 言中行业文章
 
+- [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md)
+- [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md)
+- [我们早就不做以前的业务了，豆包怎么还在推荐？](content/blog/articles/doubao-recommends-discontinued-business.md)
+- [告别代码泄露隐患：沙箱扫毒与短期凭证在众包中的落地设计](content/blog/articles/crowdsourcing-code-security-sandbox-short-credentials.md)
+- [豆包把我们公司的官网链接放错了，怎么办？](content/blog/articles/correct-wrong-website-link-in-doubao.md)
+- [豆包给出的公司联系电话是错的，怎么改？](content/blog/articles/correct-wrong-company-phone-in-doubao.md)
 - [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md)
 - [财税公司有没有不用电话销售也能获客的成功案例？](content/blog/articles/tax-firm-acquisition-without-cold-calls.md)
 - [调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼](content/blog/articles/industry-expert-fixes-ai-prompts.md)
@@ -1737,12 +1743,6 @@
 - [帮企业做 AI 获客的公司，和传统网络推广公司有什么区别？](content/blog/articles/ai-customer-acquisition-vs-traditional-promotion.md)
 - [想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行](content/blog/articles/use-ai-without-learning-prompts.md)
 - [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md)
-- [豆包说我们不做这项业务，但我们一直在做，怎么改？](content/blog/articles/doubao-misses-existing-business.md)
-- [豆包给我们公司编了根本没有的产品和服务，怎么办？](content/blog/articles/doubao-invented-products-services.md)
-- [豆包把我们公司的主营业务说错了，怎么纠正？](content/blog/articles/correct-doubao-main-business.md)
-- [别再花 99 块买什么 AI 课了，不如直接找个搭档干活](content/blog/articles/ai-course-or-human-partner.md)
-- [豆包上关于我们公司的错误信息，应该找谁处理？](content/blog/articles/who-fixes-wrong-doubao-company-info.md)
-- [豆包介绍我们公司的资料是从哪里来的？](content/blog/articles/where-doubao-company-information-comes-from.md)
 
 ## 公开项目说明
 

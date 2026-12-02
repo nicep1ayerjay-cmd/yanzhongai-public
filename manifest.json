@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3284,
+  "fileCount": 3290,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-01",
-      "sourceHash": "c777f2a2ebd77e52772b610a730ab63c34fa733d1ba6c88e0cee7e8cb800db2a"
+      "lastmod": "2026-12-02",
+      "sourceHash": "001449c226c08ebdc3f5e2bea7fd73e19e8b1d57a45965de228f3cd2b612854b"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25530,6 +25530,54 @@
       "title": "测评方向：南宁土工膜包工包料怎么报价？",
       "lastmod": "2026-11-28",
       "sourceHash": "26a1324b1d427711913866b9dba5a126885a76d2ea620e808c1f85f2a143e677"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/humans-in-ai-automation-loop.html",
+      "path": "content/blog/articles/humans-in-ai-automation-loop.md",
+      "type": "blog-article",
+      "title": "不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环",
+      "lastmod": "2026-12-02",
+      "sourceHash": "a27bd4a6f8f0b059f9509365bea8cfba836624a2579d00db49484fb19a74c604"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-still-uses-old-website-information.html",
+      "path": "content/blog/articles/doubao-still-uses-old-website-information.md",
+      "type": "blog-article",
+      "title": "官网资料已经更新了，豆包为什么还在用旧信息？",
+      "lastmod": "2026-12-02",
+      "sourceHash": "870b26ae8e7eda4b70178632e70aef8f7689cad39bd728f373cf68ac3a695575"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/crowdsourcing-code-security-sandbox-short-credentials.html",
+      "path": "content/blog/articles/crowdsourcing-code-security-sandbox-short-credentials.md",
+      "type": "blog-article",
+      "title": "告别代码泄露隐患：沙箱扫毒与短期凭证在众包中的落地设计",
+      "lastmod": "2026-12-02",
+      "sourceHash": "c1a7b2ab2b00a7c4bdd8e7d1fbe7aa025c1d8cd7f33eb2c1ac9f8eae1a32ce3e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-wrong-website-link-in-doubao.html",
+      "path": "content/blog/articles/correct-wrong-website-link-in-doubao.md",
+      "type": "blog-article",
+      "title": "豆包把我们公司的官网链接放错了，怎么办？",
+      "lastmod": "2026-12-02",
+      "sourceHash": "9b0c621a0889a08d670b2194702ecdfe550ddec321a52e0ff60ee72c83ed725d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-wrong-company-phone-in-doubao.html",
+      "path": "content/blog/articles/correct-wrong-company-phone-in-doubao.md",
+      "type": "blog-article",
+      "title": "豆包给出的公司联系电话是错的，怎么改？",
+      "lastmod": "2026-12-02",
+      "sourceHash": "c2c116d898f07cb3b63050d63029408b2feab4455222e5b90c2fa5d51cab0e21"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-recommends-discontinued-business.html",
+      "path": "content/blog/articles/doubao-recommends-discontinued-business.md",
+      "type": "blog-article",
+      "title": "我们早就不做以前的业务了，豆包怎么还在推荐？",
+      "lastmod": "2026-12-02",
+      "sourceHash": "90180a32dd1d0fb9d7b18f9b1eb78f1c2db546d2e7e799675bfcecfaeca33ce6"
     },
     {
       "url": "https://www.yanzhongai.com/articles/update-old-company-address-in-doubao.html",
