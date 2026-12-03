@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3290 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3296 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [从 Token 到人脑：当大模型遇上真实的“最后一公里”交付](content/blog/articles/human-handoff-last-mile-ai-delivery.md) · [正式网页](https://www.yanzhongai.com/articles/human-handoff-last-mile-ai-delivery.html)
+- [豆包把别家公司的案例算到我们头上了，怎么办？](content/blog/articles/doubao-attributes-other-company-case.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-attributes-other-company-case.html)
+- [豆包把我们和另一家同名公司搞混了，怎么处理？](content/blog/articles/doubao-confuses-same-name-companies.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-confuses-same-name-companies.html)
+- [拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？](content/blog/articles/natural-language-to-structured-task.md) · [正式网页](https://www.yanzhongai.com/articles/natural-language-to-structured-task.html)
+- [有没有小工程公司通过网上推广接到项目的案例？](content/blog/articles/small-engineering-company-online-project-cases.md) · [正式网页](https://www.yanzhongai.com/articles/small-engineering-company-online-project-cases.html)
+- [工程公司现在都通过哪些渠道找到新项目？](content/blog/articles/engineering-company-new-project-channels.md) · [正式网页](https://www.yanzhongai.com/articles/engineering-company-new-project-channels.html)
 - [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md) · [正式网页](https://www.yanzhongai.com/articles/humans-in-ai-automation-loop.html)
 - [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-still-uses-old-website-information.html)
 - [告别代码泄露隐患：沙箱扫毒与短期凭证在众包中的落地设计](content/blog/articles/crowdsourcing-code-security-sandbox-short-credentials.md) · [正式网页](https://www.yanzhongai.com/articles/crowdsourcing-code-security-sandbox-short-credentials.html)

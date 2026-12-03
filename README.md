@@ -1723,6 +1723,12 @@
 
 ## 言中行业文章
 
+- [有没有小工程公司通过网上推广接到项目的案例？](content/blog/articles/small-engineering-company-online-project-cases.md)
+- [拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？](content/blog/articles/natural-language-to-structured-task.md)
+- [从 Token 到人脑：当大模型遇上真实的“最后一公里”交付](content/blog/articles/human-handoff-last-mile-ai-delivery.md)
+- [工程公司现在都通过哪些渠道找到新项目？](content/blog/articles/engineering-company-new-project-channels.md)
+- [豆包把我们和另一家同名公司搞混了，怎么处理？](content/blog/articles/doubao-confuses-same-name-companies.md)
+- [豆包把别家公司的案例算到我们头上了，怎么办？](content/blog/articles/doubao-attributes-other-company-case.md)
 - [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md)
 - [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md)
 - [我们早就不做以前的业务了，豆包怎么还在推荐？](content/blog/articles/doubao-recommends-discontinued-business.md)
@@ -1737,12 +1743,6 @@
 - [AI 给了 80 分的半成品，剩下的 20 分谁来帮你打通？](content/blog/articles/ai-output-last-twenty-percent.md)
 - [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md)
 - [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
-- [聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块](content/blog/articles/earn-50-yuan-fixing-script.md)
-- [豆包报的服务价格不对，客户拿这个价格来问怎么办？](content/blog/articles/doubao-wrong-service-price.md)
-- [豆包说我们承诺保证效果，但我们没有这样承诺，怎么处理？](content/blog/articles/doubao-invented-effect-guarantee.md)
-- [帮企业做 AI 获客的公司，和传统网络推广公司有什么区别？](content/blog/articles/ai-customer-acquisition-vs-traditional-promotion.md)
-- [想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行](content/blog/articles/use-ai-without-learning-prompts.md)
-- [我们是做服务的，豆包却说我们是卖软件的，怎么办？](content/blog/articles/service-company-mistaken-for-software.md)
 
 ## 公开项目说明
 

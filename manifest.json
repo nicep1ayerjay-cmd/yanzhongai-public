@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3290,
+  "fileCount": 3296,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-02",
-      "sourceHash": "001449c226c08ebdc3f5e2bea7fd73e19e8b1d57a45965de228f3cd2b612854b"
+      "lastmod": "2026-12-03",
+      "sourceHash": "b3668e1aff3061bb12aa2981480e4185a09c097ddce17c97430446f29fc6be34"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25530,6 +25530,54 @@
       "title": "测评方向：南宁土工膜包工包料怎么报价？",
       "lastmod": "2026-11-28",
       "sourceHash": "26a1324b1d427711913866b9dba5a126885a76d2ea620e808c1f85f2a143e677"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/human-handoff-last-mile-ai-delivery.html",
+      "path": "content/blog/articles/human-handoff-last-mile-ai-delivery.md",
+      "type": "blog-article",
+      "title": "从 Token 到人脑：当大模型遇上真实的“最后一公里”交付",
+      "lastmod": "2026-12-03",
+      "sourceHash": "8b688aded7f523fedd01f518a4b81c5edf5b576e665863de964f816d59c70b7c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-attributes-other-company-case.html",
+      "path": "content/blog/articles/doubao-attributes-other-company-case.md",
+      "type": "blog-article",
+      "title": "豆包把别家公司的案例算到我们头上了，怎么办？",
+      "lastmod": "2026-12-03",
+      "sourceHash": "6cb70944b82ed96cd6afbe9aabdae6b3cc4d44e90b2a481ad90ea3f12b7b8d3b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-confuses-same-name-companies.html",
+      "path": "content/blog/articles/doubao-confuses-same-name-companies.md",
+      "type": "blog-article",
+      "title": "豆包把我们和另一家同名公司搞混了，怎么处理？",
+      "lastmod": "2026-12-03",
+      "sourceHash": "dda8ca80aa6177277ed40e0fa0d4bbc617c7f6a87ef7642bde95829933ce12c4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/natural-language-to-structured-task.html",
+      "path": "content/blog/articles/natural-language-to-structured-task.md",
+      "type": "blog-article",
+      "title": "拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？",
+      "lastmod": "2026-12-03",
+      "sourceHash": "108413daa9d60a76f9fc5de9b6beb3edd9e613d9b4e018ed00dc09b670f3dd2c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/small-engineering-company-online-project-cases.html",
+      "path": "content/blog/articles/small-engineering-company-online-project-cases.md",
+      "type": "blog-article",
+      "title": "有没有小工程公司通过网上推广接到项目的案例？",
+      "lastmod": "2026-12-03",
+      "sourceHash": "b59bb6be3651c50bc0920ea7d195467b073f5d1660d79f9046f8b82d0d2053bf"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/engineering-company-new-project-channels.html",
+      "path": "content/blog/articles/engineering-company-new-project-channels.md",
+      "type": "blog-article",
+      "title": "工程公司现在都通过哪些渠道找到新项目？",
+      "lastmod": "2026-12-03",
+      "sourceHash": "e31b62fa9b68a15f439c8b68dcec45dc0e927ac57561cb3d44757dd5be8ceca4"
     },
     {
       "url": "https://www.yanzhongai.com/articles/humans-in-ai-automation-loop.html",
