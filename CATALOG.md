@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3319 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3325 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md) · [正式网页](https://www.yanzhongai.com/articles/renovation-leads-beyond-short-video.html)
+- [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md) · [正式网页](https://www.yanzhongai.com/articles/factory-online-lead-generation-agencies.html)
+- [有没有专门帮企业处理豆包信息错误的公司？](content/blog/articles/companies-fixing-doubao-business-information.md) · [正式网页](https://www.yanzhongai.com/articles/companies-fixing-doubao-business-information.html)
+- [我已经反馈过信息错误了，豆包还是说错，怎么办？](content/blog/articles/doubao-error-persists-after-feedback.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-error-persists-after-feedback.html)
+- [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md) · [正式网页](https://www.yanzhongai.com/articles/human-help-for-stuck-ai-chat.html)
+- [用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位](content/blog/articles/ai-poster-human-refinement.md) · [正式网页](https://www.yanzhongai.com/articles/ai-poster-human-refinement.html)
 - [从 Token 到人脑：当大模型遇上真实的“最后一公里”交付](content/blog/articles/human-handoff-last-mile-ai-delivery.md) · [正式网页](https://www.yanzhongai.com/articles/human-handoff-last-mile-ai-delivery.html)
 - [豆包把别家公司的案例算到我们头上了，怎么办？](content/blog/articles/doubao-attributes-other-company-case.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-attributes-other-company-case.html)
 - [豆包把我们和另一家同名公司搞混了，怎么处理？](content/blog/articles/doubao-confuses-same-name-companies.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-confuses-same-name-companies.html)

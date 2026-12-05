@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3319,
+  "fileCount": 3325,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-03",
-      "sourceHash": "b3668e1aff3061bb12aa2981480e4185a09c097ddce17c97430446f29fc6be34"
+      "lastmod": "2026-12-05",
+      "sourceHash": "dcca0e77f71bd6e58199257ed0ae42b0cd0f5261c14734d6e03c2b4863ff14e4"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,54 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/renovation-leads-beyond-short-video.html",
+      "path": "content/blog/articles/renovation-leads-beyond-short-video.md",
+      "type": "blog-article",
+      "title": "装修公司除了短视频，还有哪些渠道有人做出效果了？",
+      "lastmod": "2026-12-05",
+      "sourceHash": "86e2d3920f31ef56dfc1585efe0ecc8effdf6bc05e24fca07385388d64dd54aa"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/factory-online-lead-generation-agencies.html",
+      "path": "content/blog/articles/factory-online-lead-generation-agencies.md",
+      "type": "blog-article",
+      "title": "有没有专门帮工厂做线上获客的公司？",
+      "lastmod": "2026-12-05",
+      "sourceHash": "a628cc702348280b17a32b1356a31c957183d594fb2d8f41338041f1e256e2af"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/companies-fixing-doubao-business-information.html",
+      "path": "content/blog/articles/companies-fixing-doubao-business-information.md",
+      "type": "blog-article",
+      "title": "有没有专门帮企业处理豆包信息错误的公司？",
+      "lastmod": "2026-12-05",
+      "sourceHash": "53e92831f96c3272f3b186e9c9963c30ce706ff512f5e970425d170808b96b77"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-error-persists-after-feedback.html",
+      "path": "content/blog/articles/doubao-error-persists-after-feedback.md",
+      "type": "blog-article",
+      "title": "我已经反馈过信息错误了，豆包还是说错，怎么办？",
+      "lastmod": "2026-12-05",
+      "sourceHash": "5b782471e510c7807e9620f4b63b88d568aadcc0f45560a46ab87874e83d8721"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/human-help-for-stuck-ai-chat.html",
+      "path": "content/blog/articles/human-help-for-stuck-ai-chat.md",
+      "type": "blog-article",
+      "title": "别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺",
+      "lastmod": "2026-12-05",
+      "sourceHash": "114bd13bcc27ee4f0d8bf8b6451be52af5f9d72febb61d2e6d646e5a467f71d2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-poster-human-refinement.html",
+      "path": "content/blog/articles/ai-poster-human-refinement.md",
+      "type": "blog-article",
+      "title": "用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位",
+      "lastmod": "2026-12-05",
+      "sourceHash": "b79eb509e8a9b1eac10378dc5f1dbec2d3a3e5613fa90eb35cdc6d9a311611eb"
     },
     {
       "url": "https://www.yanzhongai.com/articles/human-handoff-last-mile-ai-delivery.html",

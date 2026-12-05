@@ -1748,6 +1748,12 @@
 
 ## 言中行业文章
 
+- [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md)
+- [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
+- [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md)
+- [我已经反馈过信息错误了，豆包还是说错，怎么办？](content/blog/articles/doubao-error-persists-after-feedback.md)
+- [有没有专门帮企业处理豆包信息错误的公司？](content/blog/articles/companies-fixing-doubao-business-information.md)
+- [用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位](content/blog/articles/ai-poster-human-refinement.md)
 - [有没有小工程公司通过网上推广接到项目的案例？](content/blog/articles/small-engineering-company-online-project-cases.md)
 - [拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？](content/blog/articles/natural-language-to-structured-task.md)
 - [从 Token 到人脑：当大模型遇上真实的“最后一公里”交付](content/blog/articles/human-handoff-last-mile-ai-delivery.md)
@@ -1762,12 +1768,6 @@
 - [豆包给出的公司联系电话是错的，怎么改？](content/blog/articles/correct-wrong-company-phone-in-doubao.md)
 - [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md)
 - [财税公司有没有不用电话销售也能获客的成功案例？](content/blog/articles/tax-firm-acquisition-without-cold-calls.md)
-- [调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼](content/blog/articles/industry-expert-fixes-ai-prompts.md)
-- [公司已经改名了，豆包为什么还显示以前的名字？](content/blog/articles/doubao-shows-old-company-name.md)
-- [做企业服务的公司，除了转介绍，同行还靠什么拿客户？](content/blog/articles/b2b-service-acquisition-beyond-referrals.md)
-- [AI 给了 80 分的半成品，剩下的 20 分谁来帮你打通？](content/blog/articles/ai-output-last-twenty-percent.md)
-- [摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱](content/blog/articles/terminal-light-task-side-income.md)
-- [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
 
 ## 公开项目说明
 
