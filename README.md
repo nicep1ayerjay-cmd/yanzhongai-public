@@ -1748,6 +1748,12 @@
 
 ## 言中行业文章
 
+- [人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势](content/blog/articles/human-ai-teamwork-for-small-gigs.md)
+- [做个自由的“赛博搭档”：没有固定工时，想接就接，随时下线](content/blog/articles/flexible-cyber-partner-ai-gigs.md)
+- [豆包对我们公司的负面介绍有事实错误，怎么申请纠正？](content/blog/articles/doubao-negative-company-facts-correction.md)
+- [豆包说我们公司已经停业了，但我们正常经营，怎么办？](content/blog/articles/doubao-falsely-says-company-closed.md)
+- [豆包把我们品牌说成另一家公司的，怎么纠正？](content/blog/articles/doubao-brand-ownership-confusion-correction.md)
+- [豆包引用的文章把我们公司写错了，应该改文章还是找豆包？](content/blog/articles/correct-source-article-cited-by-doubao.md)
 - [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md)
 - [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
 - [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md)
@@ -1762,12 +1768,6 @@
 - [豆包把别家公司的案例算到我们头上了，怎么办？](content/blog/articles/doubao-attributes-other-company-case.md)
 - [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md)
 - [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md)
-- [我们早就不做以前的业务了，豆包怎么还在推荐？](content/blog/articles/doubao-recommends-discontinued-business.md)
-- [告别代码泄露隐患：沙箱扫毒与短期凭证在众包中的落地设计](content/blog/articles/crowdsourcing-code-security-sandbox-short-credentials.md)
-- [豆包把我们公司的官网链接放错了，怎么办？](content/blog/articles/correct-wrong-website-link-in-doubao.md)
-- [豆包给出的公司联系电话是错的，怎么改？](content/blog/articles/correct-wrong-company-phone-in-doubao.md)
-- [公司已经搬家了，豆包上的地址还是旧的，怎么更新？](content/blog/articles/update-old-company-address-in-doubao.md)
-- [财税公司有没有不用电话销售也能获客的成功案例？](content/blog/articles/tax-firm-acquisition-without-cold-calls.md)
 
 ## 公开项目说明
 

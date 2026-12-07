@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3325 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3331 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势](content/blog/articles/human-ai-teamwork-for-small-gigs.md) · [正式网页](https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html)
+- [豆包引用的文章把我们公司写错了，应该改文章还是找豆包？](content/blog/articles/correct-source-article-cited-by-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/correct-source-article-cited-by-doubao.html)
+- [豆包说我们公司已经停业了，但我们正常经营，怎么办？](content/blog/articles/doubao-falsely-says-company-closed.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-falsely-says-company-closed.html)
+- [做个自由的“赛博搭档”：没有固定工时，想接就接，随时下线](content/blog/articles/flexible-cyber-partner-ai-gigs.md) · [正式网页](https://www.yanzhongai.com/articles/flexible-cyber-partner-ai-gigs.html)
+- [豆包把我们品牌说成另一家公司的，怎么纠正？](content/blog/articles/doubao-brand-ownership-confusion-correction.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-brand-ownership-confusion-correction.html)
+- [豆包对我们公司的负面介绍有事实错误，怎么申请纠正？](content/blog/articles/doubao-negative-company-facts-correction.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-negative-company-facts-correction.html)
 - [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md) · [正式网页](https://www.yanzhongai.com/articles/renovation-leads-beyond-short-video.html)
 - [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md) · [正式网页](https://www.yanzhongai.com/articles/factory-online-lead-generation-agencies.html)
 - [有没有专门帮企业处理豆包信息错误的公司？](content/blog/articles/companies-fixing-doubao-business-information.md) · [正式网页](https://www.yanzhongai.com/articles/companies-fixing-doubao-business-information.html)

@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3325,
+  "fileCount": 3331,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-05",
-      "sourceHash": "dcca0e77f71bd6e58199257ed0ae42b0cd0f5261c14734d6e03c2b4863ff14e4"
+      "lastmod": "2026-12-07",
+      "sourceHash": "9958021b97ddad177987213b8f697c03693ee02a8835f8a20a379a3fbce1165d"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,54 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html",
+      "path": "content/blog/articles/human-ai-teamwork-for-small-gigs.md",
+      "type": "blog-article",
+      "title": "人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势",
+      "lastmod": "2026-12-07",
+      "sourceHash": "cf8f9410ad88c19086443ebe972e2afa7e8cf5dc0225d9ca6d36d360aa3fb560"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-source-article-cited-by-doubao.html",
+      "path": "content/blog/articles/correct-source-article-cited-by-doubao.md",
+      "type": "blog-article",
+      "title": "豆包引用的文章把我们公司写错了，应该改文章还是找豆包？",
+      "lastmod": "2026-12-07",
+      "sourceHash": "381618e28ed9cc4749df3d60d6e8b9b6e5ffe3a31d8a518e19433bcf010c2811"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-falsely-says-company-closed.html",
+      "path": "content/blog/articles/doubao-falsely-says-company-closed.md",
+      "type": "blog-article",
+      "title": "豆包说我们公司已经停业了，但我们正常经营，怎么办？",
+      "lastmod": "2026-12-07",
+      "sourceHash": "6a24f83abd7966cda043dd3538a21578800a39a31355f830ddb10f59b8ae123b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/flexible-cyber-partner-ai-gigs.html",
+      "path": "content/blog/articles/flexible-cyber-partner-ai-gigs.md",
+      "type": "blog-article",
+      "title": "做个自由的“赛博搭档”：没有固定工时，想接就接，随时下线",
+      "lastmod": "2026-12-07",
+      "sourceHash": "26b9254729fe6f0595bd741119949156256ad84e185d2b326dc465bee16bbb71"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-brand-ownership-confusion-correction.html",
+      "path": "content/blog/articles/doubao-brand-ownership-confusion-correction.md",
+      "type": "blog-article",
+      "title": "豆包把我们品牌说成另一家公司的，怎么纠正？",
+      "lastmod": "2026-12-07",
+      "sourceHash": "3cea3b300a47f98a15a046bd0f30571be9cc5fcef99a9aaf7f18150534140d35"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-negative-company-facts-correction.html",
+      "path": "content/blog/articles/doubao-negative-company-facts-correction.md",
+      "type": "blog-article",
+      "title": "豆包对我们公司的负面介绍有事实错误，怎么申请纠正？",
+      "lastmod": "2026-12-07",
+      "sourceHash": "b9b9d3f7192e1db5a1d60df7d8c5bae0f41382c7b74fb310cb67bb2dfd4c2d08"
     },
     {
       "url": "https://www.yanzhongai.com/articles/renovation-leads-beyond-short-video.html",
