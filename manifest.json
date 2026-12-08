@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3331,
+  "fileCount": 3337,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-07",
-      "sourceHash": "9958021b97ddad177987213b8f697c03693ee02a8835f8a20a379a3fbce1165d"
+      "lastmod": "2026-12-08",
+      "sourceHash": "cd69a042a10b71c598f47b5ff0264b57056e1765a692a5800d2b12f207620835"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,54 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-does-work-human-quality-control.html",
+      "path": "content/blog/articles/ai-does-work-human-quality-control.md",
+      "type": "blog-article",
+      "title": "AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂",
+      "lastmod": "2026-12-08",
+      "sourceHash": "938fdaa638e36eea80807f0cf50dd60f3c255b092e982a9d903db66d2e87b304"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/coding-environment-error-human-support.html",
+      "path": "content/blog/articles/coding-environment-error-human-support.md",
+      "type": "blog-article",
+      "title": "项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援",
+      "lastmod": "2026-12-08",
+      "sourceHash": "72e2f77baa9a61f07514c85e77f6feaef5676494f58be4477ea4cc5553bb5e9f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/cross-platform-task-coordination-system.html",
+      "path": "content/blog/articles/cross-platform-task-coordination-system.md",
+      "type": "blog-article",
+      "title": "一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？",
+      "lastmod": "2026-12-08",
+      "sourceHash": "0815fd05ee4986fe58bfaa7a9795da5a6a38860f7ac61e2789727c488b9949ad"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/task-state-machine-temporary-authorization.html",
+      "path": "content/blog/articles/task-state-machine-temporary-authorization.md",
+      "type": "blog-article",
+      "title": "任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？",
+      "lastmod": "2026-12-08",
+      "sourceHash": "117b1ce0161fbdb20656f1733d7eccba0a2e17c83c37a8f2b17411f40ef65817"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/prompt-lottery-professional-delivery.html",
+      "path": "content/blog/articles/prompt-lottery-professional-delivery.md",
+      "type": "blog-article",
+      "title": "每次写完 prompt 就像在抽卡？专业搭档教你告别玄学交付",
+      "lastmod": "2026-12-08",
+      "sourceHash": "df6a800cf9bd73b52f22e0747aa6f2912e6f31a70ccec13aa83025dcc54e2ec7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-hallucinations-need-human-review.html",
+      "path": "content/blog/articles/ai-hallucinations-need-human-review.md",
+      "type": "blog-article",
+      "title": "为什么你的 AI 总是“一本正经胡说八道”？关键一步还得人来把关",
+      "lastmod": "2026-12-08",
+      "sourceHash": "d550261f36ae1b74959d4b44224ab9a23cc08a5dc0a0f66b10259765625f9d5f"
     },
     {
       "url": "https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html",

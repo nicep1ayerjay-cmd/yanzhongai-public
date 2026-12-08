@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-07"
-source_hash: "9958021b97ddad177987213b8f697c03693ee02a8835f8a20a379a3fbce1165d"
+lastmod: "2026-12-08"
+source_hash: "cd69a042a10b71c598f47b5ff0264b57056e1765a692a5800d2b12f207620835"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -16,6 +16,54 @@ source_hash: "9958021b97ddad177987213b8f697c03693ee02a8835f8a20a379a3fbce1165d"
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
 [AI效率
+
+### AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂
+
+在 AI 概念被炒上天的这两年里，几乎所有的打工人都被两股截然相反的声音反复拉扯：
+
+2026-12-08 阅读全文 →
+
+](/articles/ai-does-work-human-quality-control.html)[AI效率
+
+### 项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援
+
+距离项目正式上线还有最后半小时。
+
+2026-12-08 阅读全文 →
+
+](/articles/coding-environment-error-human-support.html)[AI效率
+
+### 一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？
+
+如果你去观察一个现代技术团队或自由职业者的日常工作流，你会发现一个极其分裂的奇观：
+
+2026-12-08 阅读全文 →
+
+](/articles/cross-platform-task-coordination-system.html)[AI效率
+
+### 任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？
+
+任何在线上承接过技术协作或外包项目的人，大概都会对这句经典的扯皮对白深恶痛绝：
+
+2026-12-08 阅读全文 →
+
+](/articles/task-state-machine-temporary-authorization.html)[AI效率
+
+### 每次写完 prompt 就像在抽卡？专业搭档教你告别玄学交付
+
+不知道从什么时候开始，现代人的工作流程逐渐变质成了一种充满玄学色彩的“二次元抽卡”。
+
+2026-12-08 阅读全文 →
+
+](/articles/prompt-lottery-professional-delivery.html)[AI效率
+
+### 为什么你的 AI 总是“一本正经胡说八道”？关键一步还得人来把关
+
+在现代职场里，大模型最让人害怕的品质不是“蠢”，而是—— 它在撒谎的时候，态度实在太端庄、语气实在太自信了！
+
+2026-12-08 阅读全文 →
+
+](/articles/ai-hallucinations-need-human-review.html)[AI效率
 
 ### 人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势
 

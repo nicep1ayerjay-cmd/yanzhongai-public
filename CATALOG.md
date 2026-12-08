@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3331 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3337 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,12 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂](content/blog/articles/ai-does-work-human-quality-control.md) · [正式网页](https://www.yanzhongai.com/articles/ai-does-work-human-quality-control.html)
+- [项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援](content/blog/articles/coding-environment-error-human-support.md) · [正式网页](https://www.yanzhongai.com/articles/coding-environment-error-human-support.html)
+- [一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？](content/blog/articles/cross-platform-task-coordination-system.md) · [正式网页](https://www.yanzhongai.com/articles/cross-platform-task-coordination-system.html)
+- [任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？](content/blog/articles/task-state-machine-temporary-authorization.md) · [正式网页](https://www.yanzhongai.com/articles/task-state-machine-temporary-authorization.html)
+- [每次写完 prompt 就像在抽卡？专业搭档教你告别玄学交付](content/blog/articles/prompt-lottery-professional-delivery.md) · [正式网页](https://www.yanzhongai.com/articles/prompt-lottery-professional-delivery.html)
+- [为什么你的 AI 总是“一本正经胡说八道”？关键一步还得人来把关](content/blog/articles/ai-hallucinations-need-human-review.md) · [正式网页](https://www.yanzhongai.com/articles/ai-hallucinations-need-human-review.html)
 - [人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势](content/blog/articles/human-ai-teamwork-for-small-gigs.md) · [正式网页](https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html)
 - [豆包引用的文章把我们公司写错了，应该改文章还是找豆包？](content/blog/articles/correct-source-article-cited-by-doubao.md) · [正式网页](https://www.yanzhongai.com/articles/correct-source-article-cited-by-doubao.html)
 - [豆包说我们公司已经停业了，但我们正常经营，怎么办？](content/blog/articles/doubao-falsely-says-company-closed.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-falsely-says-company-closed.html)

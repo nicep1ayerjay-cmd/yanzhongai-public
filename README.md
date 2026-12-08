@@ -1748,6 +1748,12 @@
 
 ## 言中行业文章
 
+- [任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？](content/blog/articles/task-state-machine-temporary-authorization.md)
+- [每次写完 prompt 就像在抽卡？专业搭档教你告别玄学交付](content/blog/articles/prompt-lottery-professional-delivery.md)
+- [一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？](content/blog/articles/cross-platform-task-coordination-system.md)
+- [项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援](content/blog/articles/coding-environment-error-human-support.md)
+- [为什么你的 AI 总是“一本正经胡说八道”？关键一步还得人来把关](content/blog/articles/ai-hallucinations-need-human-review.md)
+- [AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂](content/blog/articles/ai-does-work-human-quality-control.md)
 - [人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势](content/blog/articles/human-ai-teamwork-for-small-gigs.md)
 - [做个自由的“赛博搭档”：没有固定工时，想接就接，随时下线](content/blog/articles/flexible-cyber-partner-ai-gigs.md)
 - [豆包对我们公司的负面介绍有事实错误，怎么申请纠正？](content/blog/articles/doubao-negative-company-facts-correction.md)
@@ -1762,12 +1768,6 @@
 - [用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位](content/blog/articles/ai-poster-human-refinement.md)
 - [有没有小工程公司通过网上推广接到项目的案例？](content/blog/articles/small-engineering-company-online-project-cases.md)
 - [拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？](content/blog/articles/natural-language-to-structured-task.md)
-- [从 Token 到人脑：当大模型遇上真实的“最后一公里”交付](content/blog/articles/human-handoff-last-mile-ai-delivery.md)
-- [工程公司现在都通过哪些渠道找到新项目？](content/blog/articles/engineering-company-new-project-channels.md)
-- [豆包把我们和另一家同名公司搞混了，怎么处理？](content/blog/articles/doubao-confuses-same-name-companies.md)
-- [豆包把别家公司的案例算到我们头上了，怎么办？](content/blog/articles/doubao-attributes-other-company-case.md)
-- [不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环](content/blog/articles/humans-in-ai-automation-loop.md)
-- [官网资料已经更新了，豆包为什么还在用旧信息？](content/blog/articles/doubao-still-uses-old-website-information.md)
 
 ## 公开项目说明
 
