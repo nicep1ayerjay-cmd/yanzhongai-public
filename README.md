@@ -1748,6 +1748,8 @@
 
 ## 言中行业文章
 
+- [2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了](content/blog/articles/wpp-ai-search-ads-2027-geo.md)
+- [别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活](content/blog/articles/google-four-ineffective-geo-tactics.md)
 - [任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？](content/blog/articles/task-state-machine-temporary-authorization.md)
 - [每次写完 prompt 就像在抽卡？专业搭档教你告别玄学交付](content/blog/articles/prompt-lottery-professional-delivery.md)
 - [一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？](content/blog/articles/cross-platform-task-coordination-system.md)
@@ -1766,8 +1768,6 @@
 - [我已经反馈过信息错误了，豆包还是说错，怎么办？](content/blog/articles/doubao-error-persists-after-feedback.md)
 - [有没有专门帮企业处理豆包信息错误的公司？](content/blog/articles/companies-fixing-doubao-business-information.md)
 - [用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位](content/blog/articles/ai-poster-human-refinement.md)
-- [有没有小工程公司通过网上推广接到项目的案例？](content/blog/articles/small-engineering-company-online-project-cases.md)
-- [拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？](content/blog/articles/natural-language-to-structured-task.md)
 
 ## 公开项目说明
 

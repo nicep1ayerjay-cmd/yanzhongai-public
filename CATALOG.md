@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3337 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3339 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,8 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活](content/blog/articles/google-four-ineffective-geo-tactics.md) · [正式网页](https://www.yanzhongai.com/articles/google-four-ineffective-geo-tactics.html)
+- [2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了](content/blog/articles/wpp-ai-search-ads-2027-geo.md) · [正式网页](https://www.yanzhongai.com/articles/wpp-ai-search-ads-2027-geo.html)
 - [AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂](content/blog/articles/ai-does-work-human-quality-control.md) · [正式网页](https://www.yanzhongai.com/articles/ai-does-work-human-quality-control.html)
 - [项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援](content/blog/articles/coding-environment-error-human-support.md) · [正式网页](https://www.yanzhongai.com/articles/coding-environment-error-human-support.html)
 - [一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？](content/blog/articles/cross-platform-task-coordination-system.md) · [正式网页](https://www.yanzhongai.com/articles/cross-platform-task-coordination-system.html)

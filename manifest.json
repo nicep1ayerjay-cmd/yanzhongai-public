@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3337,
+  "fileCount": 3339,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-08",
-      "sourceHash": "cd69a042a10b71c598f47b5ff0264b57056e1765a692a5800d2b12f207620835"
+      "lastmod": "2026-12-09",
+      "sourceHash": "854a00993d7d4df1325b67d2da2b6d9fa8f05734884e568fa064ea621447d1a7"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,22 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/google-four-ineffective-geo-tactics.html",
+      "path": "content/blog/articles/google-four-ineffective-geo-tactics.md",
+      "type": "blog-article",
+      "title": "别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活",
+      "lastmod": "2026-12-09",
+      "sourceHash": "d41dcf43573d3a648d76f60681a11392acaecb2cf6b2f38404af1e42aabd7fa9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/wpp-ai-search-ads-2027-geo.html",
+      "path": "content/blog/articles/wpp-ai-search-ads-2027-geo.md",
+      "type": "blog-article",
+      "title": "2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了",
+      "lastmod": "2026-12-09",
+      "sourceHash": "37fa9712b78c1313835d94a32182105441bcc71700005947770aba9aa7ae6654"
     },
     {
       "url": "https://www.yanzhongai.com/articles/ai-does-work-human-quality-control.html",

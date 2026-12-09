@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-08"
-source_hash: "cd69a042a10b71c598f47b5ff0264b57056e1765a692a5800d2b12f207620835"
+lastmod: "2026-12-09"
+source_hash: "854a00993d7d4df1325b67d2da2b6d9fa8f05734884e568fa064ea621447d1a7"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,23 @@ source_hash: "cd69a042a10b71c598f47b5ff0264b57056e1765a692a5800d2b12f207620835"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[AI效率
+[GEO观察
+
+### 别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活
+
+备选标题： 花钱做 llms.txt、批量刷水稿？谷歌官方指南给 GEO 圈泼了盆冷水 谷歌辟谣 4 种无用 GEO 套路：想让 AI 推荐你，别再迷信黑科技了
+
+2026-12-09 阅读全文 →
+
+](/articles/google-four-ineffective-geo-tactics.html)[GEO观察
+
+### 2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了
+
+备选标题： 从 98 亿飙到 229 亿美元：WPP 这份报告说明，AI 搜索的免费红利正在倒计时 广告巨头 WPP 放话：AI 搜索广告明年直接翻倍，中小品牌还有机会吗？
+
+2026-12-09 阅读全文 →
+
+](/articles/wpp-ai-search-ads-2027-geo.html)[AI效率
 
 ### AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂
 
