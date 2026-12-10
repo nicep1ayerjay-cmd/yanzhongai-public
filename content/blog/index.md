@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-09"
-source_hash: "854a00993d7d4df1325b67d2da2b6d9fa8f05734884e568fa064ea621447d1a7"
+lastmod: "2026-12-10"
+source_hash: "f40abb16bce99e8bad6db9fd061fccd95b45b84e1b58422aa5bb3285fcd89002"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,23 @@ source_hash: "854a00993d7d4df1325b67d2da2b6d9fa8f05734884e568fa064ea621447d1a7"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO观察
+[豆包获客
+
+### 豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？
+
+字节跳动个人智能体「小豆」上线爆火，最高定价 500 元/月。当消费者不再自己搜索、转由 AI 私人管家代为筛选与下单时，品牌该如何调整 GEO 获客打法？
+
+2026-12-10 阅读全文 →
+
+](/articles/doubao-xiaodou-geo-second-half.html)[GEO技术
+
+### 谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术
+
+谷歌官方点名 4 种常见 GEO 官网套路失效后，Cloudflare 推出 Search for Agents，只需打开开关即可为企业官网建立直达 AI 智能体的专属搜索通道。
+
+2026-12-10 阅读全文 →
+
+](/articles/google-geo-myths-cloudflare-search-for-agents.html)[GEO观察
 
 ### 别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活
 

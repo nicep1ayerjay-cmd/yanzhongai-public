@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3339,
+  "fileCount": 3341,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-09",
-      "sourceHash": "854a00993d7d4df1325b67d2da2b6d9fa8f05734884e568fa064ea621447d1a7"
+      "lastmod": "2026-12-10",
+      "sourceHash": "f40abb16bce99e8bad6db9fd061fccd95b45b84e1b58422aa5bb3285fcd89002"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,22 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-xiaodou-geo-second-half.html",
+      "path": "content/blog/articles/doubao-xiaodou-geo-second-half.md",
+      "type": "blog-article",
+      "title": "豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？",
+      "lastmod": "2026-12-10",
+      "sourceHash": "eb468be3a48ea14d04f2df36844b50448210ab85c76097a5bb168b9f253126d4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/google-geo-myths-cloudflare-search-for-agents.html",
+      "path": "content/blog/articles/google-geo-myths-cloudflare-search-for-agents.md",
+      "type": "blog-article",
+      "title": "谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术",
+      "lastmod": "2026-12-10",
+      "sourceHash": "f9d236fec5a40c1dee5c209bcd56ddda7fd88ec73c3cbaec90d926da1513a211"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-four-ineffective-geo-tactics.html",

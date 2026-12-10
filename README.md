@@ -1748,6 +1748,8 @@
 
 ## 言中行业文章
 
+- [谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术](content/blog/articles/google-geo-myths-cloudflare-search-for-agents.md)
+- [豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？](content/blog/articles/doubao-xiaodou-geo-second-half.md)
 - [2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了](content/blog/articles/wpp-ai-search-ads-2027-geo.md)
 - [别再交 GEO 智商税了！谷歌官方点名这 4 种做法全是白忙活](content/blog/articles/google-four-ineffective-geo-tactics.md)
 - [任务状态机 + 临时授权：如何用工程手段杜绝外包扯皮？](content/blog/articles/task-state-machine-temporary-authorization.md)
@@ -1766,8 +1768,6 @@
 - [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
 - [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md)
 - [我已经反馈过信息错误了，豆包还是说错，怎么办？](content/blog/articles/doubao-error-persists-after-feedback.md)
-- [有没有专门帮企业处理豆包信息错误的公司？](content/blog/articles/companies-fixing-doubao-business-information.md)
-- [用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位](content/blog/articles/ai-poster-human-refinement.md)
 
 ## 公开项目说明
 
