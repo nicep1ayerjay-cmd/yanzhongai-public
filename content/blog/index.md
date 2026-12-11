@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-10"
-source_hash: "f40abb16bce99e8bad6db9fd061fccd95b45b84e1b58422aa5bb3285fcd89002"
+lastmod: "2026-12-11"
+source_hash: "e4c259802940b40f44b212a1e00ecd893135bf7e2daa9ecf6750e7bf9f504bdb"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,15 @@ source_hash: "f40abb16bce99e8bad6db9fd061fccd95b45b84e1b58422aa5bb3285fcd89002"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[豆包获客
+[GEO观察
+
+### 别再被 GEO、AEO 这些新词忽悠了！谷歌 12·1 官方定调：AI 搜索没有单独规则，本质还是把内容做好
+
+最近半年，只要你稍微关注点互联网营销、企业官网或者内容运营，手机里大概率逃不开一堆听起来高深莫测的英文缩写：
+
+2026-12-11 阅读全文 →
+
+](/articles/google-december-ai-search-geo-guidance.html)[豆包获客
 
 ### 豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？
 

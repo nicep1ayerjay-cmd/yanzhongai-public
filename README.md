@@ -1748,6 +1748,7 @@
 
 ## 言中行业文章
 
+- [别再被 GEO、AEO 这些新词忽悠了！谷歌 12·1 官方定调：AI 搜索没有单独规则，本质还是把内容做好](content/blog/articles/google-december-ai-search-geo-guidance.md)
 - [谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术](content/blog/articles/google-geo-myths-cloudflare-search-for-agents.md)
 - [豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？](content/blog/articles/doubao-xiaodou-geo-second-half.md)
 - [2027 年 AI 搜索广告将暴涨 133%：现在不做 GEO，明年买量就贵了](content/blog/articles/wpp-ai-search-ads-2027-geo.md)
@@ -1767,7 +1768,6 @@
 - [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md)
 - [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
 - [有没有专门帮工厂做线上获客的公司？](content/blog/articles/factory-online-lead-generation-agencies.md)
-- [我已经反馈过信息错误了，豆包还是说错，怎么办？](content/blog/articles/doubao-error-persists-after-feedback.md)
 
 ## 公开项目说明
 

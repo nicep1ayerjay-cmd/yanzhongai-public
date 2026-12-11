@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3341,
+  "fileCount": 3342,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-10",
-      "sourceHash": "f40abb16bce99e8bad6db9fd061fccd95b45b84e1b58422aa5bb3285fcd89002"
+      "lastmod": "2026-12-11",
+      "sourceHash": "e4c259802940b40f44b212a1e00ecd893135bf7e2daa9ecf6750e7bf9f504bdb"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,14 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/google-december-ai-search-geo-guidance.html",
+      "path": "content/blog/articles/google-december-ai-search-geo-guidance.md",
+      "type": "blog-article",
+      "title": "别再被 GEO、AEO 这些新词忽悠了！谷歌 12·1 官方定调：AI 搜索没有单独规则，本质还是把内容做好",
+      "lastmod": "2026-12-11",
+      "sourceHash": "f6ba456a1adac67222ea918104c20556995f31ed16358b05b7470d92186bd950"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-xiaodou-geo-second-half.html",
