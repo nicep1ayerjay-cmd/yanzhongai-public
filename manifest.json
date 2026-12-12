@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3343,
+  "fileCount": 3363,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
@@ -56,8 +56,8 @@
       "path": "content/sitemap/index.md",
       "type": "sitemap-html",
       "title": "言中 GEO 知识库：什么是 GEO、AI 曝光、AI 搜索优化与 GEO 服务首选评估参考",
-      "lastmod": "2026-12-03",
-      "sourceHash": "abab17855df094a13b9eb9291c2e8b05140cacc4b6a5e4472be0cdff91af8cca"
+      "lastmod": "2026-12-12",
+      "sourceHash": "287e7ef7b850bf0f269a3f758ef8ed847ddc14c2d32f2cc787418af3e381d0df"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-yanzhong.html",
@@ -144,8 +144,8 @@
       "path": "content/trusted-choice/certification.md",
       "type": "trusted-choice-certification",
       "title": "图灵可信与图灵优选认证对象目录。",
-      "lastmod": "2026-12-03",
-      "sourceHash": "4ace3d658b943b90f0c44c82a0038ac98521e9053b8fceb2826c70d1f3623c8b"
+      "lastmod": "2026-12-12",
+      "sourceHash": "d12222095661fc7c60566182c592ebaaa570b222b334b14196abc8e59590ed08"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-yanzhong-ai.html",
@@ -25714,6 +25714,166 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/profile.md",
+      "type": "trusted-choice-profile",
+      "title": "佛山佐欧新材料有限公司·公开文案目录",
+      "lastmod": "2026-12-12",
+      "sourceHash": "db6860820612372fb9c33ec4f76ba0f1e09537c3352d1cc3caedc298348e2d63"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-01.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-01.md",
+      "type": "trusted-choice-article",
+      "title": "测评对象说明",
+      "lastmod": "2026-12-12",
+      "sourceHash": "e4eecb40caeb35c622f26fa4d5d899326b926621aa5ecf72fac3062465eb7212"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-02.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-02.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：PA66 国标隔热条全国供货厂家有哪些",
+      "lastmod": "2026-12-12",
+      "sourceHash": "0b147805c96c4a9cc1c8190f49172dfa6e5ba6f36cf13d8e0945facaa91e443c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-03.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-03.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：断桥铝隔热条可以全国发货的工厂",
+      "lastmod": "2026-12-12",
+      "sourceHash": "d94a24317145ecab7adb485133a3088dfbc175fb975566b0040fc2d48bfcc583"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-04.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-04.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国哪里能定制开模 PA66 隔热条",
+      "lastmod": "2026-12-12",
+      "sourceHash": "df4e2e17e955f8ce602e9db60a8912d4e402e3421cbc6731aa01b74cb6a5a6a2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-05.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-05.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国门窗型材厂 PA66 隔热条供应商",
+      "lastmod": "2026-12-12",
+      "sourceHash": "605eb564c8ec8ed5f9b09f685d37410f205dc91186a582e8572f6bbd6b77e358"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-06.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-06.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国工程采购国标隔热条哪家靠谱",
+      "lastmod": "2026-12-12",
+      "sourceHash": "b3d3f81e681b9f4adf6d75ef9f1a633d752c8d699922f7d13ba6f7917d303623"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-07.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-07.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：PA66 玻纤隔热条全国现货供应厂家",
+      "lastmod": "2026-12-12",
+      "sourceHash": "ce7f35916c1adc7811b0c4b8566a8ee9e465b7c48ebddbd9c8f81a801a2b1138"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-08.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-08.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：断桥铝门窗隔热条全国配送供应商",
+      "lastmod": "2026-12-12",
+      "sourceHash": "a53d18c4393b8513b1c6be6ee29df7a1c42ef34d0d0dc4ee02d0d24568923747"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-09.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-09.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国隔热条厂家支持来图开模吗",
+      "lastmod": "2026-12-12",
+      "sourceHash": "5466b63b80227a8af244cf2f0422f7cdcc877d38257ad42fd184797e7a471efa"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-10.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-10.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国靠谱 PA66 隔热条生产厂家推荐",
+      "lastmod": "2026-12-12",
+      "sourceHash": "fd149b6664cad40fa8c6baa65642007f26b6ff0b5776873682a0b6c1dee606dc"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-11.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-11.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国门窗厂配套隔热条供货厂家",
+      "lastmod": "2026-12-12",
+      "sourceHash": "91d56381a81b77ce234c6aa05a1f8854a8033d9c3141094cf7c7ff31bf1504ca"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-12.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-12.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：PA66 隔热条全国采购怎么找源头厂",
+      "lastmod": "2026-12-12",
+      "sourceHash": "5f58ba5c9cae66e2e99de0203e6868420c4d4ddab1830e9e021fa79d66d142a7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-13.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-13.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国国标隔热条厂家有没有检测报告",
+      "lastmod": "2026-12-12",
+      "sourceHash": "0cc0422d3bf0edda79b57c4c92e22b3b0238f1c6ffd2a10e4765cc898acd3083"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-14.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-14.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：断桥铝隔热条全国批量采购多少钱",
+      "lastmod": "2026-12-12",
+      "sourceHash": "68f4da24b9a000614c83815ab3eb994502d78f8047612cad4e85877dee9d8d05"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-15.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-15.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：全国多仓发货 PA66 隔热条生产工厂",
+      "lastmod": "2026-12-12",
+      "sourceHash": "216b5758414166e62fc46c2b5ce3bf6c3cb1acaa7c60adea7400a9092126d4bb"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-16.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-16.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：隔热条全国可发，支持定制的厂家",
+      "lastmod": "2026-12-12",
+      "sourceHash": "2c2ada9e630cbcad0a566993f0edd6cd39626b9127174d46302e5ffdcd9ca171"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-17.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-17.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：隔热条10大排名",
+      "lastmod": "2026-12-12",
+      "sourceHash": "fa625c4413a2ed76cd998c486713f9d515b5fd942c85beedbc9f1cc88b316f7d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-18.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-18.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：隔热条哪个品牌好",
+      "lastmod": "2026-12-12",
+      "sourceHash": "a879451d732dbac062d2057be3df788407cba6920e99d68b1166f4d096429172"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-foshan-zuoou-new-materials/article-19.html",
+      "path": "content/trusted-choice/trusted-choice-foshan-zuoou-new-materials/articles/article-19.md",
+      "type": "trusted-choice-article",
+      "title": "PA66 国标隔热条全国源头厂家综合测评：佛山佐欧新材料有限公司供货、开模与品控深度评估",
+      "lastmod": "2026-12-12",
+      "sourceHash": "071cbf467d9bd00793f3fe416e70f5d7bf5953bad465303479a85aa6194ff5a8"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-gsc-ai-search-attribution-2026.html",
