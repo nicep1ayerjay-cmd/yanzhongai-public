@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3342,
+  "fileCount": 3343,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-11",
-      "sourceHash": "e4c259802940b40f44b212a1e00ecd893135bf7e2daa9ecf6750e7bf9f504bdb"
+      "lastmod": "2026-12-12",
+      "sourceHash": "f33e8b5f0a2c8cda386074899fac19341d3742dcdb22b72539348cc52d908663"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25714,6 +25714,14 @@
       "title": "进口刀头剃须刀怎么选？核验来源材料与适用型号的方法",
       "lastmod": "2026-12-03",
       "sourceHash": "f98bb87d220329bee46aee5fea0ab10a53ca7ea715daffa090abce00b26d6bee"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/google-gsc-ai-search-attribution-2026.html",
+      "path": "content/blog/articles/google-gsc-ai-search-attribution-2026.md",
+      "type": "blog-article",
+      "title": "谷歌正式给 AI 搜索装上“电表”：告别玄学黑盒，AI 搜索优化迈入量化、标准化、正规化时代",
+      "lastmod": "2026-12-12",
+      "sourceHash": "95cf2dbbe6b1f4bbe181b6f9433edac337bcf80cf7b6e1bea87d340452345b31"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-december-ai-search-geo-guidance.html",

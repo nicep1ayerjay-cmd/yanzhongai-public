@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 3342 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 3343 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,7 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [谷歌正式给 AI 搜索装上“电表”：告别玄学黑盒，AI 搜索优化迈入量化、标准化、正规化时代](content/blog/articles/google-gsc-ai-search-attribution-2026.md) · [正式网页](https://www.yanzhongai.com/articles/google-gsc-ai-search-attribution-2026.html)
 - [别再被 GEO、AEO 这些新词忽悠了！谷歌 12·1 官方定调：AI 搜索没有单独规则，本质还是把内容做好](content/blog/articles/google-december-ai-search-geo-guidance.md) · [正式网页](https://www.yanzhongai.com/articles/google-december-ai-search-geo-guidance.html)
 - [豆包「小豆」最高 500 元/月爆火：当用户不再自己搜索，品牌该怎么做 GEO？](content/blog/articles/doubao-xiaodou-geo-second-half.md) · [正式网页](https://www.yanzhongai.com/articles/doubao-xiaodou-geo-second-half.html)
 - [谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术](content/blog/articles/google-geo-myths-cloudflare-search-for-agents.md) · [正式网页](https://www.yanzhongai.com/articles/google-geo-myths-cloudflare-search-for-agents.html)
