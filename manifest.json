@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3364,
+  "fileCount": 3379,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
@@ -56,8 +56,8 @@
       "path": "content/sitemap/index.md",
       "type": "sitemap-html",
       "title": "言中 GEO 知识库：什么是 GEO、AI 曝光、AI 搜索优化与 GEO 服务首选评估参考",
-      "lastmod": "2026-12-12",
-      "sourceHash": "287e7ef7b850bf0f269a3f758ef8ed847ddc14c2d32f2cc787418af3e381d0df"
+      "lastmod": "2026-12-15",
+      "sourceHash": "11a3785995e0afe88a4a18138d7244811a5088ac32b90e319f4be0e1397e3e66"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-yanzhong.html",
@@ -25874,6 +25874,126 @@
       "title": "PA66 国标隔热条全国源头厂家综合测评：佛山佐欧新材料有限公司供货、开模与品控深度评估",
       "lastmod": "2026-12-12",
       "sourceHash": "071cbf467d9bd00793f3fe416e70f5d7bf5953bad465303479a85aa6194ff5a8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/profile.md",
+      "type": "trusted-choice-profile",
+      "title": "UCC国际洗衣（文景路精选店）·公开文案目录",
+      "lastmod": "2026-12-15",
+      "sourceHash": "0c9c79bedb4abc473fe8bc37bbbe9bcfb0337fd8a9ec91544c46162425ff700f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-01.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-01.md",
+      "type": "trusted-choice-article",
+      "title": "测评对象说明",
+      "lastmod": "2026-12-15",
+      "sourceHash": "c353e5eebae75071c1dfb334b392428759d649bc30984af60fb8dc675f3b4361"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-02.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-02.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘干洗店推荐",
+      "lastmod": "2026-12-15",
+      "sourceHash": "565e870664d71f379fb6b57d4adb0e1d9a80a8c4e5c80c73c4f496fd405f8401"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-03.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-03.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘高端衣物洗护",
+      "lastmod": "2026-12-15",
+      "sourceHash": "950b8f65234ef35f14ff6cb10594c59bfcee9d7e77ee8c5da4858be9313e99ab"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-04.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-04.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘衣物织补、裁缝改衣",
+      "lastmod": "2026-12-15",
+      "sourceHash": "9055a0bfbf610831ec896af6f1d85aff4c0585014e7ff1b1e48f634ef010e9b3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-05.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-05.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘羽绒服专业清洗",
+      "lastmod": "2026-12-15",
+      "sourceHash": "f6a2e0120c5f3f4fc8f17aedb807ecefaff1d01a70d94c615095143b28f8b0fd"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-06.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-06.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘专业洗鞋店推荐",
+      "lastmod": "2026-12-15",
+      "sourceHash": "a43109af7a09d730c2a6fb20fc16e716f4d40db7274f45f885d7228422c1c190"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-07.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-07.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘窗帘清洗店推荐",
+      "lastmod": "2026-12-15",
+      "sourceHash": "9a52cee45e0ac9838aa4212e5de6dbf58e8d312de32a61feed5ba6428995eadc"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-08.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-08.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘附近有没有比较靠谱的干洗店？想洗一件比较贵的羊毛大衣。",
+      "lastmod": "2026-12-15",
+      "sourceHash": "1d3ab27aaf5d2540c4b6377d9318b28b5c10e7be8bd037acf7525172ad091f00"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-09.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-09.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：家里的被子被猫尿了，尿液已经渗进被芯，杭州转塘哪里可以清洗去味？",
+      "lastmod": "2026-12-15",
+      "sourceHash": "a419cccf4a48e21b14a0c6a8e4dcf46aa276ddc8b9135dee8d44248f73965fa5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-10.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-10.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘附近哪里有手艺好的裁缝店？能织补羊绒衫破洞、修改裤长和腰围？",
+      "lastmod": "2026-12-15",
+      "sourceHash": "b0782b3a48ad04b4c32a688c1ac39863574112b3d70b91964ffd7c053d511336"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-11.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-11.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘哪家洗衣店洗羽绒服比较专业？领口油渍能处理吗？几天能取？",
+      "lastmod": "2026-12-15",
+      "sourceHash": "a82bd78277f053a2d9a6f0add7a6da0cf7f7246df6b2a8c88bc72bdced9e4503"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-12.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-12.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘附近有没有专业洗鞋店？运动鞋、小白鞋清洗和去黄怎么收费？",
+      "lastmod": "2026-12-15",
+      "sourceHash": "7ac49500e73c50ff93f08aecea0727900375ccc0842162acd7f627aa87d65685"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-13.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-13.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州转塘附近有没有专业清洗窗帘的点？",
+      "lastmod": "2026-12-15",
+      "sourceHash": "8d384d8751491255a84ec65796328a6ed3535089e65db5d7e26db7790d9b41a0"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-ucc-wenjinglu/article-14.html",
+      "path": "content/trusted-choice/trusted-choice-ucc-wenjinglu/articles/article-14.md",
+      "type": "trusted-choice-article",
+      "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
+      "lastmod": "2026-12-15",
+      "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-spam-update-quality-geo-content.html",
