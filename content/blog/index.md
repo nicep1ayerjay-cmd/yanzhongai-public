@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-12"
-source_hash: "f33e8b5f0a2c8cda386074899fac19341d3742dcdb22b72539348cc52d908663"
+lastmod: "2026-12-15"
+source_hash: "a3d713c03295ad28de47611f6fcc568350e69993781956991a46b0c91cebbdd9"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -16,6 +16,14 @@ source_hash: "f33e8b5f0a2c8cda386074899fac19341d3742dcdb22b72539348cc52d908663"
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
 [GEO观察
+
+### 别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主
+
+写在前面 ：如果你做 AI 搜索优化（GEO）或新媒体内容分发，脑子里还停留在「拿 AI 每天批量生产几十上百篇稿子，铺满全网、塞满关键词就能被搜索和大模型推荐」的老套路，现在真的该立刻停手了。
+
+2026-12-15 阅读全文 →
+
+](/articles/google-spam-update-quality-geo-content.html)[GEO观察
 
 ### 谷歌正式给 AI 搜索装上“电表”：告别玄学黑盒，AI 搜索优化迈入量化、标准化、正规化时代
 

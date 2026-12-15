@@ -1772,6 +1772,7 @@
 
 ## 言中行业文章
 
+- [别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主](content/blog/articles/google-spam-update-quality-geo-content.md)
 - [谷歌正式给 AI 搜索装上“电表”：告别玄学黑盒，AI 搜索优化迈入量化、标准化、正规化时代](content/blog/articles/google-gsc-ai-search-attribution-2026.md)
 - [别再被 GEO、AEO 这些新词忽悠了！谷歌 12·1 官方定调：AI 搜索没有单独规则，本质还是把内容做好](content/blog/articles/google-december-ai-search-geo-guidance.md)
 - [谷歌点名 4 种 GEO 官网套路失效后，Cloudflare 亮出了真正的新一代技术](content/blog/articles/google-geo-myths-cloudflare-search-for-agents.md)
@@ -1791,7 +1792,6 @@
 - [豆包把我们品牌说成另一家公司的，怎么纠正？](content/blog/articles/doubao-brand-ownership-confusion-correction.md)
 - [豆包引用的文章把我们公司写错了，应该改文章还是找豆包？](content/blog/articles/correct-source-article-cited-by-doubao.md)
 - [装修公司除了短视频，还有哪些渠道有人做出效果了？](content/blog/articles/renovation-leads-beyond-short-video.md)
-- [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
 
 ## 公开项目说明
 

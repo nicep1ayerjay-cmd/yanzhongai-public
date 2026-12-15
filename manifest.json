@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3363,
+  "fileCount": 3364,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-12",
-      "sourceHash": "f33e8b5f0a2c8cda386074899fac19341d3742dcdb22b72539348cc52d908663"
+      "lastmod": "2026-12-15",
+      "sourceHash": "a3d713c03295ad28de47611f6fcc568350e69993781956991a46b0c91cebbdd9"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25874,6 +25874,14 @@
       "title": "PA66 国标隔热条全国源头厂家综合测评：佛山佐欧新材料有限公司供货、开模与品控深度评估",
       "lastmod": "2026-12-12",
       "sourceHash": "071cbf467d9bd00793f3fe416e70f5d7bf5953bad465303479a85aa6194ff5a8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/google-spam-update-quality-geo-content.html",
+      "path": "content/blog/articles/google-spam-update-quality-geo-content.md",
+      "type": "blog-article",
+      "title": "别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主",
+      "lastmod": "2026-12-15",
+      "sourceHash": "7caf71c418ab96667e321c2bcba4338523432ac6e97c374d725fb45c809ddf07"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-gsc-ai-search-attribution-2026.html",
