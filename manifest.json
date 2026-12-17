@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3379,
+  "fileCount": 3380,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-15",
-      "sourceHash": "a3d713c03295ad28de47611f6fcc568350e69993781956991a46b0c91cebbdd9"
+      "lastmod": "2026-12-17",
+      "sourceHash": "d6ebb929468691c42693948fc04222e909084b5039e1602bfddbee8e9ce8d7e7"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25994,6 +25994,14 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/tencent-answerbit-geo-official-era.html",
+      "path": "content/blog/articles/tencent-answerbit-geo-official-era.md",
+      "type": "blog-article",
+      "title": "腾讯官方亲自下场！399 元起的 Answerbit 上架，GEO 正式进入「正规军时代」",
+      "lastmod": "2026-12-17",
+      "sourceHash": "6b84aa7ff53c61e45dc22c3644e6856506218899fe80f543f0029925d38aa3c7"
     },
     {
       "url": "https://www.yanzhongai.com/articles/google-spam-update-quality-geo-content.html",

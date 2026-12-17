@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-15"
-source_hash: "a3d713c03295ad28de47611f6fcc568350e69993781956991a46b0c91cebbdd9"
+lastmod: "2026-12-17"
+source_hash: "d6ebb929468691c42693948fc04222e909084b5039e1602bfddbee8e9ce8d7e7"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,15 @@ source_hash: "a3d713c03295ad28de47611f6fcc568350e69993781956991a46b0c91cebbdd9"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO观察
+[GEO 行业观察
+
+### 腾讯官方亲自下场！399 元起的 Answerbit 上架，GEO 正式进入「正规军时代」
+
+写在前面 ：如果你现在问身边做生意的老板，什么是 AI 搜索优化（GEO），十个人里可能有八个会皱起眉头说：「那不就是找代运营花钱刷水文、口头包排第一的偏门路子吗？」但最近腾讯亲自下场，直接把这套玩法彻底改写了。
+
+2026-12-17 阅读全文 →
+
+](/articles/tencent-answerbit-geo-official-era.html)[GEO观察
 
 ### 别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主
 
