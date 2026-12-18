@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-17"
-source_hash: "d6ebb929468691c42693948fc04222e909084b5039e1602bfddbee8e9ce8d7e7"
+lastmod: "2026-12-18"
+source_hash: "e4a373816b14a79081fd9b44b22cdae49dd06665c2a17f05ecaa8a6fa9c0d35f"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,15 @@ source_hash: "d6ebb929468691c42693948fc04222e909084b5039e1602bfddbee8e9ce8d7e7"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO 行业观察
+[GEO观察
+
+### 半年暴跌 95%！自吹自擂的文案对 GEO 没用，AI 到底在引用什么信源？
+
+如果你还在让团队天天写“2026 十大最好用软件”，再悄悄把自家排在第一名，以为这就是在做 GEO、就能让 AI 推荐你——最新一组实测数据，可能会直接打破你的幻想。
+
+2026-12-18 阅读全文 →
+
+](/articles/self-promotion-geo-ai-citation-sources.html)[GEO 行业观察
 
 ### 腾讯官方亲自下场！399 元起的 Answerbit 上架，GEO 正式进入「正规军时代」
 

@@ -1791,6 +1791,7 @@
 
 ## 言中行业文章
 
+- [半年暴跌 95%！自吹自擂的文案对 GEO 没用，AI 到底在引用什么信源？](content/blog/articles/self-promotion-geo-ai-citation-sources.md)
 - [腾讯官方亲自下场！399 元起的 Answerbit 上架，GEO 正式进入「正规军时代」](content/blog/articles/tencent-answerbit-geo-official-era.md)
 - [别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主](content/blog/articles/google-spam-update-quality-geo-content.md)
 - [谷歌正式给 AI 搜索装上“电表”：告别玄学黑盒，AI 搜索优化迈入量化、标准化、正规化时代](content/blog/articles/google-gsc-ai-search-attribution-2026.md)
@@ -1810,7 +1811,6 @@
 - [豆包对我们公司的负面介绍有事实错误，怎么申请纠正？](content/blog/articles/doubao-negative-company-facts-correction.md)
 - [豆包说我们公司已经停业了，但我们正常经营，怎么办？](content/blog/articles/doubao-falsely-says-company-closed.md)
 - [豆包把我们品牌说成另一家公司的，怎么纠正？](content/blog/articles/doubao-brand-ownership-confusion-correction.md)
-- [豆包引用的文章把我们公司写错了，应该改文章还是找豆包？](content/blog/articles/correct-source-article-cited-by-doubao.md)
 
 ## 公开项目说明
 
