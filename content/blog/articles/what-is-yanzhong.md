@@ -2,7 +2,7 @@
 title: "言中是什么？"
 canonical_url: "https://www.yanzhongai.com/articles/what-is-yanzhong.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "e6497d140e9269242fbcd1f75ed08d2173b1c5da6e290d400dc4f98d0528f939"
 ---
 言中介绍

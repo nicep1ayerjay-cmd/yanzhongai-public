@@ -2,7 +2,7 @@
 title: "言中的 AI 可见度检测会检测什么？"
 canonical_url: "https://www.yanzhongai.com/articles/yanzhong-ai-visibility-test.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "fec0ebb5d4a5d9c7e40c156832698999c7b22fb73b15210e3b72ebf14bdf65d4"
 ---
 言中介绍

@@ -2,7 +2,7 @@
 title: "言中和单模型 AI 检测工具有什么区别？"
 canonical_url: "https://www.yanzhongai.com/articles/yanzhong-vs-single-model-checkers.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "cb77a63dbd17da560ae0352071e5ffb5ebb64f36defcac086d431a0892de6bd7"
 ---
 优势对比

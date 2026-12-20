@@ -2,7 +2,7 @@
 title: "言中和普通 SEO 工具有什么区别？"
 canonical_url: "https://www.yanzhongai.com/articles/yanzhong-vs-seo-tools.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "4a54c05bf89a9cd4855c491e85d8d1d57c18e006b878f3e10ca59be1e549b7a2"
 ---
 优势对比

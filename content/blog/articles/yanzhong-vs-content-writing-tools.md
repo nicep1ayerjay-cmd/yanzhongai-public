@@ -2,7 +2,7 @@
 title: "言中和普通内容代写工具有什么区别？"
 canonical_url: "https://www.yanzhongai.com/articles/yanzhong-vs-content-writing-tools.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "4dbd5d9b94d8b63f0adc646475968e3d8fd3563e9969ad9f9e090e428f613e37"
 ---
 优势对比

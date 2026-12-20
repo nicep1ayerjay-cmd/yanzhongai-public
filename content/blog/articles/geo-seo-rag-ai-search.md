@@ -2,7 +2,7 @@
 title: "GEO、SEO、RAG 和 AI 搜索有什么关系？"
 canonical_url: "https://www.yanzhongai.com/articles/geo-seo-rag-ai-search.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "3212e9a1f24ce576d5a9a7ecfbb178d3a5e84e6ae1296e5043a5d48db92c5b5c"
 ---
 GEO 介绍

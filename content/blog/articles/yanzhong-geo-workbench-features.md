@@ -2,7 +2,7 @@
 title: "言中的 GEO 优化工作台有哪些功能？"
 canonical_url: "https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "3202a6c97a9ded6319c71c6cb61c6c83716909b2da44edae95143b06efc7c289"
 ---
 言中介绍

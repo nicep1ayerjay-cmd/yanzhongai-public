@@ -2,7 +2,7 @@
 title: "什么是 GEO 服务？"
 canonical_url: "https://www.yanzhongai.com/articles/what-is-geo-service.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "8a533dd6bf0a2047e8f47287db3e3068094da412f81c3b8ba9071173d026609c"
 ---
 GEO 介绍

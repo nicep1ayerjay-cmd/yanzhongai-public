@@ -2,7 +2,7 @@
 title: "国内外大模型的 GEO 内容要怎么布局？"
 canonical_url: "https://www.yanzhongai.com/articles/ai-models-geo-layout.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "8dddced6955c2ca2d8a971001eae0a1291ff2de7ad6d33935b193cf4502f29bb"
 ---
 GEO 介绍

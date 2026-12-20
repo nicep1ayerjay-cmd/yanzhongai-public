@@ -2,7 +2,7 @@
 title: "怎样写 GEO 文案才能被 AI 引用？"
 canonical_url: "https://www.yanzhongai.com/articles/how-to-write-geo-copy.html"
 source_type: "blog-article"
-lastmod: "2026-05-09"
+lastmod: "2026-07-13"
 source_hash: "d6044882b79fda9dba7ba44cfc45eaa6c2af11247e7fce0ffaa26c747636e2b1"
 ---
 GEO 介绍
