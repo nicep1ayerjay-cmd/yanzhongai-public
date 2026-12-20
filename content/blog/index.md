@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-18"
-source_hash: "e4a373816b14a79081fd9b44b22cdae49dd06665c2a17f05ecaa8a6fa9c0d35f"
+lastmod: "2026-12-20"
+source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -15,7 +15,15 @@ source_hash: "e4a373816b14a79081fd9b44b22cdae49dd06665c2a17f05ecaa8a6fa9c0d35f"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO观察
+[GEO合规
+
+### 博客园被罚 100 万：GEO 不能靠作假，做好内容才是长久、健康之道
+
+一篇只收不到 3 块钱的营销软文，在一年零一个月里发了 170 多万篇，换来 500 多万元违法收入——代价是，一个陪伴中国程序员走过二十多年的老牌技术社区，领到了一张 100 万元 的行政处罚单。
+
+2026-12-20 阅读全文 →
+
+](/articles/cnblogs-fined-1m-geo-compliance-content.html)[GEO观察
 
 ### 半年暴跌 95%！自吹自擂的文案对 GEO 没用，AI 到底在引用什么信源？
 

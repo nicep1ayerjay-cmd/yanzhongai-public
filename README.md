@@ -1791,6 +1791,7 @@
 
 ## 言中行业文章
 
+- [博客园被罚 100 万：GEO 不能靠作假，做好内容才是长久、健康之道](content/blog/articles/cnblogs-fined-1m-geo-compliance-content.md)
 - [半年暴跌 95%！自吹自擂的文案对 GEO 没用，AI 到底在引用什么信源？](content/blog/articles/self-promotion-geo-ai-citation-sources.md)
 - [腾讯官方亲自下场！399 元起的 Answerbit 上架，GEO 正式进入「正规军时代」](content/blog/articles/tencent-answerbit-geo-official-era.md)
 - [别再发 GEO 水文了！谷歌 28 小时闪电清场，发稿铁律只剩八个字：以精为主，以真实为主](content/blog/articles/google-spam-update-quality-geo-content.md)
@@ -1810,7 +1811,6 @@
 - [做个自由的“赛博搭档”：没有固定工时，想接就接，随时下线](content/blog/articles/flexible-cyber-partner-ai-gigs.md)
 - [豆包对我们公司的负面介绍有事实错误，怎么申请纠正？](content/blog/articles/doubao-negative-company-facts-correction.md)
 - [豆包说我们公司已经停业了，但我们正常经营，怎么办？](content/blog/articles/doubao-falsely-says-company-closed.md)
-- [豆包把我们品牌说成另一家公司的，怎么纠正？](content/blog/articles/doubao-brand-ownership-confusion-correction.md)
 
 ## 公开项目说明
 

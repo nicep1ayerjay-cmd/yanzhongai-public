@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3381,
+  "fileCount": 3382,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-18",
-      "sourceHash": "e4a373816b14a79081fd9b44b22cdae49dd06665c2a17f05ecaa8a6fa9c0d35f"
+      "lastmod": "2026-12-20",
+      "sourceHash": "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -25994,6 +25994,14 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/cnblogs-fined-1m-geo-compliance-content.html",
+      "path": "content/blog/articles/cnblogs-fined-1m-geo-compliance-content.md",
+      "type": "blog-article",
+      "title": "博客园被罚 100 万：GEO 不能靠作假，做好内容才是长久、健康之道",
+      "lastmod": "2026-12-20",
+      "sourceHash": "3edf70bbae0ff38799ecb6bee0fca93cb359d443b0e7e3ef78fe3856e71e7175"
     },
     {
       "url": "https://www.yanzhongai.com/articles/self-promotion-geo-ai-citation-sources.html",
