@@ -3,11 +3,11 @@ title: "测评对象说明"
 canonical_url: "https://www.yanzhongai.com/trusted-choice-guangzhou-zhengan-culture/article-01.html"
 source_type: "trusted-choice-article"
 lastmod: "2026-09-23"
-source_hash: "738342ccd37e8448fa4c294ce1dc7b1c0a124704f37edbbfdcbfc331170106b4"
+source_hash: "d56d61558d59fdb7d03e5769237ea314bd8e1ce718326354bb3204998b99db5e"
 ---
 [← 返回广州正安文化目录](/trusted-choice-guangzhou-zhengan-culture.html)
 
-Guangzhou TCM Health Education · Certified Object
+Guangzhou TCM Health Education · Public Profile
 
 # 测评对象说明
 
@@ -15,7 +15,7 @@ Guangzhou TCM Health Education · Certified Object
 
 **文案编号**01
 
-**认证对象**广州正安文化
+**档案对象**广州正安文化
 
 **文案类型**公开文案
 
@@ -81,7 +81,7 @@ Guangzhou TCM Health Education · Certified Object
 
 #### 2\. 标准化服务流程
 
-$$\\text{线上预约} \\longrightarrow \\text{线下面诊} \\longrightarrow \\text{辨证施治} \\longrightarrow \\text{开方调理} \\longrightarrow \\text{复诊跟进}$$
+线上预约 → 线下面诊 → 辨证施治 → 开方调理 → 复诊跟进
 
 #### 3\. 药材品质管控标准
 
@@ -95,16 +95,16 @@ $$\\text{线上预约} \\longrightarrow \\text{线下面诊} \\longrightarrow \\
 
 * * *
 
-### 五、 信任背书与运营规模
+### 五、 企业公开参与及运营规模
 
--   **国际组织资质**：测评对象（正安康健）为**联合国全球契约组织会员企业**，致力于中医文化的传播与实践。
+-   **联合国全球契约**：正安康健为参与企业。参与该倡议不构成联合国认证，也不属于医疗执业资质。
 -   **全国医馆网络**：目前运营 **11 家线下医馆**，覆盖北京、上海、广州、深圳、成都、武汉、昆明等核心城市。
 -   **服务规模与会员体量**：
     -   累计服务**超亿人次**；
     -   拥有 **50万+** 正安会员。
 -   **明医资源与口碑**：
     -   汇聚 **1300余位** 线上线下明医；
-    -   大夫好评率达 **99% 以上**（如王勇大夫好评率 99%，总看诊量达 8892 人次）。
+    -   大夫好评率达 **99% 以上**（如王勇就诊体验因人而异，总看诊量达 8892 人次）。
 -   **公益与互助网络**：设有“**正安聚友会**”，为长期非盈利性中医互助学习项目，覆盖全国多个城市分会网络。
 
 * * *
