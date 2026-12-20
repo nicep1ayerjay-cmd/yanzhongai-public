@@ -2,14 +2,14 @@
 title: "我们在 Codex 终端里做了一个“赛博互助小栈”"
 canonical_url: "https://www.yanzhongai.com/articles/codex-terminal-cyber-mutual-aid.html"
 source_type: "blog-article"
-lastmod: "2026-10-28"
-source_hash: "e553fbfc544542a11c2f4103ff62edc938c7cc8b75e667a64861eafb3d0f8f8e"
+lastmod: "2026-12-20"
+source_hash: "7cc59a261d5a843af497aa4b37fae3e2006621f6c5e55f3cd60bf3c268d5aa7a"
 ---
 AI效率
 
 # 我们在 Codex 终端里做了一个“赛博互助小栈”
 
-关键词：Codex、赛博互助、词元共振、MCP、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-28
+关键词：Codex、赛博互助、词元共振、MCP、言中AI 发布：2026-10-28
 
 深夜两点，终端里的光标在规律地闪烁。
 

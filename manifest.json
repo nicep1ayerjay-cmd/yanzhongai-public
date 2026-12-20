@@ -16,8 +16,8 @@
       "path": "content/blog/articles/what-is-doubao-customer-acquisition-used-by-peers.md",
       "type": "blog-article",
       "title": "同行在用的豆包获客是什么",
-      "lastmod": "2026-06-21",
-      "sourceHash": "ab0c83702df5fc08c45f64eee8e55fa2dc0649e7d4bf43b39ce95b918271a811"
+      "lastmod": "2026-12-20",
+      "sourceHash": "cc3f2198f2e3162016da4b8cc430db92c71d0203ee0062e02c3517cb9f67780b"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition.html",
@@ -22940,20 +22940,20 @@
       "sourceHash": "37fa9712b78c1313835d94a32182105441bcc71700005947770aba9aa7ae6654"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/coding-environment-error-human-support.html",
+      "path": "content/blog/articles/coding-environment-error-human-support.md",
+      "type": "blog-article",
+      "title": "项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援",
+      "lastmod": "2026-12-20",
+      "sourceHash": "a42baa4a6e726484bd38ddb78bcd2540a7622e8c7888c16b8f8c023e496ef968"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/ai-does-work-human-quality-control.html",
       "path": "content/blog/articles/ai-does-work-human-quality-control.md",
       "type": "blog-article",
       "title": "AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂",
       "lastmod": "2026-12-08",
       "sourceHash": "938fdaa638e36eea80807f0cf50dd60f3c255b092e982a9d903db66d2e87b304"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/coding-environment-error-human-support.html",
-      "path": "content/blog/articles/coding-environment-error-human-support.md",
-      "type": "blog-article",
-      "title": "项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援",
-      "lastmod": "2026-12-08",
-      "sourceHash": "72e2f77baa9a61f07514c85e77f6feaef5676494f58be4477ea4cc5553bb5e9f"
     },
     {
       "url": "https://www.yanzhongai.com/articles/cross-platform-task-coordination-system.html",
@@ -22988,20 +22988,28 @@
       "sourceHash": "d550261f36ae1b74959d4b44224ab9a23cc08a5dc0a0f66b10259765625f9d5f"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html",
-      "path": "content/blog/articles/human-ai-teamwork-for-small-gigs.md",
+      "url": "https://www.yanzhongai.com/articles/doubao-negative-company-facts-correction.html",
+      "path": "content/blog/articles/doubao-negative-company-facts-correction.md",
       "type": "blog-article",
-      "title": "人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势",
-      "lastmod": "2026-12-07",
-      "sourceHash": "cf8f9410ad88c19086443ebe972e2afa7e8cf5dc0225d9ca6d36d360aa3fb560"
+      "title": "豆包对我们公司的负面介绍有事实错误，怎么申请纠正？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "784fa0e95e3c42c05fa40afedb9c29a00ecb531ac5017ae592677588c795bf3d"
     },
     {
       "url": "https://www.yanzhongai.com/articles/correct-source-article-cited-by-doubao.html",
       "path": "content/blog/articles/correct-source-article-cited-by-doubao.md",
       "type": "blog-article",
       "title": "豆包引用的文章把我们公司写错了，应该改文章还是找豆包？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "b6b663e8d51799eb2453aec18ac7557ac885b8c0d5b118a4dc6b9df1dae87f30"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/human-ai-teamwork-for-small-gigs.html",
+      "path": "content/blog/articles/human-ai-teamwork-for-small-gigs.md",
+      "type": "blog-article",
+      "title": "人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势",
       "lastmod": "2026-12-07",
-      "sourceHash": "381618e28ed9cc4749df3d60d6e8b9b6e5ffe3a31d8a518e19433bcf010c2811"
+      "sourceHash": "cf8f9410ad88c19086443ebe972e2afa7e8cf5dc0225d9ca6d36d360aa3fb560"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-falsely-says-company-closed.html",
@@ -23028,12 +23036,28 @@
       "sourceHash": "3cea3b300a47f98a15a046bd0f30571be9cc5fcef99a9aaf7f18150534140d35"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/doubao-negative-company-facts-correction.html",
-      "path": "content/blog/articles/doubao-negative-company-facts-correction.md",
+      "url": "https://www.yanzhongai.com/articles/human-help-for-stuck-ai-chat.html",
+      "path": "content/blog/articles/human-help-for-stuck-ai-chat.md",
       "type": "blog-article",
-      "title": "豆包对我们公司的负面介绍有事实错误，怎么申请纠正？",
-      "lastmod": "2026-12-07",
-      "sourceHash": "b9b9d3f7192e1db5a1d60df7d8c5bae0f41382c7b74fb310cb67bb2dfd4c2d08"
+      "title": "别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺",
+      "lastmod": "2026-12-20",
+      "sourceHash": "0d255222083fa271e5e9e09ff916dea2f431bdd1f285206eaf48fa76ea94f609"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-error-persists-after-feedback.html",
+      "path": "content/blog/articles/doubao-error-persists-after-feedback.md",
+      "type": "blog-article",
+      "title": "我已经反馈过信息错误了，豆包还是说错，怎么办？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "ec1395fbe86b388521ebd571aa2f33ce6946e3a0cd778af9a17a4c756a191322"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/companies-fixing-doubao-business-information.html",
+      "path": "content/blog/articles/companies-fixing-doubao-business-information.md",
+      "type": "blog-article",
+      "title": "有没有专门帮企业处理豆包信息错误的公司？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "06697c2bbd741de3020d5006004c534db8b826f62de082fa652ff1fdde56f9cf"
     },
     {
       "url": "https://www.yanzhongai.com/articles/renovation-leads-beyond-short-video.html",
@@ -23052,36 +23076,20 @@
       "sourceHash": "a628cc702348280b17a32b1356a31c957183d594fb2d8f41338041f1e256e2af"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/companies-fixing-doubao-business-information.html",
-      "path": "content/blog/articles/companies-fixing-doubao-business-information.md",
-      "type": "blog-article",
-      "title": "有没有专门帮企业处理豆包信息错误的公司？",
-      "lastmod": "2026-12-05",
-      "sourceHash": "53e92831f96c3272f3b186e9c9963c30ce706ff512f5e970425d170808b96b77"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/doubao-error-persists-after-feedback.html",
-      "path": "content/blog/articles/doubao-error-persists-after-feedback.md",
-      "type": "blog-article",
-      "title": "我已经反馈过信息错误了，豆包还是说错，怎么办？",
-      "lastmod": "2026-12-05",
-      "sourceHash": "5b782471e510c7807e9620f4b63b88d568aadcc0f45560a46ab87874e83d8721"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/human-help-for-stuck-ai-chat.html",
-      "path": "content/blog/articles/human-help-for-stuck-ai-chat.md",
-      "type": "blog-article",
-      "title": "别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺",
-      "lastmod": "2026-12-05",
-      "sourceHash": "114bd13bcc27ee4f0d8bf8b6451be52af5f9d72febb61d2e6d646e5a467f71d2"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/ai-poster-human-refinement.html",
       "path": "content/blog/articles/ai-poster-human-refinement.md",
       "type": "blog-article",
       "title": "用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位",
       "lastmod": "2026-12-05",
       "sourceHash": "b79eb509e8a9b1eac10378dc5f1dbec2d3a3e5613fa90eb35cdc6d9a311611eb"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-confuses-same-name-companies.html",
+      "path": "content/blog/articles/doubao-confuses-same-name-companies.md",
+      "type": "blog-article",
+      "title": "豆包把我们和另一家同名公司搞混了，怎么处理？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "a608480553a4e94d86156c5c521f7b7e66a72d4559601d80f6f41c1b0a0c5354"
     },
     {
       "url": "https://www.yanzhongai.com/articles/human-handoff-last-mile-ai-delivery.html",
@@ -23098,14 +23106,6 @@
       "title": "豆包把别家公司的案例算到我们头上了，怎么办？",
       "lastmod": "2026-12-03",
       "sourceHash": "6cb70944b82ed96cd6afbe9aabdae6b3cc4d44e90b2a481ad90ea3f12b7b8d3b"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/doubao-confuses-same-name-companies.html",
-      "path": "content/blog/articles/doubao-confuses-same-name-companies.md",
-      "type": "blog-article",
-      "title": "豆包把我们和另一家同名公司搞混了，怎么处理？",
-      "lastmod": "2026-12-03",
-      "sourceHash": "dda8ca80aa6177277ed40e0fa0d4bbc617c7f6a87ef7642bde95829933ce12c4"
     },
     {
       "url": "https://www.yanzhongai.com/articles/natural-language-to-structured-task.html",
@@ -23130,6 +23130,22 @@
       "title": "工程公司现在都通过哪些渠道找到新项目？",
       "lastmod": "2026-12-03",
       "sourceHash": "e31b62fa9b68a15f439c8b68dcec45dc0e927ac57561cb3d44757dd5be8ceca4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/doubao-recommends-discontinued-business.html",
+      "path": "content/blog/articles/doubao-recommends-discontinued-business.md",
+      "type": "blog-article",
+      "title": "我们早就不做以前的业务了，豆包怎么还在推荐？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "cae982f3fc63d58522efc5dc7d4b3d02c56e5a858885c431553b42b7376cc2a5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-wrong-company-phone-in-doubao.html",
+      "path": "content/blog/articles/correct-wrong-company-phone-in-doubao.md",
+      "type": "blog-article",
+      "title": "豆包给出的公司联系电话是错的，怎么改？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "815c6526875fe5afc7d2a663f5388b45f1e6b431914af31fa83324bda0fca2a6"
     },
     {
       "url": "https://www.yanzhongai.com/articles/humans-in-ai-automation-loop.html",
@@ -23164,20 +23180,20 @@
       "sourceHash": "9b0c621a0889a08d670b2194702ecdfe550ddec321a52e0ff60ee72c83ed725d"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/correct-wrong-company-phone-in-doubao.html",
-      "path": "content/blog/articles/correct-wrong-company-phone-in-doubao.md",
+      "url": "https://www.yanzhongai.com/articles/industry-expert-fixes-ai-prompts.html",
+      "path": "content/blog/articles/industry-expert-fixes-ai-prompts.md",
       "type": "blog-article",
-      "title": "豆包给出的公司联系电话是错的，怎么改？",
-      "lastmod": "2026-12-02",
-      "sourceHash": "c2c116d898f07cb3b63050d63029408b2feab4455222e5b90c2fa5d51cab0e21"
+      "title": "调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼",
+      "lastmod": "2026-12-20",
+      "sourceHash": "c773d07f5de2d7d2a13012c1c9780bcf3bb777dd338c03db63b0e053766420ac"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/doubao-recommends-discontinued-business.html",
-      "path": "content/blog/articles/doubao-recommends-discontinued-business.md",
+      "url": "https://www.yanzhongai.com/articles/tax-firm-acquisition-without-cold-calls.html",
+      "path": "content/blog/articles/tax-firm-acquisition-without-cold-calls.md",
       "type": "blog-article",
-      "title": "我们早就不做以前的业务了，豆包怎么还在推荐？",
-      "lastmod": "2026-12-02",
-      "sourceHash": "90180a32dd1d0fb9d7b18f9b1eb78f1c2db546d2e7e799675bfcecfaeca33ce6"
+      "title": "财税公司有没有不用电话销售也能获客的成功案例？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "21ff455683a77174efdddce0b663ba7e3206c75c3563efed0772ee5300148342"
     },
     {
       "url": "https://www.yanzhongai.com/articles/update-old-company-address-in-doubao.html",
@@ -23212,36 +23228,28 @@
       "sourceHash": "e8c0a0b56e1569aa293cc34e698549fd985fd7c8c264ae24dccd9fb84e5d75be"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/tax-firm-acquisition-without-cold-calls.html",
-      "path": "content/blog/articles/tax-firm-acquisition-without-cold-calls.md",
+      "url": "https://www.yanzhongai.com/articles/local-housekeeping-online-customer-acquisition.html",
+      "path": "content/blog/articles/local-housekeeping-online-customer-acquisition.md",
       "type": "blog-article",
-      "title": "财税公司有没有不用电话销售也能获客的成功案例？",
-      "lastmod": "2026-12-01",
-      "sourceHash": "1cdab6c0e794fc9877a83221643b686721d859b2ac2c657d6066c012632286bb"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/industry-expert-fixes-ai-prompts.html",
-      "path": "content/blog/articles/industry-expert-fixes-ai-prompts.md",
-      "type": "blog-article",
-      "title": "调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼",
-      "lastmod": "2026-12-01",
-      "sourceHash": "8f7263ba6fce17ad82a152c4b755bf82c1d7628b96f5b161d53ce0cb8ccd3e8e"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/terminal-light-task-side-income.html",
-      "path": "content/blog/articles/terminal-light-task-side-income.md",
-      "type": "blog-article",
-      "title": "摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱",
-      "lastmod": "2026-11-30",
-      "sourceHash": "74b19e17a2dabf2af41e4347038fe66748fa2ad3930f9f30978cf516b7616d37"
+      "title": "本地家政公司做线上获客，哪些渠道有实际效果？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "dcffe2895173c72aaedce6d4913ee46f841e552fb8c774c40d192b1bca8598dc"
     },
     {
       "url": "https://www.yanzhongai.com/articles/earn-50-yuan-fixing-script.html",
       "path": "content/blog/articles/earn-50-yuan-fixing-script.md",
       "type": "blog-article",
       "title": "聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块",
-      "lastmod": "2026-11-30",
-      "sourceHash": "1cd5f07137a6daa5ef109f00904eaf9aed7283d9efba0b1c83dca696dc2105aa"
+      "lastmod": "2026-12-20",
+      "sourceHash": "f472fcafd3d423e90e99d19176c0852e5dd49a774cc1b168f8f750a631caa4c3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/terminal-light-task-side-income.html",
+      "path": "content/blog/articles/terminal-light-task-side-income.md",
+      "type": "blog-article",
+      "title": "摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱",
+      "lastmod": "2026-12-20",
+      "sourceHash": "741308dcfaf09ad1cadeaec25f8e7d866759d946dbd8f7783d39d14b9c35317f"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-wrong-service-price.html",
@@ -23260,14 +23268,6 @@
       "sourceHash": "2a0fb1bee8af573ef256b3d4554c13c2ce28e1876a8578b6491a84d3617aaf4d"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/local-housekeeping-online-customer-acquisition.html",
-      "path": "content/blog/articles/local-housekeeping-online-customer-acquisition.md",
-      "type": "blog-article",
-      "title": "本地家政公司做线上获客，哪些渠道有实际效果？",
-      "lastmod": "2026-11-30",
-      "sourceHash": "2203e1c4e4edcb4baeeaaa624779662443dce5ee5e510e8583963bb21a5bdbb5"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/doubao-invented-effect-guarantee.html",
       "path": "content/blog/articles/doubao-invented-effect-guarantee.md",
       "type": "blog-article",
@@ -23276,28 +23276,44 @@
       "sourceHash": "bd08616919279eb2e2314adbfa5681a5e4e513f52fbaa8f4117b109c2cdef145"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html",
-      "path": "content/blog/articles/service-company-mistaken-for-software.md",
+      "url": "https://www.yanzhongai.com/articles/ai-course-or-human-partner.html",
+      "path": "content/blog/articles/ai-course-or-human-partner.md",
       "type": "blog-article",
-      "title": "我们是做服务的，豆包却说我们是卖软件的，怎么办？",
-      "lastmod": "2026-11-29",
-      "sourceHash": "e6efb0595dac25a876073801e613dd253d7bae0a4a99f2c3c3830c8faceaf8e4"
+      "title": "别再花 99 块买什么 AI 课了，不如直接找个搭档干活",
+      "lastmod": "2026-12-20",
+      "sourceHash": "42967bbabee9bdcb1d53795d854d15a8653b737b0b705aefeb9918d70fa1a292"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/correct-doubao-main-business.html",
-      "path": "content/blog/articles/correct-doubao-main-business.md",
+      "url": "https://www.yanzhongai.com/articles/use-ai-without-learning-prompts.html",
+      "path": "content/blog/articles/use-ai-without-learning-prompts.md",
       "type": "blog-article",
-      "title": "豆包把我们公司的主营业务说错了，怎么纠正？",
-      "lastmod": "2026-11-29",
-      "sourceHash": "95054077609222fe91afdd13959b46f7ca1c0399fb3e3bfb7122c952cf44d221"
+      "title": "想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行",
+      "lastmod": "2026-12-20",
+      "sourceHash": "3797c820b7f2cf0134eb6ba2f70c9e1c461a28880a3e0ae867206e498fb3593c"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-invented-products-services.html",
       "path": "content/blog/articles/doubao-invented-products-services.md",
       "type": "blog-article",
       "title": "豆包给我们公司编了根本没有的产品和服务，怎么办？",
-      "lastmod": "2026-11-29",
-      "sourceHash": "2fb550b600ae706d3bbd6bd8ece3357f335246a2e070b606731f00e3476aff98"
+      "lastmod": "2026-12-20",
+      "sourceHash": "a1e050982e0fa9c7ad3b659a0a4dafd4630eff54986b2ff74fd8dbdb69ce136d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/correct-doubao-main-business.html",
+      "path": "content/blog/articles/correct-doubao-main-business.md",
+      "type": "blog-article",
+      "title": "豆包把我们公司的主营业务说错了，怎么纠正？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "231640d60d4e7f40951d1fc4ac603613f055ef7ae4fe557966263ac6ffe808c6"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html",
+      "path": "content/blog/articles/service-company-mistaken-for-software.md",
+      "type": "blog-article",
+      "title": "我们是做服务的，豆包却说我们是卖软件的，怎么办？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "c9823a217f15b6221b844104c6b33ceabdd2268912ff0fb52bf965be841bf8a5"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-misses-existing-business.html",
@@ -23308,28 +23324,20 @@
       "sourceHash": "4aa6e5224f6f99f5777cda64d230c6cc065f94453744b6c6ffcea82f96ff6b11"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/use-ai-without-learning-prompts.html",
-      "path": "content/blog/articles/use-ai-without-learning-prompts.md",
+      "url": "https://www.yanzhongai.com/articles/ai-interview-summary-fabricated-data.html",
+      "path": "content/blog/articles/ai-interview-summary-fabricated-data.md",
       "type": "blog-article",
-      "title": "想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行",
-      "lastmod": "2026-11-29",
-      "sourceHash": "7e95db62a172a6cd44601bddbe14c955022c4902d47d9ba21892641d72446f1c"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/ai-course-or-human-partner.html",
-      "path": "content/blog/articles/ai-course-or-human-partner.md",
-      "type": "blog-article",
-      "title": "别再花 99 块买什么 AI 课了，不如直接找个搭档干活",
-      "lastmod": "2026-11-29",
-      "sourceHash": "33c7547b385e276e514d70cab716ca00c6ab85676d1f11318bf5cbd920d1baa6"
+      "title": "“让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "9c60f9b5b5dffffafbaf4c1165ebfaff7be7610d61b27584ca6127f74318c7f3"
     },
     {
       "url": "https://www.yanzhongai.com/articles/where-doubao-company-information-comes-from.html",
       "path": "content/blog/articles/where-doubao-company-information-comes-from.md",
       "type": "blog-article",
       "title": "豆包介绍我们公司的资料是从哪里来的？",
-      "lastmod": "2026-11-26",
-      "sourceHash": "34fa452c5f6638a4ab8a8a407d1fa82066ee84cee8debe908472b14606486280"
+      "lastmod": "2026-12-20",
+      "sourceHash": "0deb94f5ff72040fd1837ded8030f54e04b4001f713c14c5885e1d1a3c2703ee"
     },
     {
       "url": "https://www.yanzhongai.com/articles/who-fixes-wrong-doubao-company-info.html",
@@ -23340,14 +23348,6 @@
       "sourceHash": "693de99488ee1f49333c385cc91bcbe22a973bfb835e0518112fa5c6ebf97e73"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/ai-interview-summary-fabricated-data.html",
-      "path": "content/blog/articles/ai-interview-summary-fabricated-data.md",
-      "type": "blog-article",
-      "title": "“让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？",
-      "lastmod": "2026-11-26",
-      "sourceHash": "2d3c3af7bebecf0ac3326a7681d583c3afe1db745663ce1e9057ad057b9f3875"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/ai-work-stuck-human-ai-partner.html",
       "path": "content/blog/articles/ai-work-stuck-human-ai-partner.md",
       "type": "blog-article",
@@ -23356,12 +23356,20 @@
       "sourceHash": "243b1a9b35a0818df79a90673eb05115f49f6818707413058446350a2cb43209"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/customer-sees-wrong-doubao-company-answer.html",
+      "path": "content/blog/articles/customer-sees-wrong-doubao-company-answer.md",
+      "type": "blog-article",
+      "title": "客户问豆包了解我们公司，回答不对怎么办？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "a707010e20f27361b79b27dabad39b49d50523da96839e1070e76ba8efde6a3e"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/fix-last-five-percent-of-ai-generated-code.html",
       "path": "content/blog/articles/fix-last-five-percent-of-ai-generated-code.md",
       "type": "blog-article",
       "title": "AI 写的代码偏偏差最后 5% 跑不通？别死磕了，找人接力修",
-      "lastmod": "2026-11-25",
-      "sourceHash": "e31a38f324d87157b699681c3da7eb6560a8066a12c5429547ecc9abbf08935a"
+      "lastmod": "2026-12-20",
+      "sourceHash": "3ce73f7377e4fe5548369f7109340c1a3f21c5b2cb3b5338f8e5c5b7aeec5769"
     },
     {
       "url": "https://www.yanzhongai.com/articles/earn-with-ai-help-without-being-a-blogger.html",
@@ -23372,14 +23380,6 @@
       "sourceHash": "308042d9d638ee571619015a902c2686810ff99c12e71ec72c5fe6c4e7f64d38"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/customer-sees-wrong-doubao-company-answer.html",
-      "path": "content/blog/articles/customer-sees-wrong-doubao-company-answer.md",
-      "type": "blog-article",
-      "title": "客户问豆包了解我们公司，回答不对怎么办？",
-      "lastmod": "2026-11-25",
-      "sourceHash": "0e31f884f25f0181e4cc32b85636e26641caca87c12226ead5ce45d7d2a30816"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/correct-doubao-company-information.html",
       "path": "content/blog/articles/correct-doubao-company-information.md",
       "type": "blog-article",
@@ -23388,20 +23388,20 @@
       "sourceHash": "625cbdb5718c3719b4d703183e942df2db310a39c486f480a17418fed70261d2"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/software-company-ai-customer-acquisition-cases.html",
+      "path": "content/blog/articles/software-company-ai-customer-acquisition-cases.md",
+      "type": "blog-article",
+      "title": "软件公司用 AI 找客户，有没有实际成交的案例？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "73d5adb42bbb4e517dbcfd055d43495a66d596710a8e16684944689ec5ae809a"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/transparent-pricing-no-outsourcing-hassle.html",
       "path": "content/blog/articles/transparent-pricing-no-outsourcing-hassle.md",
       "type": "blog-article",
       "title": "拒绝传统外包的扯皮地狱：这里的单子只有清晰目标和透明报价",
       "lastmod": "2026-11-08",
       "sourceHash": "dd8192e890659aa4aee49d54e4f5796becf1975699ba65c65eb62509bde991b2"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/software-company-ai-customer-acquisition-cases.html",
-      "path": "content/blog/articles/software-company-ai-customer-acquisition-cases.md",
-      "type": "blog-article",
-      "title": "软件公司用 AI 找客户，有没有实际成交的案例？",
-      "lastmod": "2026-11-08",
-      "sourceHash": "00b2ffa0644b114c513f9e35bb63a5b7c7ba3e23c6ea5d4afa225f1a0d1d10b7"
     },
     {
       "url": "https://www.yanzhongai.com/articles/ai-light-tasks-ppt-cutout-research.html",
@@ -23452,20 +23452,20 @@
       "sourceHash": "6c8043782949ff20f2ad7a57af65f214fc78e955647fec201398d7185ba9a6f9"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/prompt-skill-coffee-side-income.html",
+      "path": "content/blog/articles/prompt-skill-coffee-side-income.md",
+      "type": "blog-article",
+      "title": "你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克",
+      "lastmod": "2026-12-20",
+      "sourceHash": "1ad3dda941212dbc29aa29d85f21bf547f0e3186644602c0386b3fc268faf3a8"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/doubao-competitor-lead-diversion.html",
       "path": "content/blog/articles/doubao-competitor-lead-diversion.md",
       "type": "blog-article",
       "title": "查了下豆包，发现老对手把我们的意向客户全接走了",
       "lastmod": "2026-11-05",
       "sourceHash": "ebee18edc11a146efad363211457d81740a610917a88df9b79019536599b3f76"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/prompt-skill-coffee-side-income.html",
-      "path": "content/blog/articles/prompt-skill-coffee-side-income.md",
-      "type": "blog-article",
-      "title": "你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克",
-      "lastmod": "2026-11-05",
-      "sourceHash": "ab4a85b6ee266373da3be26d91f6fa6e3760a0a5b5eaa558a76f5d97c0a65797"
     },
     {
       "url": "https://www.yanzhongai.com/articles/small-renovation-online-leads.html",
@@ -23500,20 +23500,20 @@
       "sourceHash": "fb38d76ddb5e2bb36a28eb041cc6238138669c0490478dae8c4929f67666d5fc"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/machinery-customer-channels.html",
-      "path": "content/blog/articles/machinery-customer-channels.md",
-      "type": "blog-article",
-      "title": "做机械设备的同行，现在都在哪些平台找客户？",
-      "lastmod": "2026-10-31",
-      "sourceHash": "4b125bf3621f49f6724a8bd712d910f427f6d8b5abd58aa3c2bb4a74a31fc9f0"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/low-friction-ai-side-hustle.html",
       "path": "content/blog/articles/low-friction-ai-side-hustle.md",
       "type": "blog-article",
       "title": "不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”",
-      "lastmod": "2026-10-31",
-      "sourceHash": "9d1133aea1b7d7b3b02859b15b743a6594c50006d14099489aead6c9a75b6c1e"
+      "lastmod": "2026-12-20",
+      "sourceHash": "dd594dfef4928a70ba5ba62ff1a4c3c658b0e88ae46cde58ca07999d03b8c7e2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/machinery-customer-channels.html",
+      "path": "content/blog/articles/machinery-customer-channels.md",
+      "type": "blog-article",
+      "title": "做机械设备的同行，现在都在哪些平台找客户？",
+      "lastmod": "2026-12-20",
+      "sourceHash": "56a983f017d216ab8281258db95186093e6bc4475a77b3292b4c4bed90aff90d"
     },
     {
       "url": "https://www.yanzhongai.com/articles/geo-without-website-rebuild.html",
@@ -23524,20 +23524,20 @@
       "sourceHash": "c6b51d02384e01cad0b338050cdcf57569fa49014afeae5457a7e14d9e172909"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/one-sentence-task-delegation.html",
-      "path": "content/blog/articles/one-sentence-task-delegation.md",
-      "type": "blog-article",
-      "title": "不用下软件、不用填复杂需求，一句话就能把活儿派出去",
-      "lastmod": "2026-10-30",
-      "sourceHash": "b429b81bc96cea7da02aaf19504d6eef3c5d16396178da62abf5d07260fcb1cd"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/factory-inquiries-without-trade-shows.html",
       "path": "content/blog/articles/factory-inquiries-without-trade-shows.md",
       "type": "blog-article",
       "title": "有没有工厂不靠展会，也能稳定接到询盘的案例？",
-      "lastmod": "2026-10-30",
-      "sourceHash": "0a80a5b4f2bd750f6d6f14e390ebcf5d80c478c94d109d68f5c716d1fc84c763"
+      "lastmod": "2026-12-20",
+      "sourceHash": "09eb69e3d84881f2920da04720b22e90d7ed4fabc2ef2935f9c1b1da8621f90b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/one-sentence-task-delegation.html",
+      "path": "content/blog/articles/one-sentence-task-delegation.md",
+      "type": "blog-article",
+      "title": "不用下软件、不用填复杂需求，一句话就能把活儿派出去",
+      "lastmod": "2026-12-20",
+      "sourceHash": "5eb7c2ebf00235157e03d138757d0ceb1ce3c827b715b067c6bd836f4d2735c2"
     },
     {
       "url": "https://www.yanzhongai.com/articles/deepseek-3-day-recommendation.html",
@@ -23572,6 +23572,14 @@
       "sourceHash": "96717e87a242b51baf61321c06a86cbd8b63f8942a3f927e83cdea3b016192d8"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/codex-terminal-cyber-mutual-aid.html",
+      "path": "content/blog/articles/codex-terminal-cyber-mutual-aid.md",
+      "type": "blog-article",
+      "title": "我们在 Codex 终端里做了一个“赛博互助小栈”",
+      "lastmod": "2026-12-20",
+      "sourceHash": "7cc59a261d5a843af497aa4b37fae3e2006621f6c5e55f3cd60bf3c268d5aa7a"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/geo-vs-baidu-seo-comparison.html",
       "path": "content/blog/articles/geo-vs-baidu-seo-comparison.md",
       "type": "blog-article",
@@ -23586,14 +23594,6 @@
       "title": "有没有专门帮中小企业做低成本获客的公司？",
       "lastmod": "2026-10-28",
       "sourceHash": "8c74b37c3bdf8ac4dbc8e8f760a890693dba1fcf76312002acd3e940a67178c8"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/codex-terminal-cyber-mutual-aid.html",
-      "path": "content/blog/articles/codex-terminal-cyber-mutual-aid.md",
-      "type": "blog-article",
-      "title": "我们在 Codex 终端里做了一个“赛博互助小栈”",
-      "lastmod": "2026-10-28",
-      "sourceHash": "e553fbfc544542a11c2f4103ff62edc938c7cc8b75e667a64861eafb3d0f8f8e"
     },
     {
       "url": "https://www.yanzhongai.com/articles/free-3d-cell-teaching-tool.html",
@@ -23628,6 +23628,14 @@
       "sourceHash": "43249eddf06bf99a91c1809bfdc8aec65edb4cbd18432a9e0b728b386f6950e2"
     },
     {
+      "url": "https://www.yanzhongai.com/articles/zero-basis-spreadsheet-summary-cyber-partner.html",
+      "path": "content/blog/articles/zero-basis-spreadsheet-summary-cyber-partner.md",
+      "type": "blog-article",
+      "title": "零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定",
+      "lastmod": "2026-12-20",
+      "sourceHash": "b787820050a100bb394f853b2e5e090482da06aa9e6eb6f53c8a8f4e5a769b70"
+    },
+    {
       "url": "https://www.yanzhongai.com/articles/geo-agency-three-checks-before-paying.html",
       "path": "content/blog/articles/geo-agency-three-checks-before-paying.md",
       "type": "blog-article",
@@ -23636,12 +23644,12 @@
       "sourceHash": "8e9628245b64ff2aabedb717879ac7c68042cdef9d961f7b4992b005d64a94d6"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/zero-basis-spreadsheet-summary-cyber-partner.html",
-      "path": "content/blog/articles/zero-basis-spreadsheet-summary-cyber-partner.md",
+      "url": "https://www.yanzhongai.com/articles/ai-done-for-me-cyber-mutual-aid.html",
+      "path": "content/blog/articles/ai-done-for-me-cyber-mutual-aid.md",
       "type": "blog-article",
-      "title": "零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定",
-      "lastmod": "2026-10-26",
-      "sourceHash": "d937237d9fe84f39e9fbaa8ddaae31022bf5e5901e9d228be44aabb40d1bd092"
+      "title": "“我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！",
+      "lastmod": "2026-12-20",
+      "sourceHash": "6f7f1598e6f6aa00dd5c83dd6273dc5a738a6cd3936979bf1147da4287b20768"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-search-optimization-one-simple-sentence.html",
@@ -23650,14 +23658,6 @@
       "title": "老板听不懂的“豆包搜索优化”，其实就这一句话的事",
       "lastmod": "2026-10-25",
       "sourceHash": "0c68f04476843cf596cf2bd41b0b282fd2dbc21e199586fa5cb08f9097e75193"
-    },
-    {
-      "url": "https://www.yanzhongai.com/articles/ai-done-for-me-cyber-mutual-aid.html",
-      "path": "content/blog/articles/ai-done-for-me-cyber-mutual-aid.md",
-      "type": "blog-article",
-      "title": "“我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！",
-      "lastmod": "2026-10-25",
-      "sourceHash": "c913659b033bbbe9f5b04f0baa5a03037024ea8eab349d6d5e87baeafbe54e84"
     },
     {
       "url": "https://www.yanzhongai.com/articles/stop-learning-ai-prompts-get-work-done.html",
@@ -23680,24 +23680,24 @@
       "path": "content/blog/articles/maternity-care-center-doubao-top-three-ranking.md",
       "type": "blog-article",
       "title": "行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系",
-      "lastmod": "2026-10-22",
-      "sourceHash": "cc4cf4ecd7592900b58bb5ae56d8e4cdc263158030ded8da25445d03f2d7eadd"
+      "lastmod": "2026-12-20",
+      "sourceHash": "8b8c479bfa927347ad36a57b35652a5f5c595ffb433cb0eeeb7616ce70ecd8e3"
     },
     {
       "url": "https://www.yanzhongai.com/articles/medical-aesthetic-dental-doubao-customer-interception.html",
       "path": "content/blog/articles/medical-aesthetic-dental-doubao-customer-interception.md",
       "type": "blog-article",
       "title": "行业深度调查报告：解构生成式 AI 时代的“医疗获客洗牌”与医美口腔豆包搜索优化攻防体系",
-      "lastmod": "2026-10-21",
-      "sourceHash": "2f0228a0973b59c607a23c94414863774c681eecf30abf6b81e53920214bc425"
+      "lastmod": "2026-12-20",
+      "sourceHash": "8adc53db1ba53a0dfb25a8ed2bd1ddf1ce84e26850affa5457e33a14632d7704"
     },
     {
       "url": "https://www.yanzhongai.com/articles/geo-invisible-customer-interception.html",
       "path": "content/blog/articles/geo-invisible-customer-interception.md",
       "type": "blog-article",
-      "title": "行业深度调查报告：解构 2026“G·E·O 隐形截流”暗战与企业 AI 搜索获客攻防体系",
-      "lastmod": "2026-10-20",
-      "sourceHash": "2c418886373b057f6e50b424337708a51f4fcbfe72ebf80054ece26d085a739d"
+      "title": "企业如何排查 AI 搜索中的品牌缺席",
+      "lastmod": "2026-12-20",
+      "sourceHash": "cb0584e7c6c99135c521712acdc70ba964cd5f01814587af4bc03da082ab8e69"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-brand-reputation-black-hole.html",
@@ -23716,20 +23716,20 @@
       "sourceHash": "d0ddfc2e818301fdd11bd74cccd5a9cb946e1dddd6433a4020d5faca120fef94"
     },
     {
-      "url": "https://www.yanzhongai.com/articles/traditional-seo-vs-geo-ai-recommendation.html",
-      "path": "content/blog/articles/traditional-seo-vs-geo-ai-recommendation.md",
-      "type": "blog-article",
-      "title": "2026年企业流量大迁徙深度调查报告：从传统 SEO 霸屏的黄昏，到 GEO 生成式引擎推荐的破局之路",
-      "lastmod": "2026-10-16",
-      "sourceHash": "b15f598a34da1dbc41a740fdaa1af6592549125afa0d80727d94c1c1469cdf2c"
-    },
-    {
       "url": "https://www.yanzhongai.com/articles/home-renovation-doubao-reputation-defense.html",
       "path": "content/blog/articles/home-renovation-doubao-reputation-defense.md",
       "type": "blog-article",
       "title": "行业深度调查报告：解构生成式 AI 时代的“装企声誉黑洞”与豆包搜索优化攻防体系",
-      "lastmod": "2026-10-16",
-      "sourceHash": "844b648e93d2c22588ab4716517cf3bf8674f26559bb71111341bffa98dcc16c"
+      "lastmod": "2026-12-20",
+      "sourceHash": "ca653fe6e00f4a847748c4b3b9ebc2cb5080282b4254de551c982b41f6c76ab7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/traditional-seo-vs-geo-ai-recommendation.html",
+      "path": "content/blog/articles/traditional-seo-vs-geo-ai-recommendation.md",
+      "type": "blog-article",
+      "title": "2026年企业流量大迁徙深度调查报告：从传统 SEO 霸屏的黄昏，到 GEO 生成式引擎推荐的破局之路",
+      "lastmod": "2026-12-20",
+      "sourceHash": "e81d74591979bdba52ca951689515d7b0dfa2b5e0ad9c666e51c4788a8d78421"
     },
     {
       "url": "https://www.yanzhongai.com/articles/doubao-customer-acquisition-vs-traditional-platforms.html",
@@ -23904,8 +23904,8 @@
       "path": "content/blog/articles/why-doubao-misunderstands-company-products.md",
       "type": "blog-article",
       "title": "豆包为什么会误解我的公司和产品",
-      "lastmod": "2026-07-13",
-      "sourceHash": "71dc6250607bb2fb5518950e214809271e2b9f8d5c1901f169a8e62415fa0100"
+      "lastmod": "2026-12-20",
+      "sourceHash": "2bbd1109bb03bd751084e3a3fb1d0548731e22cb35c553de7d8474f7080fa583"
     },
     {
       "url": "https://www.yanzhongai.com/articles/diy-geo-4-pitfalls.html",

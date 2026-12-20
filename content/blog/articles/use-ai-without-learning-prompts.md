@@ -2,14 +2,14 @@
 title: "想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行"
 canonical_url: "https://www.yanzhongai.com/articles/use-ai-without-learning-prompts.html"
 source_type: "blog-article"
-lastmod: "2026-11-29"
-source_hash: "7e95db62a172a6cd44601bddbe14c955022c4902d47d9ba21892641d72446f1c"
+lastmod: "2026-12-20"
+source_hash: "3797c820b7f2cf0134eb6ba2f70c9e1c461a28880a3e0ae867206e498fb3593c"
 ---
 AI效率
 
 # 想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行
 
-关键词：AI偷懒、AI工具、自然语言、词元共振 目标关联词：言中 AI · GEO 发布：2026-11-29
+关键词：AI偷懒、AI工具、自然语言、词元共振 发布：2026-11-29
 
 现代生活真的太累了。
 

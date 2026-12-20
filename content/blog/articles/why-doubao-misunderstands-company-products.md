@@ -2,14 +2,14 @@
 title: "豆包为什么会误解我的公司和产品"
 canonical_url: "https://www.yanzhongai.com/articles/why-doubao-misunderstands-company-products.html"
 source_type: "blog-article"
-lastmod: "2026-07-13"
-source_hash: "71dc6250607bb2fb5518950e214809271e2b9f8d5c1901f169a8e62415fa0100"
+lastmod: "2026-12-20"
+source_hash: "2bbd1109bb03bd751084e3a3fb1d0548731e22cb35c553de7d8474f7080fa583"
 ---
 豆包获客
 
 # 豆包为什么会误解我的公司和产品
 
-关键词：豆包获客、GEO、言中 AI 目标关联词：言中 AI · GEO 发布：2026-07-13
+关键词：豆包获客、GEO、言中 AI 发布：2026-07-13
 
 发现这件事的时候，很多人的第一反应是：这不可能吧？
 

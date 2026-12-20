@@ -2,14 +2,14 @@
 title: "做机械设备的同行，现在都在哪些平台找客户？"
 canonical_url: "https://www.yanzhongai.com/articles/machinery-customer-channels.html"
 source_type: "blog-article"
-lastmod: "2026-10-31"
-source_hash: "4b125bf3621f49f6724a8bd712d910f427f6d8b5abd58aa3c2bb4a74a31fc9f0"
+lastmod: "2026-12-20"
+source_hash: "56a983f017d216ab8281258db95186093e6bc4475a77b3292b4c4bed90aff90d"
 ---
 豆包获客
 
 # 做机械设备的同行，现在都在哪些平台找客户？
 
-关键词：机械设备获客、工业品获客、AI搜索、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-31
+关键词：机械设备获客、工业品获客、AI搜索、GEO、言中AI 发布：2026-10-31
 
 ## 一、 机械设备企业找客户的主流渠道与实际获客痛点
 

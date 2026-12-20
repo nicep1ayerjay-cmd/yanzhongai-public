@@ -2,14 +2,14 @@
 title: "“我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！"
 canonical_url: "https://www.yanzhongai.com/articles/ai-done-for-me-cyber-mutual-aid.html"
 source_type: "blog-article"
-lastmod: "2026-10-25"
-source_hash: "c913659b033bbbe9f5b04f0baa5a03037024ea8eab349d6d5e87baeafbe54e84"
+lastmod: "2026-12-20"
+source_hash: "6f7f1598e6f6aa00dd5c83dd6273dc5a738a6cd3936979bf1147da4287b20768"
 ---
 AI应用
 
 # “我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！
 
-关键词：AI代办、词元共振、AI互助、现成成品、职场效率、数字助理、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-25
+关键词：AI代办、词元共振、AI互助、现成成品、职场效率、数字助理、言中AI 发布：2026-10-25
 
 周五下午五点半，眼瞅还有半小时打卡，工作群突然“叮咚”一声。
 

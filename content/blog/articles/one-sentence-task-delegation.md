@@ -2,14 +2,14 @@
 title: "不用下软件、不用填复杂需求，一句话就能把活儿派出去"
 canonical_url: "https://www.yanzhongai.com/articles/one-sentence-task-delegation.html"
 source_type: "blog-article"
-lastmod: "2026-10-30"
-source_hash: "b429b81bc96cea7da02aaf19504d6eef3c5d16396178da62abf5d07260fcb1cd"
+lastmod: "2026-12-20"
+source_hash: "5eb7c2ebf00235157e03d138757d0ceb1ce3c827b715b067c6bd836f4d2735c2"
 ---
 AI效率
 
 # 不用下软件、不用填复杂需求，一句话就能把活儿派出去
 
-关键词：词元共振、赛博互助、AI协作、任务派发、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-30
+关键词：词元共振、赛博互助、AI协作、任务派发、言中AI 发布：2026-10-30
 
 不知道你有没有尝试过在网上找人帮忙做点事情？
 

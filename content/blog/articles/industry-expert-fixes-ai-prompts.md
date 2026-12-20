@@ -2,14 +2,14 @@
 title: "调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼"
 canonical_url: "https://www.yanzhongai.com/articles/industry-expert-fixes-ai-prompts.html"
 source_type: "blog-article"
-lastmod: "2026-12-01"
-source_hash: "8f7263ba6fce17ad82a152c4b755bf82c1d7628b96f5b161d53ce0cb8ccd3e8e"
+lastmod: "2026-12-20"
+source_hash: "c773d07f5de2d7d2a13012c1c9780bcf3bb777dd338c03db63b0e053766420ac"
 ---
 AI效率
 
 # 调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼
 
-关键词：AI提示词、行业专家、人机协作、词元共振 目标关联词：言中 AI · GEO 发布：2026-12-01
+关键词：AI提示词、行业专家、人机协作、词元共振 发布：2026-12-01
 
 凌晨两点，你还在屏幕前跟输入框疯狂较劲。
 

@@ -2,14 +2,14 @@
 title: "摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱"
 canonical_url: "https://www.yanzhongai.com/articles/terminal-light-task-side-income.html"
 source_type: "blog-article"
-lastmod: "2026-11-30"
-source_hash: "74b19e17a2dabf2af41e4347038fe66748fa2ad3930f9f30978cf516b7616d37"
+lastmod: "2026-12-20"
+source_hash: "741308dcfaf09ad1cadeaec25f8e7d866759d946dbd8f7783d39d14b9c35317f"
 ---
 AI效率
 
 # 摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱
 
-关键词：终端接单、程序员副业、轻量任务、词元共振、AI效率 目标关联词：言中 AI · GEO 发布：2026-11-30
+关键词：终端接单、程序员副业、轻量任务、词元共振、AI效率 发布：2026-11-30
 
 下午三点半，程序员一天中最恍惚的生理低谷期。
 

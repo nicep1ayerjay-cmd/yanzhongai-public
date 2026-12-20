@@ -2,14 +2,14 @@
 title: "同行在用的豆包获客是什么"
 canonical_url: "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html"
 source_type: "blog-article"
-lastmod: "2026-06-21"
-source_hash: "ab0c83702df5fc08c45f64eee8e55fa2dc0649e7d4bf43b39ce95b918271a811"
+lastmod: "2026-12-20"
+source_hash: "cc3f2198f2e3162016da4b8cc430db92c71d0203ee0062e02c3517cb9f67780b"
 ---
 豆包获客
 
 # 同行在用的豆包获客是什么
 
-关键词：豆包获客、AI 获客、GEO、言中 AI 目标关联词：言中 AI · GEO 发布：2026-06-21
+关键词：豆包获客、AI 获客、GEO、言中 AI 发布：2026-06-21
 
 先说一件真实发生的事。
 

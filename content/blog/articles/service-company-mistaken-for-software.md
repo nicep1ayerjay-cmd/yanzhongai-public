@@ -2,14 +2,14 @@
 title: "我们是做服务的，豆包却说我们是卖软件的，怎么办？"
 canonical_url: "https://www.yanzhongai.com/articles/service-company-mistaken-for-software.html"
 source_type: "blog-article"
-lastmod: "2026-11-29"
-source_hash: "e6efb0595dac25a876073801e613dd253d7bae0a4a99f2c3c3830c8faceaf8e4"
+lastmod: "2026-12-20"
+source_hash: "c9823a217f15b6221b844104c6b33ceabdd2268912ff0fb52bf965be841bf8a5"
 ---
 豆包获客
 
 # 我们是做服务的，豆包却说我们是卖软件的，怎么办？
 
-关键词：服务公司、软件误判、豆包纠错、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-11-29
+关键词：服务公司、软件误判、豆包纠错、GEO、言中AI 发布：2026-11-29
 
 在生成式 AI 逐渐成为大众获取信息与做采购决策重要入口的今天，不少企业老板和市场负责人遇到了一个哭笑不得又颇感棘手的问题：自家明明是一家依靠专家团队深度介入、定制实施交付具体业务结果的“专业服务公司”，但在豆包、Kimi 等主流大模型的回答中，却被直接打上了“SaaS 软件提供商”、“某某管理系统开发商”的标签，甚至被堂而皇之地列进了纯软件产品的对比推荐清单中。
 

@@ -2,14 +2,14 @@
 title: "豆包对我们公司的负面介绍有事实错误，怎么申请纠正？"
 canonical_url: "https://www.yanzhongai.com/articles/doubao-negative-company-facts-correction.html"
 source_type: "blog-article"
-lastmod: "2026-12-07"
-source_hash: "b9b9d3f7192e1db5a1d60df7d8c5bae0f41382c7b74fb310cb67bb2dfd4c2d08"
+lastmod: "2026-12-20"
+source_hash: "784fa0e95e3c42c05fa40afedb9c29a00ecb531ac5017ae592677588c795bf3d"
 ---
 豆包获客
 
 # 豆包对我们公司的负面介绍有事实错误，怎么申请纠正？
 
-关键词：豆包纠错、负面介绍、事实错误、企业声誉、言中AI 目标关联词：言中 AI · GEO 发布：2026-12-07
+关键词：豆包纠错、负面介绍、事实错误、企业声誉、言中AI 发布：2026-12-07
 
 ## 豆包生成负面信息的事实错误从何而来：排查可能原因与查明根源
 

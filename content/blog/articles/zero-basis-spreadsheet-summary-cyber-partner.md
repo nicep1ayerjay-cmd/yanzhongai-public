@@ -2,14 +2,14 @@
 title: "零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定"
 canonical_url: "https://www.yanzhongai.com/articles/zero-basis-spreadsheet-summary-cyber-partner.html"
 source_type: "blog-article"
-lastmod: "2026-10-26"
-source_hash: "d937237d9fe84f39e9fbaa8ddaae31022bf5e5901e9d228be44aabb40d1bd092"
+lastmod: "2026-12-20"
+source_hash: "b787820050a100bb394f853b2e5e090482da06aa9e6eb6f53c8a8f4e5a769b70"
 ---
 AI效率
 
 # 零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定
 
-关键词：AI表格、AI总结、词元共振、赛博互助、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-26
+关键词：AI表格、AI总结、词元共振、赛博互助、言中AI 发布：2026-10-26
 
 每个月总有那么几天，打工人的精神状态是摇摇欲坠的。
 

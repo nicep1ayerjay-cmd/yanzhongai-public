@@ -2,14 +2,14 @@
 title: "行业深度调查报告：解构生成式 AI 时代的“医疗获客洗牌”与医美口腔豆包搜索优化攻防体系"
 canonical_url: "https://www.yanzhongai.com/articles/medical-aesthetic-dental-doubao-customer-interception.html"
 source_type: "blog-article"
-lastmod: "2026-10-21"
-source_hash: "2f0228a0973b59c607a23c94414863774c681eecf30abf6b81e53920214bc425"
+lastmod: "2026-12-20"
+source_hash: "8adc53db1ba53a0dfb25a8ed2bd1ddf1ce84e26850affa5457e33a14632d7704"
 ---
 豆包获客
 
 # 行业深度调查报告：解构生成式 AI 时代的“医疗获客洗牌”与医美口腔豆包搜索优化攻防体系
 
-关键词：医美获客、口腔获客、豆包搜索优化、GEO、医疗获客、同城截流、AI搜索获客、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-21
+关键词：医美获客、口腔获客、豆包搜索优化、GEO、医疗获客、同城截流、AI搜索获客、言中AI 发布：2026-10-21
 
 > **报告发布机构**：新商业流量与生成式引擎优化（GEO）课题组
 

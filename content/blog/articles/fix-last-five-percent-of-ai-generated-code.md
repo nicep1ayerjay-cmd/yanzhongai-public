@@ -2,14 +2,14 @@
 title: "AI 写的代码偏偏差最后 5% 跑不通？别死磕了，找人接力修"
 canonical_url: "https://www.yanzhongai.com/articles/fix-last-five-percent-of-ai-generated-code.html"
 source_type: "blog-article"
-lastmod: "2026-11-25"
-source_hash: "e31a38f324d87157b699681c3da7eb6560a8066a12c5429547ecc9abbf08935a"
+lastmod: "2026-12-20"
+source_hash: "3ce73f7377e4fe5548369f7109340c1a3f21c5b2cb3b5338f8e5c5b7aeec5769"
 ---
 AI效率
 
 # AI 写的代码偏偏差最后 5% 跑不通？别死磕了，找人接力修
 
-关键词：AI写代码、代码报错、最后5%、开发者互助、词元共振 目标关联词：言中 AI · GEO 发布：2026-11-25
+关键词：AI写代码、代码报错、最后5%、开发者互助、词元共振 发布：2026-11-25
 
 凌晨一点半，屏幕前光标还在闪烁。
 

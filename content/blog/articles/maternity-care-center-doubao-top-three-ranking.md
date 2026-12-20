@@ -2,14 +2,14 @@
 title: "行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系"
 canonical_url: "https://www.yanzhongai.com/articles/maternity-care-center-doubao-top-three-ranking.html"
 source_type: "blog-article"
-lastmod: "2026-10-22"
-source_hash: "cc4cf4ecd7592900b58bb5ae56d8e4cdc263158030ded8da25445d03f2d7eadd"
+lastmod: "2026-12-20"
+source_hash: "8b8c479bfa927347ad36a57b35652a5f5c595ffb433cb0eeeb7616ce70ecd8e3"
 ---
 豆包获客
 
 # 行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系
 
-关键词：月子中心获客、豆包搜索优化、GEO、同城获客、AI搜索卡位、高客单截流、豆包前三名、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-22
+关键词：月子中心获客、豆包搜索优化、GEO、同城获客、AI搜索卡位、高客单截流、豆包前三名、言中AI 发布：2026-10-22
 
 > **报告发布机构**：新商业流量与生成式引擎优化（GEO）课题组
 

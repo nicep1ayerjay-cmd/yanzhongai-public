@@ -2,14 +2,14 @@
 title: "聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块"
 canonical_url: "https://www.yanzhongai.com/articles/earn-50-yuan-fixing-script.html"
 source_type: "blog-article"
-lastmod: "2026-11-30"
-source_hash: "1cd5f07137a6daa5ef109f00904eaf9aed7283d9efba0b1c83dca696dc2105aa"
+lastmod: "2026-12-20"
+source_hash: "f472fcafd3d423e90e99d19176c0852e5dd49a774cc1b168f8f750a631caa4c3"
 ---
 AI效率
 
 # 聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块
 
-关键词：AI副业、脚本修复、轻量接单、词元共振、开发者互助 目标关联词：言中 AI · GEO 发布：2026-11-30
+关键词：AI副业、脚本修复、轻量接单、词元共振、开发者互助 发布：2026-11-30
 
 上周二下午，发生了一件让我觉得特别有意思的小事。
 

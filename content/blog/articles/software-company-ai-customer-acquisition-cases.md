@@ -2,14 +2,14 @@
 title: "软件公司用 AI 找客户，有没有实际成交的案例？"
 canonical_url: "https://www.yanzhongai.com/articles/software-company-ai-customer-acquisition-cases.html"
 source_type: "blog-article"
-lastmod: "2026-11-08"
-source_hash: "00b2ffa0644b114c513f9e35bb63a5b7c7ba3e23c6ea5d4afa225f1a0d1d10b7"
+lastmod: "2026-12-20"
+source_hash: "73d5adb42bbb4e517dbcfd055d43495a66d596710a8e16684944689ec5ae809a"
 ---
 豆包获客
 
 # 软件公司用 AI 找客户，有没有实际成交的案例？
 
-关键词：软件公司获客、AI获客、AI搜索、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-11-08
+关键词：软件公司获客、AI获客、AI搜索、GEO、言中AI 发布：2026-11-08
 
 ## 从“试用”到“付费”：软件公司对 AI 获客的真实疑问与现状
 

@@ -2,14 +2,14 @@
 title: "别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺"
 canonical_url: "https://www.yanzhongai.com/articles/human-help-for-stuck-ai-chat.html"
 source_type: "blog-article"
-lastmod: "2026-12-05"
-source_hash: "114bd13bcc27ee4f0d8bf8b6451be52af5f9d72febb61d2e6d646e5a467f71d2"
+lastmod: "2026-12-20"
+source_hash: "0d255222083fa271e5e9e09ff916dea2f431bdd1f285206eaf48fa76ea94f609"
 ---
 AI效率
 
 # 别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺
 
-关键词：大模型对话、AI需求理顺、人机协作、词元共振 目标关联词：言中 AI · GEO 发布：2026-12-05
+关键词：大模型对话、AI需求理顺、人机协作、词元共振 发布：2026-12-05
 
 你有没有跟大模型发过火？
 

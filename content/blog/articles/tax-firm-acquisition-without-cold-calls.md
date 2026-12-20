@@ -2,14 +2,14 @@
 title: "财税公司有没有不用电话销售也能获客的成功案例？"
 canonical_url: "https://www.yanzhongai.com/articles/tax-firm-acquisition-without-cold-calls.html"
 source_type: "blog-article"
-lastmod: "2026-12-01"
-source_hash: "1cdab6c0e794fc9877a83221643b686721d859b2ac2c657d6066c012632286bb"
+lastmod: "2026-12-20"
+source_hash: "21ff455683a77174efdddce0b663ba7e3206c75c3563efed0772ee5300148342"
 ---
 豆包获客
 
 # 财税公司有没有不用电话销售也能获客的成功案例？
 
-关键词：财税获客、AI获客、非电销、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-12-01
+关键词：财税获客、AI获客、非电销、GEO、言中AI 发布：2026-12-01
 
 ## 一、 财税行业的获客困境与摆脱电话销售的真实考量
 

@@ -2,14 +2,14 @@
 title: "别再花 99 块买什么 AI 课了，不如直接找个搭档干活"
 canonical_url: "https://www.yanzhongai.com/articles/ai-course-or-human-partner.html"
 source_type: "blog-article"
-lastmod: "2026-11-29"
-source_hash: "33c7547b385e276e514d70cab716ca00c6ab85676d1f11318bf5cbd920d1baa6"
+lastmod: "2026-12-20"
+source_hash: "42967bbabee9bdcb1d53795d854d15a8653b737b0b705aefeb9918d70fa1a292"
 ---
 AI效率
 
 # 别再花 99 块买什么 AI 课了，不如直接找个搭档干活
 
-关键词：AI课程、人机协作、AI搭档、词元共振 目标关联词：言中 AI · GEO 发布：2026-11-29
+关键词：AI课程、人机协作、AI搭档、词元共振 发布：2026-11-29
 
 你是不是也在某些短视频或者公众号的评论区里，见过类似的套路：
 

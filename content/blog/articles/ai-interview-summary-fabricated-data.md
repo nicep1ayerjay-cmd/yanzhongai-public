@@ -2,14 +2,14 @@
 title: "“让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？"
 canonical_url: "https://www.yanzhongai.com/articles/ai-interview-summary-fabricated-data.html"
 source_type: "blog-article"
-lastmod: "2026-11-26"
-source_hash: "2d3c3af7bebecf0ac3326a7681d583c3afe1db745663ce1e9057ad057b9f3875"
+lastmod: "2026-12-20"
+source_hash: "9c60f9b5b5dffffafbaf4c1165ebfaff7be7610d61b27584ca6127f74318c7f3"
 ---
 AI效率
 
 # “让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？
 
-关键词：AI访谈整理、幻觉、原话溯源、人机协同、词元共振 目标关联词：言中 AI · GEO 发布：2026-11-26
+关键词：AI访谈整理、幻觉、原话溯源、人机协同、词元共振 发布：2026-11-26
 
 周五下午两点半，业务季度评审会。
 

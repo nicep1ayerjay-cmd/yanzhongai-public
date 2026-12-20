@@ -2,14 +2,14 @@
 title: "你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克"
 canonical_url: "https://www.yanzhongai.com/articles/prompt-skill-coffee-side-income.html"
 source_type: "blog-article"
-lastmod: "2026-11-05"
-source_hash: "ab4a85b6ee266373da3be26d91f6fa6e3760a0a5b5eaa558a76f5d97c0a65797"
+lastmod: "2026-12-20"
+source_hash: "1ad3dda941212dbc29aa29d85f21bf547f0e3186644602c0386b3fc268faf3a8"
 ---
 AI效率
 
 # 你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克
 
-关键词：AI副业、Prompt、词元共振、轻量接单、言中AI 目标关联词：言中 AI · GEO 发布：2026-11-05
+关键词：AI副业、Prompt、词元共振、轻量接单、言中AI 发布：2026-11-05
 
 你平时用 AI 时，是不是常常觉得这些操作“平平无奇”？
 

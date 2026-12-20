@@ -2,14 +2,14 @@
 title: "有没有工厂不靠展会，也能稳定接到询盘的案例？"
 canonical_url: "https://www.yanzhongai.com/articles/factory-inquiries-without-trade-shows.html"
 source_type: "blog-article"
-lastmod: "2026-10-30"
-source_hash: "0a80a5b4f2bd750f6d6f14e390ebcf5d80c478c94d109d68f5c716d1fc84c763"
+lastmod: "2026-12-20"
+source_hash: "09eb69e3d84881f2920da04720b22e90d7ed4fabc2ef2935f9c1b1da8621f90b"
 ---
 豆包获客
 
 # 有没有工厂不靠展会，也能稳定接到询盘的案例？
 
-关键词：工厂获客、工业品获客、AI搜索、GEO、询盘、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-30
+关键词：工厂获客、工业品获客、AI搜索、GEO、询盘、言中AI 发布：2026-10-30
 
 ## 展会之外的获客需求与案例核对标准
 

@@ -2,14 +2,14 @@
 title: "我们早就不做以前的业务了，豆包怎么还在推荐？"
 canonical_url: "https://www.yanzhongai.com/articles/doubao-recommends-discontinued-business.html"
 source_type: "blog-article"
-lastmod: "2026-12-02"
-source_hash: "90180a32dd1d0fb9d7b18f9b1eb78f1c2db546d2e7e799675bfcecfaeca33ce6"
+lastmod: "2026-12-20"
+source_hash: "cae982f3fc63d58522efc5dc7d4b3d02c56e5a858885c431553b42b7376cc2a5"
 ---
 豆包获客
 
 # 我们早就不做以前的业务了，豆包怎么还在推荐？
 
-关键词：豆包纠错、旧业务、业务转型、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-12-02
+关键词：豆包纠错、旧业务、业务转型、GEO、言中AI 发布：2026-12-02
 
 ## 一、为什么企业早已停掉的旧业务，豆包等AI搜索还在持续推荐？
 

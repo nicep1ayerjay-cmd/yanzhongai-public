@@ -2,14 +2,14 @@
 title: "不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”"
 canonical_url: "https://www.yanzhongai.com/articles/low-friction-ai-side-hustle.html"
 source_type: "blog-article"
-lastmod: "2026-10-31"
-source_hash: "9d1133aea1b7d7b3b02859b15b743a6594c50006d14099489aead6c9a75b6c1e"
+lastmod: "2026-12-20"
+source_hash: "dd594dfef4928a70ba5ba62ff1a4c3c658b0e88ae46cde58ca07999d03b8c7e2"
 ---
 AI效率
 
 # 不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”
 
-关键词：AI副业、词元共振、赛博互助、轻量接单、言中AI 目标关联词：言中 AI · GEO 发布：2026-10-31
+关键词：AI副业、词元共振、赛博互助、轻量接单、言中AI 发布：2026-10-31
 
 你有没有试过去网上找点副业做？
 

@@ -2,14 +2,14 @@
 title: "本地家政公司做线上获客，哪些渠道有实际效果？"
 canonical_url: "https://www.yanzhongai.com/articles/local-housekeeping-online-customer-acquisition.html"
 source_type: "blog-article"
-lastmod: "2026-11-30"
-source_hash: "2203e1c4e4edcb4baeeaaa624779662443dce5ee5e510e8583963bb21a5bdbb5"
+lastmod: "2026-12-20"
+source_hash: "dcffe2895173c72aaedce6d4913ee46f841e552fb8c774c40d192b1bca8598dc"
 ---
 豆包获客
 
 # 本地家政公司做线上获客，哪些渠道有实际效果？
 
-关键词：家政获客、本地获客、AI搜索、GEO、言中AI 目标关联词：言中 AI · GEO 发布：2026-11-30
+关键词：家政获客、本地获客、AI搜索、GEO、言中AI 发布：2026-11-30
 
 ## 本地家政线上获客的真实痛点与渠道现状
 
