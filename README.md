@@ -1666,6 +1666,7 @@
 
 ## 言中行业文章
 
+- [全国首个市场监管 GEO 合规指引落地：不是行业入冬，而是正规军正式拿证](content/blog/articles/shanghai-market-regulation-geo-compliance-guideline-2026.md)
 - [零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定](content/blog/articles/zero-basis-spreadsheet-summary-cyber-partner.md)
 - [豆包为什么会误解我的公司和产品](content/blog/articles/why-doubao-misunderstands-company-products.md)
 - [豆包介绍我们公司的资料是从哪里来的？](content/blog/articles/where-doubao-company-information-comes-from.md)
@@ -1685,7 +1686,6 @@
 - [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
 - [调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼](content/blog/articles/industry-expert-fixes-ai-prompts.md)
 - [别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺](content/blog/articles/human-help-for-stuck-ai-chat.md)
-- [行业深度调查报告：解构生成式 AI 时代的“装企声誉黑洞”与豆包搜索优化攻防体系](content/blog/articles/home-renovation-doubao-reputation-defense.md)
 
 ## 公开项目说明
 

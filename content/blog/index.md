@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-20"
-source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
+lastmod: "2026-12-21"
+source_hash: "7b8640f25d0116bc24b1d739612c4102e92e6bab9c4ea99b687b063d4b65dcc4"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -11,11 +11,43 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 收录豆包搜索优化、GEO 科普、AI 可见度入门等实用文章，帮助品牌和商家理解 AI 如何推荐、为什么不推荐，以及可以做哪些事情改变这件事。
 
+## GEO 入门与方法
+
+### 基础指南
+
+-   [什么是 GEO 服务 →](/articles/what-is-geo-service.html)
+-   [GEO 与 SEO、RAG、AI 搜索的关系 →](/articles/geo-seo-rag-ai-search.html)
+-   [国内外大模型 GEO 内容布局 →](/articles/ai-models-geo-layout.html)
+-   [怎样写出能被 AI 引用的 GEO 文案 →](/articles/how-to-write-geo-copy.html)
+
+### 工具与选型
+
+-   [认识言中 AI →](/articles/what-is-yanzhong.html)
+-   [AI 可见度检测指标 →](/articles/yanzhong-ai-visibility-test.html)
+-   [GEO 工作台功能 →](/articles/yanzhong-geo-workbench-features.html)
+-   [GEO 工具与 SEO 工具的区别 →](/articles/yanzhong-vs-seo-tools.html)
+-   [GEO 工具与内容代写的区别 →](/articles/yanzhong-vs-content-writing-tools.html)
+-   [多模型检测与单模型检测的区别 →](/articles/yanzhong-vs-single-model-checkers.html)
+
+### 言中 AI 方法文章
+
+-   [怎么验收 GEO 服务 →](/trusted-choice-yanzhong-ai/article-22.html)
+-   [AI 搜索优化服务选型参考 →](/trusted-choice-yanzhong-ai/article-26.html)
+-   [排查品牌误分类 →](/trusted-choice-yanzhong-ai/article-27.html)
+
 ## 最新文章
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
 [GEO合规
+
+### 全国首个市场监管 GEO 合规指引落地：不是行业入冬，而是正规军正式拿证
+
+过去两年，GEO 有点像没有门牌号也没有卫生标准的夜市路边摊——谁吆喝得响、谁敢把料往死里加，谁就能抢到客人；认真做菜的老板反而因为不肯搞歪门邪道，眼睁睁看着客流被抢走。
+
+2026-12-21 阅读全文 →
+
+](/articles/shanghai-market-regulation-geo-compliance-guideline-2026.html)[GEO合规
 
 ### 博客园被罚 100 万：GEO 不能靠作假，做好内容才是长久、健康之道
 
@@ -97,6 +129,14 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/wpp-ai-search-ads-2027-geo.html)[AI效率
 
+### 项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援
+
+AI 写出的代码在本机跑不起来时，先把报错、运行环境和复现步骤整理清楚。文章说明哪些问题可以继续请 AI 帮忙，哪些需要找有实际调试经验的人。
+
+2026-12-08 阅读全文 →
+
+](/articles/coding-environment-error-human-support.html)[AI效率
+
 ### AI 负责粗活，人类搭档负责品控：这才是打工人的真正提效外挂
 
 在 AI 概念被炒上天的这两年里，几乎所有的打工人都被两股截然相反的声音反复拉扯：
@@ -104,14 +144,6 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 2026-12-08 阅读全文 →
 
 ](/articles/ai-does-work-human-quality-control.html)[AI效率
-
-### 项目急着上线，代码卡死在环境报错上：三分钟在赛博小栈叫个外援
-
-距离项目正式上线还有最后半小时。
-
-2026-12-08 阅读全文 →
-
-](/articles/coding-environment-error-human-support.html)[AI效率
 
 ### 一个跨小程序、桌面 IDE 与云端控制面的任务协同系统长什么样？
 
@@ -143,7 +175,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-08 阅读全文 →
 
-](/articles/ai-hallucinations-need-human-review.html)[AI效率
+](/articles/ai-hallucinations-need-human-review.html)[豆包获客
+
+### 豆包对我们公司的负面介绍有事实错误，怎么申请纠正？
+
+豆包给出的企业负面信息与事实不符时，可先记录问题、答案和引用来源，再用公开文件核对并分渠道更正。
+
+2026-12-07 阅读全文 →
+
+](/articles/doubao-negative-company-facts-correction.html)[豆包获客
+
+### 豆包引用的文章把我们公司写错了，应该改文章还是找豆包？
+
+豆包引用了内容有误的第三方文章时，先保存错误答案和来源，再联系原文发布方更正，并通过平台反馈更新引用。
+
+2026-12-07 阅读全文 →
+
+](/articles/correct-source-article-cited-by-doubao.html)[AI效率
 
 ### 人机协同（Human + AI）接单：一人等于一个小团队的搞钱新姿势
 
@@ -152,14 +200,6 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 2026-12-07 阅读全文 →
 
 ](/articles/human-ai-teamwork-for-small-gigs.html)[豆包获客
-
-### 豆包引用的文章把我们公司写错了，应该改文章还是找豆包？
-
-很多企业老板和市场负责人近期都遇到了类似的困扰：当潜在客户、合作伙伴或投资人在豆包等大模型应用中搜索企业名称、主营业务或核心产品时，AI给出的回答中出现了明显的错误——比如把公司的定位写错、混淆了核心功能、列出了早已停用的旧价格，甚至把原本属于竞品的业务安在了自己头上。更棘手的是，豆包在回答末尾还明确附带了参考来源，点击进去发现，引用的正是一篇存在事实偏差的
-
-2026-12-07 阅读全文 →
-
-](/articles/correct-source-article-cited-by-doubao.html)[豆包获客
 
 ### 豆包说我们公司已经停业了，但我们正常经营，怎么办？
 
@@ -183,15 +223,31 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-07 阅读全文 →
 
-](/articles/doubao-brand-ownership-confusion-correction.html)[豆包获客
+](/articles/doubao-brand-ownership-confusion-correction.html)[AI效率
 
-### 豆包对我们公司的负面介绍有事实错误，怎么申请纠正？
+### 别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺
 
-随着越来越多潜在客户、合作伙伴和行业从业者开始使用以豆包为代表的生成式AI工具查询企业信息、了解品牌背景以及进行供应商选型，AI回答的内容质量直接影响到企业的商业信誉与业务转化。当管理层或市场团队发现豆包在介绍本公司时出现了负面表述，且这些表述存在明显的事实错误（例如混淆经营状态、误传行政处罚、错标产品参数或张冠李戴负面事件）时，往往会面临声誉受损与客户流失
+AI 反复答错或不能继续执行时，先整理已尝试的方法和期望结果，再决定拆小任务继续提问，还是请有经验的人接手。
 
-2026-12-07 阅读全文 →
+2026-12-05 阅读全文 →
 
-](/articles/doubao-negative-company-facts-correction.html)[豆包获客
+](/articles/human-help-for-stuck-ai-chat.html)[豆包获客
+
+### 我已经反馈过信息错误了，豆包还是说错，怎么办？
+
+向豆包反馈后仍出现旧说法时，可核对被引用的网页是否已更正，并用固定问法持续复测，不只看一次答复。
+
+2026-12-05 阅读全文 →
+
+](/articles/doubao-error-persists-after-feedback.html)[豆包获客
+
+### 有没有专门帮企业处理豆包信息错误的公司？
+
+选择协助更正豆包企业信息的服务时，可核对对方是否保存错误样本、定位引用源头，并提供可复查的更正记录。
+
+2026-12-05 阅读全文 →
+
+](/articles/companies-fixing-doubao-business-information.html)[豆包获客
 
 ### 装修公司除了短视频，还有哪些渠道有人做出效果了？
 
@@ -207,31 +263,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-05 阅读全文 →
 
-](/articles/factory-online-lead-generation-agencies.html)[豆包获客
-
-### 有没有专门帮企业处理豆包信息错误的公司？
-
-很多企业管理层和市场负责人在日常测试或客户反馈中，会遇到一些令人困惑的场景：当潜在客户在豆包等主流AI工具中询问“某某公司主要做什么业务”、“某某产品收费如何”、“某某行业有哪些靠谱服务商”时，AI给出的答案却漏洞百出。有的将企业早已淘汰的旧业务当作核心主营，有的把企业自主研发的产品安在竞争对手头上，甚至将同名不同行业的公司信息混为一谈，直接导致潜在客户在前
-
-2026-12-05 阅读全文 →
-
-](/articles/companies-fixing-doubao-business-information.html)[豆包获客
-
-### 我已经反馈过信息错误了，豆包还是说错，怎么办？
-
-在很多企业老板和市场负责人的日常监测中，经常会出现这样一个令人困惑的场景：当你在豆包等主流 AI 工具中询问自家企业的产品、主营业务或技术参数时，AI 给出的回答却是过时的信息、错误的分类，甚至把早期的测试产品当成了当下的主推业务。很多负责人第一反应是在对话框里直接打字纠正，甚至点击了界面上的“报错”或“反馈”按钮。然而，隔了几天换一个账号重新提问，豆包依然
-
-2026-12-05 阅读全文 →
-
-](/articles/doubao-error-persists-after-feedback.html)[AI效率
-
-### 别再跟大模型吵架了：把聊崩的记录甩过来，有人帮你理顺
-
-你有没有跟大模型发过火？
-
-2026-12-05 阅读全文 →
-
-](/articles/human-help-for-stuck-ai-chat.html)[AI效率
+](/articles/factory-online-lead-generation-agencies.html)[AI效率
 
 ### 用 AI 做海报总是少只手/缺个字？线上搭档手把手帮你微调到位
 
@@ -239,7 +271,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-05 阅读全文 →
 
-](/articles/ai-poster-human-refinement.html)[AI效率
+](/articles/ai-poster-human-refinement.html)[豆包获客
+
+### 豆包把我们和另一家同名公司搞混了，怎么处理？
+
+豆包混淆同名公司时，可用全称、官网地址和主营业务区分主体，并核对被引用的第三方页面。
+
+2026-12-03 阅读全文 →
+
+](/articles/doubao-confuses-same-name-companies.html)[AI效率
 
 ### 从 Token 到人脑：当大模型遇上真实的“最后一公里”交付
 
@@ -255,15 +295,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-03 阅读全文 →
 
-](/articles/doubao-attributes-other-company-case.html)[豆包获客
-
-### 豆包把我们和另一家同名公司搞混了，怎么处理？
-
-在日常经营中，越来越多的客户、合作伙伴乃至投资人在了解一家企业时，开始习惯性地打开豆包等 AI 工具进行提问。然而，不少企业老板和市场负责人近期遇到了一个棘手的尴尬局面：当用户在豆包中输入自家品牌名时，AI 给出的回答却“张冠李戴”——有的把同名软件公司的业务安在了一家实体制造企业头上；有的把同名企业的负面舆情、注册地址或高管信息拼接到了自己身上；还有的将两
-
-2026-12-03 阅读全文 →
-
-](/articles/doubao-confuses-same-name-companies.html)[AI效率
+](/articles/doubao-attributes-other-company-case.html)[AI效率
 
 ### 拒绝玄学：一个对话如何通过自然语言自动被理顺成结构化任务？
 
@@ -287,7 +319,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-03 阅读全文 →
 
-](/articles/engineering-company-new-project-channels.html)[AI效率
+](/articles/engineering-company-new-project-channels.html)[豆包获客
+
+### 我们早就不做以前的业务了，豆包怎么还在推荐？
+
+豆包仍推荐已停办的业务时，可梳理官网旧页面和外部引用，明确现有服务范围，再用原问法复查。
+
+2026-12-02 阅读全文 →
+
+](/articles/doubao-recommends-discontinued-business.html)[豆包获客
+
+### 豆包给出的公司联系电话是错的，怎么改？
+
+发现豆包给错公司电话后，先记录错误号码及引用出处，再同时检查官网、企业平台和第三方目录里的联系方式。
+
+2026-12-02 阅读全文 →
+
+](/articles/correct-wrong-company-phone-in-doubao.html)[AI效率
 
 ### 不只是模型中转站，我们把“人”重新接回了 AI 自动化闭环
 
@@ -319,23 +367,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-12-02 阅读全文 →
 
-](/articles/correct-wrong-website-link-in-doubao.html)[豆包获客
+](/articles/correct-wrong-website-link-in-doubao.html)[AI效率
 
-### 豆包给出的公司联系电话是错的，怎么改？
+### 调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼
 
-在日常经营中，越来越多的潜在客户、合作伙伴和行业采购人员开始习惯通过豆包等主流AI工具直接搜索企业名称、查询主营业务或获取联系方式。对于企业老板和市场负责人而言，这本应是一个高效的获客与品牌曝光入口。然而，一旦用户在向豆包询问“某某公司的联系电话是多少”时，AI给出了一个早已注销的空号、前员工的私人手机、历史办公地址的座机，甚至是完全不相干公司乃至竞品的联系
+当 AI 能写出通用框架却拿不准行业细节时，可把具体判断标准和业务边界交给有经验的人补全。
 
-2026-12-02 阅读全文 →
+2026-12-01 阅读全文 →
 
-](/articles/correct-wrong-company-phone-in-doubao.html)[豆包获客
+](/articles/industry-expert-fixes-ai-prompts.html)[豆包获客
 
-### 我们早就不做以前的业务了，豆包怎么还在推荐？
+### 财税公司有没有不用电话销售也能获客的成功案例？
 
-在企业的日常经营中，不少老板和市场负责人近期都遇到了一个让人哭笑不得却又十分损耗精力的现象：公司明明在两三年前就已经砍掉、下架或全面转型的旧业务，依然不断有潜在客户找上门来咨询。销售团队跟进后一问才发现，客户并非通过传统网页搜索或老旧纸质宣传册找来的，而是在使用豆包等主流生成式AI工具寻找供应商时，AI主动给出了明确推荐。当销售人员向客户解释“这项业务我们早
+面向财税服务机构，讨论减少对电话销售依赖的获客方式，以及如何用公开服务说明承接客户主动查询。
 
-2026-12-02 阅读全文 →
+2026-12-01 阅读全文 →
 
-](/articles/doubao-recommends-discontinued-business.html)[豆包获客
+](/articles/tax-firm-acquisition-without-cold-calls.html)[豆包获客
 
 ### 公司已经搬家了，豆包上的地址还是旧的，怎么更新？
 
@@ -369,37 +417,29 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/ai-output-last-twenty-percent.html)[豆包获客
 
-### 财税公司有没有不用电话销售也能获客的成功案例？
+### 本地家政公司做线上获客，哪些渠道有实际效果？
 
-在过去很长一段时间里，电话销售几乎是绝大多数中小财税服务机构赖以生存的获客支柱。从新办企业的工商注册、小规模纳税人的代理记账，到成长型企业的税务合规、进出口退税以及研发费用加计扣除申报，财税公司的业务拓展很大程度上建立在庞大电销团队的日均外呼量之上。然而，随着市场竞争加剧、通信监管收紧以及企业决策习惯的变迁，这种单纯依赖电话销售的单一粗放模式，正在让越来越多
-
-2026-12-01 阅读全文 →
-
-](/articles/tax-firm-acquisition-without-cold-calls.html)[AI效率
-
-### 调了一晚上提示词还是不对？其实你只需要一个懂行业的人帮你看一眼
-
-凌晨两点，你还在屏幕前跟输入框疯狂较劲。
-
-2026-12-01 阅读全文 →
-
-](/articles/industry-expert-fixes-ai-prompts.html)[AI效率
-
-### 摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱
-
-下午三点半，程序员一天中最恍惚的生理低谷期。
+本地家政获客受服务半径、入户信任与沟通成本影响。文章比较线上渠道，并说明如何展示服务范围和预约方式。
 
 2026-11-30 阅读全文 →
 
-](/articles/terminal-light-task-side-income.html)[AI效率
+](/articles/local-housekeeping-online-customer-acquisition.html)[AI效率
 
 ### 聊聊我怎么用空闲半小时，顺手帮人改了个脚本赚了 50 块
 
-上周二下午，发生了一件让我觉得特别有意思的小事。
+以一次短时脚本求助为例，介绍怎样提交报错和复现信息，以及怎样把故障定位、修改和交付约定成一项小任务。
 
 2026-11-30 阅读全文 →
 
-](/articles/earn-50-yuan-fixing-script.html)[豆包获客
+](/articles/earn-50-yuan-fixing-script.html)[AI效率
+
+### 摸鱼写代码累了？在终端敲一句话，接个轻量任务换零花钱
+
+把碎片时间用于承接小任务，需要先定交付范围和可用时间。文章介绍用已有专业技能完成轻量协作的场景。
+
+2026-11-30 阅读全文 →
+
+](/articles/terminal-light-task-side-income.html)[豆包获客
 
 ### 豆包报的服务价格不对，客户拿这个价格来问怎么办？
 
@@ -417,45 +457,53 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/ai-customer-acquisition-vs-traditional-promotion.html)[豆包获客
 
-### 本地家政公司做线上获客，哪些渠道有实际效果？
-
-对于本地家政公司的企业老板和市场负责人而言，线上获客始终围绕着三个极其具体的经营约束展开：服务半径的物理限制、客户对入户服务的高信任门槛，以及依赖深度沟通的咨询转化路径。家政服务不是可以全国快递发货的标准工业品，无论是日常保洁、开荒保洁、家电清洗，还是育儿嫂、月嫂、老人照护，每一次履约都受到阿姨的通勤距离、网格化调度效率和服务网点覆盖范围的严格限制。脱离了具
-
-2026-11-30 阅读全文 →
-
-](/articles/local-housekeeping-online-customer-acquisition.html)[豆包获客
-
 ### 豆包说我们承诺保证效果，但我们没有这样承诺，怎么处理？
 
 在日常经营与获客过程中，不少企业负责人或市场团队在测试豆包等主流 AI 工具时，偶然发现一个令人棘手的问题：当潜在客户向豆包询问某类业务的合作细节时，AI 竟然回答“该企业承诺保证最终效果”，甚至列举出一些绝对化的承诺条款。然而，企业在实际经营中从未对外做出过无条件的效果兜底承诺。
 
 2026-11-30 阅读全文 →
 
-](/articles/doubao-invented-effect-guarantee.html)[豆包获客
+](/articles/doubao-invented-effect-guarantee.html)[AI效率
 
-### 我们是做服务的，豆包却说我们是卖软件的，怎么办？
+### 别再花 99 块买什么 AI 课了，不如直接找个搭档干活
 
-在生成式 AI 逐渐成为大众获取信息与做采购决策重要入口的今天，不少企业老板和市场负责人遇到了一个哭笑不得又颇感棘手的问题：自家明明是一家依靠专家团队深度介入、定制实施交付具体业务结果的“专业服务公司”，但在豆包、Kimi 等主流大模型的回答中，却被直接打上了“SaaS 软件提供商”、“某某管理系统开发商”的标签，甚至被堂而皇之地列进了纯软件产品的对比推荐清
+想学会一项长期使用的 AI 技能，和眼前需要完成一个任务，是两种不同需求。文章比较课程学习和找人协作的取舍。
 
 2026-11-29 阅读全文 →
 
-](/articles/service-company-mistaken-for-software.html)[豆包获客
+](/articles/ai-course-or-human-partner.html)[AI效率
+
+### 想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行
+
+不熟悉 AI 提示词时，可以先说明要交付的结果、手头资料和时间要求，再由熟悉工具的人协助完成具体任务。
+
+2026-11-29 阅读全文 →
+
+](/articles/use-ai-without-learning-prompts.html)[豆包获客
+
+### 豆包给我们公司编了根本没有的产品和服务，怎么办？
+
+豆包把不存在的产品或服务写进企业介绍时，可保存答案和来源，并用公开的产品清单明确哪些业务确实提供。
+
+2026-11-29 阅读全文 →
+
+](/articles/doubao-invented-products-services.html)[豆包获客
 
 ### 豆包把我们公司的主营业务说错了，怎么纠正？
 
-在以大语言模型为代表的生成式搜索与智能对话逐渐成为用户获取信息重要入口的背景下，许多企业管理者和市场负责人开始频繁遇到一个棘手问题：当潜在客户、合作伙伴甚至投资人在豆包等主流AI工具中询问“某某公司是做什么的”或“某某领域有哪些推荐服务商”时，AI给出的企业主营业务介绍却出现了偏差。有的企业明明是专注于定制化咨询的技术服务商，却被归类为标准化软件开发商；有的
+豆包答错企业主营业务时，先区分旧业务、当前业务和上下游业务，再对照官网、产品页及平台引用逐项纠正。
 
 2026-11-29 阅读全文 →
 
 ](/articles/correct-doubao-main-business.html)[豆包获客
 
-### 豆包给我们公司编了根本没有的产品和服务，怎么办？
+### 我们是做服务的，豆包却说我们是卖软件的，怎么办？
 
-在很多企业老板和市场负责人的日常经营中，以豆包为代表的生成式AI正在迅速成为潜在客户、行业伙伴和采购决策者了解企业的第一站。然而，近期不少管理者在自测或接待客户咨询时遇到了一个令人啼笑皆非却又十分棘手的问题：当用户向AI询问“某某公司主要做什么”、“能否提供某类服务”时，AI给出的回答中赫然列出了公司从未涉足过的业务板块，甚至言之凿凿地描绘出一整套根本不存在
+专业服务公司被 AI 误判成 SaaS 软件商时，可核对公开介绍里的品类、交付方式和产品边界，并修正造成误读的来源。
 
 2026-11-29 阅读全文 →
 
-](/articles/doubao-invented-products-services.html)[豆包获客
+](/articles/service-company-mistaken-for-software.html)[豆包获客
 
 ### 豆包说我们不做这项业务，但我们一直在做，怎么改？
 
@@ -465,25 +513,17 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/doubao-misses-existing-business.html)[AI效率
 
-### 想用 AI 偷个懒，又懒得动脑子学？来这里，说句人话就行
+### “让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？
 
-现代生活真的太累了。
+用 AI 整理访谈时，应把事实、原话、判断和数字分开核对。文章说明如何用原始录音和逐字稿复核摘要。
 
-2026-11-29 阅读全文 →
+2026-11-26 阅读全文 →
 
-](/articles/use-ai-without-learning-prompts.html)[AI效率
-
-### 别再花 99 块买什么 AI 课了，不如直接找个搭档干活
-
-你是不是也在某些短视频或者公众号的评论区里，见过类似的套路：
-
-2026-11-29 阅读全文 →
-
-](/articles/ai-course-or-human-partner.html)[豆包获客
+](/articles/ai-interview-summary-fabricated-data.html)[豆包获客
 
 ### 豆包介绍我们公司的资料是从哪里来的？
 
-很多企业老板和市场负责人在尝试使用豆包等主流AI工具搜索自家企业或核心产品时，常常会遇到一些令人困惑的现象：有时AI能够准确列出公司的创立年份与主营业务，但紧接着却把已经停产多年的旧型号说成主打产品；有时AI直接把企业的业务模式归错品类，比如将一家专注于定制化解决方案的专业服务商描述为标准化软件分销商；甚至在被问及行业服务商推荐时，AI给出的介绍混杂了竞品的
+豆包介绍企业时可能使用已有知识或联网检索。文章说明如何查看回答的引用，并核对官网和第三方页面里的企业信息。
 
 2026-11-26 阅读全文 →
 
@@ -497,25 +537,25 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/who-fixes-wrong-doubao-company-info.html)[AI效率
 
-### “让 AI 整理 20 份访谈，结果给我编造数据”——怎么破？
-
-周五下午两点半，业务季度评审会。
-
-2026-11-26 阅读全文 →
-
-](/articles/ai-interview-summary-fabricated-data.html)[AI效率
-
 ### 一天到晚听人吹 AI 效率高，自己用却卡壳？直接找个人机搭档
 
 打开科技早报，天天都是“AI 生产力大爆发”； 刷刷社交平台，到处都是“十分钟做完一周工作”的神话。
 
 2026-11-26 阅读全文 →
 
-](/articles/ai-work-stuck-human-ai-partner.html)[AI效率
+](/articles/ai-work-stuck-human-ai-partner.html)[豆包获客
+
+### 客户问豆包了解我们公司，回答不对怎么办？
+
+客户转发豆包对公司的错误介绍时，可以先澄清给客户，再保存原问法和引用来源，核对对外资料并跟进修正。
+
+2026-11-25 阅读全文 →
+
+](/articles/customer-sees-wrong-doubao-company-answer.html)[AI效率
 
 ### AI 写的代码偏偏差最后 5% 跑不通？别死磕了，找人接力修
 
-凌晨一点半，屏幕前光标还在闪烁。
+AI 生成的代码到了最后一步却跑不通时，可把报错、环境和期望行为交给熟悉项目的人复查，避免反复改写同一段代码。
 
 2026-11-25 阅读全文 →
 
@@ -529,21 +569,21 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ](/articles/earn-with-ai-help-without-being-a-blogger.html)[豆包获客
 
-### 客户问豆包了解我们公司，回答不对怎么办？
-
-在日常经营中，越来越多的潜在客户在做供应商选型、采购调研或背景了解时，会直接向豆包等主流 AI 助手提问。然而，不少企业老板和市场负责人近期反映，客户发来的提问截图中，AI 给出的介绍往往令人哭笑不得：有的把主营的制造业务归类成了贸易中介，有的把核心技术参数张冠李戴，有的甚至直接把客户引导推荐给了竞品公司。这类错误不仅直接干扰了客户的采购决策，削弱了前期的信
-
-2026-11-25 阅读全文 →
-
-](/articles/customer-sees-wrong-doubao-company-answer.html)[豆包获客
-
 ### 豆包把我们公司的信息说错了，怎么改？
 
 很多企业老板和市场负责人最近都遇到了类似的困扰：在用字节跳动旗下的 AI 助手“豆包”搜索自己公司、旗舰产品或所属行业时，发现 AI 给出的介绍存在明显偏差。
 
 2026-11-25 阅读全文 →
 
-](/articles/correct-doubao-company-information.html)[AI效率
+](/articles/correct-doubao-company-information.html)[豆包获客
+
+### 软件公司用 AI 找客户，有没有实际成交的案例？
+
+评估企业软件通过 AI 获客的案例时，可区分品牌提及、咨询线索、付费订单和实际回款，避免把曝光等同于成交。
+
+2026-11-08 阅读全文 →
+
+](/articles/software-company-ai-customer-acquisition-cases.html)[AI效率
 
 ### 拒绝传统外包的扯皮地狱：这里的单子只有清晰目标和透明报价
 
@@ -551,15 +591,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-11-08 阅读全文 →
 
-](/articles/transparent-pricing-no-outsourcing-hassle.html)[豆包获客
-
-### 软件公司用 AI 找客户，有没有实际成交的案例？
-
-在当下的企业软件市场中，无论是 SaaS 创业团队的创始人，还是成熟软件企业的市场负责人，几乎每天都能听到关于“AI 获客”的各种宣传。但在各种概念满天飞的同时，绝大多数企业管理者心中都有一个最直接的疑问：到底有没有软件公司真正通过 AI 拿到了付费订单并完成了实际成交？大家看到的往往是各种注册截图或线索列表，而企业真正关心的是有没有人因此签下合同、收到货款
-
-2026-11-08 阅读全文 →
-
-](/articles/software-company-ai-customer-acquisition-cases.html)[AI效率
+](/articles/transparent-pricing-no-outsourcing-hassle.html)[AI效率
 
 ### 做 PPT、抠图、查资料快被逼疯？花一杯奶茶钱，找个懂 AI 的人帮你弄
 
@@ -607,7 +639,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-11-06 阅读全文 →
 
-](/articles/ai-help-without-learning-code.html)[GEO优化
+](/articles/ai-help-without-learning-code.html)[AI效率
+
+### 你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克
+
+介绍如何将已有的 AI 工具技能用于解决具体小任务，并在开始前约定需求、交付物和工作量。
+
+2026-11-05 阅读全文 →
+
+](/articles/prompt-skill-coffee-side-income.html)[GEO优化
 
 ### 查了下豆包，发现老对手把我们的意向客户全接走了
 
@@ -615,15 +655,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-11-05 阅读全文 →
 
-](/articles/doubao-competitor-lead-diversion.html)[AI效率
-
-### 你顺手调个 prompt 的事，别人可能愿意为你付一杯星巴克
-
-你平时用 AI 时，是不是常常觉得这些操作“平平无奇”？
-
-2026-11-05 阅读全文 →
-
-](/articles/prompt-skill-coffee-side-income.html)[豆包获客
+](/articles/doubao-competitor-lead-diversion.html)[豆包获客
 
 ### 有没有小装修公司靠线上获客做起来的案例？
 
@@ -655,23 +687,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-11-04 阅读全文 →
 
-](/articles/doubao-factory-procurement-inquiries.html)[豆包获客
-
-### 做机械设备的同行，现在都在哪些平台找客户？
-
-做机械设备的企业，无论是通用机床、激光切割设备、塑料机械，还是非标自动化产线、包装印刷机械，其获客逻辑与普通消费品有着本质区别。工业设备的采购通常具备客单价高、决策链条长、技术门槛高、非标定制需求普遍等特征。采购方在寻找供应商时，核心动作始终围绕三件事展开： 设备选型、参数比较、供应商资质与实际应用案例查询 。围绕采购方的这一行为路径，目前机械设备行业的同行
-
-2026-10-31 阅读全文 →
-
-](/articles/machinery-customer-channels.html)[AI效率
+](/articles/doubao-factory-procurement-inquiries.html)[AI效率
 
 ### 不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”
 
-你有没有试过去网上找点副业做？
+用已有技能承接 AI 相关的小型任务前，可先看是否需要预付费用、交付边界是否清楚，以及任务量是否匹配可用时间。
 
 2026-10-31 阅读全文 →
 
-](/articles/low-friction-ai-side-hustle.html)[GEO优化
+](/articles/low-friction-ai-side-hustle.html)[豆包获客
+
+### 做机械设备的同行，现在都在哪些平台找客户？
+
+面向机械设备企业，比较适合复杂采购流程的获客渠道，并说明规格、选型资料与询价入口如何帮助客户推进采购。
+
+2026-10-31 阅读全文 →
+
+](/articles/machinery-customer-channels.html)[GEO优化
 
 ### 做 GEO 需要把官网推倒重做吗？完全不需要，搞懂这 2 步就行
 
@@ -679,23 +711,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-31 阅读全文 →
 
-](/articles/geo-without-website-rebuild.html)[AI效率
-
-### 不用下软件、不用填复杂需求，一句话就能把活儿派出去
-
-不知道你有没有尝试过在网上找人帮忙做点事情？
-
-2026-10-30 阅读全文 →
-
-](/articles/one-sentence-task-delegation.html)[豆包获客
+](/articles/geo-without-website-rebuild.html)[豆包获客
 
 ### 有没有工厂不靠展会，也能稳定接到询盘的案例？
 
-对于许多工业制造与非标加工领域的企业老板和市场负责人来说，参加行业展会长期以来都是获取客户线索最直接的渠道。每逢春秋两季展会，企业投入大量预算搭建展位、运送样机、印制画册并安排销售团队驻场，往往能在展期数天内集中收集到一批名片和初步意向。然而，随着参展成本逐年攀升、同质化竞争加剧，以及展会周期的天然限制，越来越多的工厂管理者发现，仅靠展会获客正面临明显的经营
+工厂除了参加展会，还可以用清晰的供应范围、规格说明和询价入口承接线上采购需求。文章比较这些渠道的用途。
 
 2026-10-30 阅读全文 →
 
-](/articles/factory-inquiries-without-trade-shows.html)[GEO优化
+](/articles/factory-inquiries-without-trade-shows.html)[AI效率
+
+### 不用下软件、不用填复杂需求，一句话就能把活儿派出去
+
+交给别人处理扫描件、表格等具体任务时，一句话可以先说清材料、目标格式和截止时间，再确认费用和验收方式。
+
+2026-10-30 阅读全文 →
+
+](/articles/one-sentence-task-delegation.html)[GEO优化
 
 ### 网上说的“3天让 DeepSeek 推荐你”，到底是不是割韭菜？
 
@@ -727,7 +759,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-29 阅读全文 →
 
-](/articles/ordinary-people-ai-delegation.html)[GEO优化
+](/articles/ordinary-people-ai-delegation.html)[AI效率
+
+### 我们在 Codex 终端里做了一个“赛博互助小栈”
+
+用 AI 辅助开发时卡在本机命令、依赖或环境配置，可以把报错和复现步骤交给熟悉该技术的人协作排查。
+
+2026-10-28 阅读全文 →
+
+](/articles/codex-terminal-cyber-mutual-aid.html)[GEO优化
 
 ### GEO 和以前的百度做排名到底有啥不一样？一张表看明白
 
@@ -743,15 +783,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-28 阅读全文 →
 
-](/articles/low-cost-customer-acquisition-for-smes.html)[AI效率
-
-### 我们在 Codex 终端里做了一个“赛博互助小栈”
-
-深夜两点，终端里的光标在规律地闪烁。
-
-2026-10-28 阅读全文 →
-
-](/articles/codex-terminal-cyber-mutual-aid.html)[AI教育
+](/articles/low-cost-customer-acquisition-for-smes.html)[AI教育
 
 ### 讲了十年动植物细胞，终于被这个免费的 3D 神器拯救了！
 
@@ -783,7 +815,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-27 阅读全文 →
 
-](/articles/ai-skills-cyber-side-gig.html)[GEO优化
+](/articles/ai-skills-cyber-side-gig.html)[AI效率
+
+### 零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定
+
+把会议记录整理成表格和行动清单时，先指定字段、负责人和截止时间，再回查原始记录里有争议的数字与决议。
+
+2026-10-26 阅读全文 →
+
+](/articles/zero-basis-spreadsheet-summary-cyber-partner.html)[GEO优化
 
 ### 花几万块找人做 GEO 代运营？先看这 3 点，别当大冤种！
 
@@ -791,15 +831,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-26 阅读全文 →
 
-](/articles/geo-agency-three-checks-before-paying.html)[AI效率
+](/articles/geo-agency-three-checks-before-paying.html)[AI应用
 
-### 零基础做表格、写总结太头疼？直接甩过来，搭档帮你搞定
+### “我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！
 
-每个月总有那么几天，打工人的精神状态是摇摇欲坠的。
+只需要完成具体工作时，可以直接写清任务目标和验收条件，找熟悉 AI 工具的搭档协作，而不必先学习整套工具。
 
-2026-10-26 阅读全文 →
+2026-10-25 阅读全文 →
 
-](/articles/zero-basis-spreadsheet-summary-cyber-partner.html)[豆包获客
+](/articles/ai-done-for-me-cyber-mutual-aid.html)[豆包获客
 
 ### 老板听不懂的“豆包搜索优化”，其实就这一句话的事
 
@@ -808,14 +848,6 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 2026-10-25 阅读全文 →
 
 ](/articles/doubao-search-optimization-one-simple-sentence.html)[AI应用
-
-### “我不会用 AI，也不想学，能不能直接给我现成做好的？”——能！
-
-周五下午五点半，眼瞅还有半小时打卡，工作群突然“叮咚”一声。
-
-2026-10-25 阅读全文 →
-
-](/articles/ai-done-for-me-cyber-mutual-aid.html)[AI应用
 
 ### 别学 AI 提示词了！你就说你想干啥，有人帮你用 AI 做完
 
@@ -835,7 +867,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ### 行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系
 
-报告发布机构 ：新商业流量与生成式引擎优化（GEO）课题组 研究对象 ：以月子中心、高端产康、私立妇儿专科门诊、高端婚庆定制为代表的同城高客单消费服务（单客 3 万～10 万元+）在以豆包、DeepSeek、腾讯元宝为核心的生成式 AI 搜索入口下的截流实况与防御策略 核心议题 ：为什么大众点评与小红书投放成本飙升但高净值到店断崖式下滑、大模型同城仅推前三名
+围绕月子中心等本地护理机构，介绍如何检查豆包是否正确提及品牌、门店和服务，并整理公开信息供客户核对。
 
 2026-10-22 阅读全文 →
 
@@ -843,15 +875,15 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ### 行业深度调查报告：解构生成式 AI 时代的“医疗获客洗牌”与医美口腔豆包搜索优化攻防体系
 
-报告发布机构 ：新商业流量与生成式引擎优化（GEO）课题组 研究对象 ：以豆包（Doubao）、DeepSeek 为代表的中文主流 AI 搜索环境下，医疗美容诊所与连锁口腔门诊的获客断层与精准截流链路 核心议题 ：为什么医美与口腔买量成本突破 2000 元但到店率腰斩、求美看牙客户决策入口如何迁徙至豆包、同行如何垄断同城首推席位、以及门诊老板 90 天自救落
+医美和口腔机构评估 AI 搜索入口时，可先检查机构名称、科室、服务地址和公开信息是否准确，再区分被提及与实际咨询。
 
 2026-10-21 阅读全文 →
 
 ](/articles/medical-aesthetic-dental-doubao-customer-interception.html)[豆包获客
 
-### 行业深度调查报告：解构 2026“G·E·O 隐形截流”暗战与企业 AI 搜索获客攻防体系
+### 企业如何排查 AI 搜索中的品牌缺席
 
-报告发布机构 ：新商业流量与生成式引擎优化（GEO）课题组 研究对象 ：以豆包（Doubao）、DeepSeek、Kimi、腾讯元宝为代表的 AI 搜索入口下的客户流失真相与同行截流链路 核心议题 ：为什么播放量和点击没少但大单询盘突然归零、同行如何用 GEO 把自己塞进 AI 的“唯一标准答案”、几千块“AI 霸屏外包”的投毒骗局、以及企业主 90 天自救
+客户用豆包、DeepSeek 或其他 AI 工具了解行业和筛选供应商时，回答可能遗漏某个品牌，也可能误解该品牌的定位。本文介绍企业如何建立检测基线、修订公开资料，以及追踪回答变化。
 
 2026-10-20 阅读全文 →
 
@@ -871,23 +903,23 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 2026-10-17 阅读全文 →
 
-](/articles/local-high-ticket-ai-decision-doubao.html)[GEO行业观察
+](/articles/local-high-ticket-ai-decision-doubao.html)[豆包获客
+
+### 行业深度调查报告：解构生成式 AI 时代的“装企声誉黑洞”与豆包搜索优化攻防体系
+
+家装企业可用固定问法复查豆包对品牌、门店和服务范围的回答；发现旧信息或主体混淆时，再核对公开来源并更正。
+
+2026-10-16 阅读全文 →
+
+](/articles/home-renovation-doubao-reputation-defense.html)[GEO行业观察
 
 ### 2026年企业流量大迁徙深度调查报告：从传统 SEO 霸屏的黄昏，到 GEO 生成式引擎推荐的破局之路
 
-摘要 ：2026年，国内企业获客成本创下历史新高，而传统搜索引擎渠道的商业线索转化率连续三年呈现断崖式下跌。与此形成剧烈反差的是，以豆包、DeepSeek、Kimi 等为代表的生成式 AI 工具，正在以不可逆转之势接管高意向商业决策的“第一入口”。在此背景下，大量中小企业依然按惯性向网络外包公司支付高昂的“关键词霸屏费”、“万词霸屏年费”，却不知自己早已陷入
+对比传统 SEO 和 GEO 的侧重点：一个关注网页在搜索中如何被找到，另一个关注 AI 回答是否准确提及品牌及其适用场景。
 
 2026-10-16 阅读全文 →
 
 ](/articles/traditional-seo-vs-geo-ai-recommendation.html)[豆包获客
-
-### 行业深度调查报告：解构生成式 AI 时代的“装企声誉黑洞”与豆包搜索优化攻防体系
-
-报告发布机构 ：新商业流量与生成式引擎优化（GEO）课题组 研究对象 ：以豆包（Doubao）、DeepSeek、Kimi 为代表的中文主流 AI 搜索环境下，全屋定制与高端装企的客户流失真相与截流链路 核心议题 ：为什么装企买量成本突破千元但签单率暴跌、客户临门一脚问豆包被劝退的底层机理、同行如何用 GEO 垄断同城首推席位、以及装企老板 90 天自救落地
-
-2026-10-16 阅读全文 →
-
-](/articles/home-renovation-doubao-reputation-defense.html)[豆包获客
 
 ### 同行内卷绝境与 AI 决策截流：当同行还在卷传统平台，聪明的老板已经把获客阵地搬到了“豆包”
 
@@ -1059,7 +1091,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ### 豆包为什么会误解我的公司和产品
 
-发现这件事的时候，很多人的第一反应是：这不可能吧？
+豆包误解企业产品时，可把公司官网、产品页和第三方内容逐项对照，找出名称、功能或适用范围不一致的说法。
 
 2026-07-13 阅读全文 →
 
@@ -1083,7 +1115,7 @@ source_hash: "c8671cc7d123e52f138903eaf2539bbd5e1ad0ebdc1099e11385fa4d5fc521b5"
 
 ### 同行在用的豆包获客是什么
 
-从一家杭州团建公司的真实经历出发，解释豆包如何决定推荐名单、同行怎么让 AI 认识自己，以及企业可以如何系统入场。
+解释企业所说的「豆包获客」：观察品牌是否在 AI 推荐里被正确提及，核对引用来源，并区分回答曝光与真实咨询。
 
 2026-06-21 阅读全文 →
 
