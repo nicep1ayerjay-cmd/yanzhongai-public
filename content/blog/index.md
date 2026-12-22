@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-21"
-source_hash: "7b8640f25d0116bc24b1d739612c4102e92e6bab9c4ea99b687b063d4b65dcc4"
+lastmod: "2026-12-22"
+source_hash: "166fc268fb7068796c57ac448e6ee1796742f5473656a1f7913c196a9a6f1469"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -39,7 +39,15 @@ source_hash: "7b8640f25d0116bc24b1d739612c4102e92e6bab9c4ea99b687b063d4b65dcc4"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO合规
+[GEO行业观察
+
+### DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代
+
+市面上充斥着各种玄学打法：有人疯狂堆砌关键词，有人用 AI 批量生成几千篇同质化软文铺满全网，还有人把“塞进几句隐藏提示词”包装成高价秘籍。
+
+2026-12-22 阅读全文 →
+
+](/articles/deepseek-search-authority-rerank-score.html)[GEO合规
 
 ### 全国首个市场监管 GEO 合规指引落地：不是行业入冬，而是正规军正式拿证
 

@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 2991,
+  "fileCount": 2992,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-21",
-      "sourceHash": "7b8640f25d0116bc24b1d739612c4102e92e6bab9c4ea99b687b063d4b65dcc4"
+      "lastmod": "2026-12-22",
+      "sourceHash": "166fc268fb7068796c57ac448e6ee1796742f5473656a1f7913c196a9a6f1469"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -22858,6 +22858,14 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/deepseek-search-authority-rerank-score.html",
+      "path": "content/blog/articles/deepseek-search-authority-rerank-score.md",
+      "type": "blog-article",
+      "title": "DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代",
+      "lastmod": "2026-12-22",
+      "sourceHash": "77be95644c56128b67c01f6063f4d9eec616c5a110978052529ec2918f32a4cb"
     },
     {
       "url": "https://www.yanzhongai.com/articles/shanghai-market-regulation-geo-compliance-guideline-2026.html",
