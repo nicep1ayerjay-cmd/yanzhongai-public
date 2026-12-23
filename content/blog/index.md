@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-22"
-source_hash: "166fc268fb7068796c57ac448e6ee1796742f5473656a1f7913c196a9a6f1469"
+lastmod: "2026-12-23"
+source_hash: "e4f83bd8560e4ef54481771aa0fb5c7d8e5e7f6118efcf7d5dfa66f1a0f8d3cd"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -40,6 +40,14 @@ source_hash: "166fc268fb7068796c57ac448e6ee1796742f5473656a1f7913c196a9a6f1469"
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
 [GEO行业观察
+
+### 智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了
+
+就在这几天，海内外 AI 圈接连发生的两件事，彻底撕开了过去两年“AI 普惠平权”的温情面纱—— 智能体还没有在中小企业普及，顶层算力与前沿模型，就已经先一步完成了分级封门。
+
+2026-12-23 阅读全文 →
+
+](/articles/ai-frontier-access-tiers.html)[GEO行业观察
 
 ### DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代
 

@@ -1,6 +1,6 @@
 # 言中 AI 公开内容目录
 
-共 2992 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
+共 2993 个公开页面 Markdown 镜像。正式网页与最终版本以 [https://www.yanzhongai.com](https://www.yanzhongai.com/) 为准。
 
 ## 博客入口
 
@@ -23,6 +23,7 @@
 - [国内外大模型的 GEO 内容要怎么布局？](content/blog/articles/ai-models-geo-layout.md) · [正式网页](https://www.yanzhongai.com/articles/ai-models-geo-layout.html)
 - [言中的 GEO 优化工作台有哪些功能？](content/blog/articles/yanzhong-geo-workbench-features.md) · [正式网页](https://www.yanzhongai.com/articles/yanzhong-geo-workbench-features.html)
 - [怎样写 GEO 文案才能被 AI 引用？](content/blog/articles/how-to-write-geo-copy.md) · [正式网页](https://www.yanzhongai.com/articles/how-to-write-geo-copy.html)
+- [智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了](content/blog/articles/ai-frontier-access-tiers.md) · [正式网页](https://www.yanzhongai.com/articles/ai-frontier-access-tiers.html)
 - [DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代](content/blog/articles/deepseek-search-authority-rerank-score.md) · [正式网页](https://www.yanzhongai.com/articles/deepseek-search-authority-rerank-score.html)
 - [全国首个市场监管 GEO 合规指引落地：不是行业入冬，而是正规军正式拿证](content/blog/articles/shanghai-market-regulation-geo-compliance-guideline-2026.md) · [正式网页](https://www.yanzhongai.com/articles/shanghai-market-regulation-geo-compliance-guideline-2026.html)
 - [博客园被罚 100 万：GEO 不能靠作假，做好内容才是长久、健康之道](content/blog/articles/cnblogs-fined-1m-geo-compliance-content.md) · [正式网页](https://www.yanzhongai.com/articles/cnblogs-fined-1m-geo-compliance-content.html)

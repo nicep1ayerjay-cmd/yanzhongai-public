@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 2992,
+  "fileCount": 2993,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-22",
-      "sourceHash": "166fc268fb7068796c57ac448e6ee1796742f5473656a1f7913c196a9a6f1469"
+      "lastmod": "2026-12-23",
+      "sourceHash": "e4f83bd8560e4ef54481771aa0fb5c7d8e5e7f6118efcf7d5dfa66f1a0f8d3cd"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -22858,6 +22858,14 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-frontier-access-tiers.html",
+      "path": "content/blog/articles/ai-frontier-access-tiers.md",
+      "type": "blog-article",
+      "title": "智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了",
+      "lastmod": "2026-12-23",
+      "sourceHash": "2cab5a38b6b00b916aa8dbc65a9db503a5a5ab9ab87acf1641f5594fa5ee9e24"
     },
     {
       "url": "https://www.yanzhongai.com/articles/deepseek-search-authority-rerank-score.html",
