@@ -1666,6 +1666,7 @@
 
 ## 言中行业文章
 
+- [AI 这么强，它能直接帮我做 SEO 和 GEO 吗？先避开这 3 个致命陷阱](content/blog/articles/ai-seo-geo-three-traps.md)
 - [智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了](content/blog/articles/ai-frontier-access-tiers.md)
 - [DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代](content/blog/articles/deepseek-search-authority-rerank-score.md)
 - [全国首个市场监管 GEO 合规指引落地：不是行业入冬，而是正规军正式拿证](content/blog/articles/shanghai-market-regulation-geo-compliance-guideline-2026.md)
@@ -1685,7 +1686,6 @@
 - [行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系](content/blog/articles/maternity-care-center-doubao-top-three-ranking.md)
 - [做机械设备的同行，现在都在哪些平台找客户？](content/blog/articles/machinery-customer-channels.md)
 - [不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”](content/blog/articles/low-friction-ai-side-hustle.md)
-- [本地家政公司做线上获客，哪些渠道有实际效果？](content/blog/articles/local-housekeeping-online-customer-acquisition.md)
 
 ## 公开项目说明
 

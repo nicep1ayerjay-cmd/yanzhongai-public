@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-23"
-source_hash: "e4f83bd8560e4ef54481771aa0fb5c7d8e5e7f6118efcf7d5dfa66f1a0f8d3cd"
+lastmod: "2026-12-24"
+source_hash: "c306771079bfa967137fbe007dfacfb78addd8d1eb8680a6f06c8d11bef2ae01"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -39,7 +39,15 @@ source_hash: "e4f83bd8560e4ef54481771aa0fb5c7d8e5e7f6118efcf7d5dfa66f1a0f8d3cd"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO行业观察
+[GEO优化
+
+### AI 这么强，它能直接帮我做 SEO 和 GEO 吗？先避开这 3 个致命陷阱
+
+直接给结论： 理论上可行，但如果你真敢把全盘交给 AI，大概率会踩进三个极其隐蔽的深坑——轻则白花几个月预算颗粒无收，重则直接把品牌的线上信源信用打穿。
+
+2026-12-24 阅读全文 →
+
+](/articles/ai-seo-geo-three-traps.html)[GEO行业观察
 
 ### 智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了
 

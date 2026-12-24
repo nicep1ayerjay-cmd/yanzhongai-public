@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 2993,
+  "fileCount": 2994,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-23",
-      "sourceHash": "e4f83bd8560e4ef54481771aa0fb5c7d8e5e7f6118efcf7d5dfa66f1a0f8d3cd"
+      "lastmod": "2026-12-24",
+      "sourceHash": "c306771079bfa967137fbe007dfacfb78addd8d1eb8680a6f06c8d11bef2ae01"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -22858,6 +22858,14 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/ai-seo-geo-three-traps.html",
+      "path": "content/blog/articles/ai-seo-geo-three-traps.md",
+      "type": "blog-article",
+      "title": "AI 这么强，它能直接帮我做 SEO 和 GEO 吗？先避开这 3 个致命陷阱",
+      "lastmod": "2026-12-24",
+      "sourceHash": "43ef3fd7414e1e15e93e56e8586128a976267c59792db7d273a9b4ec5dfbad47"
     },
     {
       "url": "https://www.yanzhongai.com/articles/ai-frontier-access-tiers.html",
