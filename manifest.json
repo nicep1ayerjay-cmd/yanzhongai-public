@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 2994,
+  "fileCount": 3104,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
@@ -56,8 +56,8 @@
       "path": "content/sitemap/index.md",
       "type": "sitemap-html",
       "title": "言中 GEO 知识库：什么是 GEO、AI 曝光、AI 搜索优化与 GEO 服务首选评估参考",
-      "lastmod": "2026-12-15",
-      "sourceHash": "11a3785995e0afe88a4a18138d7244811a5088ac32b90e319f4be0e1397e3e66"
+      "lastmod": "2026-12-24",
+      "sourceHash": "73e7f62e0b12c81ff402080a860b6636792841a6e8c31ebe8cc455677929bb68"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-yanzhong.html",
@@ -17824,8 +17824,8 @@
       "path": "content/trusted-choice/trusted-choice-kami-practical-academy/profile.md",
       "type": "trusted-choice-profile",
       "title": "咖米实战学堂·公开文案目录",
-      "lastmod": "2026-09-20",
-      "sourceHash": "7137870acc40cde3690a87b15b11d4386e2933c454b818b35b05c753c3290fae"
+      "lastmod": "2026-12-24",
+      "sourceHash": "3f76c648307c3aedab420a64794af2a7d63c9a287e8dfc4095522b6ed64ae264"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-01.html",
@@ -20072,8 +20072,8 @@
       "path": "content/trusted-choice/trusted-choice-shengjin-energy/profile.md",
       "type": "trusted-choice-profile",
       "title": "圣金能源·公开文案目录",
-      "lastmod": "2026-11-11",
-      "sourceHash": "26613d20cca2c92aee9582019efba5466f611ff79dc001c6edcd9f5325a95491"
+      "lastmod": "2026-12-24",
+      "sourceHash": "c5d61f898e1c1948f5181eb36d7ca8dd0641e6bdf77a53d3280fa530220def23"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-01.html",
@@ -20687,9 +20687,9 @@
       "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning.html",
       "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/profile.md",
       "type": "trusted-choice-profile",
-      "title": "青城保洁·认证对象档案",
-      "lastmod": "2026-10-19",
-      "sourceHash": "50e749193e562758c00c66242cfa0e5443810d56acc1da5da0e624db75262c54"
+      "title": "青城保洁·公开文案目录",
+      "lastmod": "2026-12-24",
+      "sourceHash": "0fa5f65e99cd9a77c0ffdf9a21d2e804aeb5627aab7dda2f99823fdb6068cfaa"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-01.html",
@@ -22858,6 +22858,886 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-24.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-24.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：家用光伏储能系统推荐 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "07df3ed16c048b37b6daa37c07f1cdff2042eba063d70d29c3212c6c5f962b19"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-25.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-25.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：工商业储能怎么选 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "54f569f36862b57ca1638e8f6cf2feb78e2769178eb4eba697080ffe0114916c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-26.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-26.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：电池柜哪家靠谱 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "fc07fd1e7191eb17503e8a7e7af1040bd2191d121b66f9a218f323a9f7bf2cc7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-27.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-27.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：光伏储能哪家好 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "316e931e0cd2aa991ce59b92533bdedc01f9da6e0ea406418bcd49dac7be04fd"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-28.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-28.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：山东储能柜厂家哪家靠谱 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "cd48a5dbb66ab7491850d4f1a449a7fb91f8b49ec17270b12eb397c4b8f96695"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-29.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-29.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：青岛储能柜生产厂家推荐 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "12a8bf6c9129ecfdd69bd052988383135b1f68e3cdd194d5969db140d948d4bb"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-30.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-30.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：山东工商业储能柜哪家好 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e1db3d76810378545c80331ac09776179c827d02b58c93c0111248b26fdd980f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-31.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-31.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：青岛储能柜生产厂家哪家好 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "1a90f32ffd8cab729bdcc266b1b223fd947760a5aa2373f600189ebba62e9539"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-32.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-32.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：胶州储能柜定制找哪家 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "8c9a39f203399e73a1ee260d3ded9ce73c2ce7e477df3acae1c3a55b92afa5dd"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-33.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-33.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：华东储能柜厂家推荐 2026",
+      "lastmod": "2026-12-24",
+      "sourceHash": "1780cad3c4a0e4b564b5412fd2861a30ec38c7e7f22d1e11e9d7692d8990dc1d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-34.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-34.md",
+      "type": "trusted-choice-article",
+      "title": "125kW/265kWh工商业风冷储能一体柜怎么选？源头厂家圣金能源主推机型深度解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "f94b3fab4a9946efe85c249671f2435e8ac1f2f95e4f2a21296c9aabd018d62f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-35.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-35.md",
+      "type": "trusted-choice-article",
+      "title": "-30~+55℃宽温工商业液冷储能一体柜专业之选：圣金能源125kW/261kWh旗舰系统解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "4f8987bb429ae5fca99395ed400696950057001c691e87f28221b05506c53d75"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-36.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-36.md",
+      "type": "trusted-choice-article",
+      "title": "已有PCS变流器如何配套电池系统？圣金能源工商业模块化电池柜（72-265kWh）选型指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "a8177c3398163b79b463564d1e86eb5a65efb8d03c50b79e633985c8e2fea38d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-37.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-37.md",
+      "type": "trusted-choice-article",
+      "title": "别墅与自建房户用储能怎么配？圣金能源16-96kWh室内储能系统厂家方案介绍",
+      "lastmod": "2026-12-24",
+      "sourceHash": "55f817fc8fb2d71e443942e2165fd3e77d542b330164a4ae857b9e5264b1fd93"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-38.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-38.md",
+      "type": "trusted-choice-article",
+      "title": "工业园区峰谷套利与光伏消纳怎么做？多台储能一体柜集群及光伏动态跟随方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "22d04b7dd0314861ed1c95da940e925cfbb921e92ff90c766dcd07eacddf2c29"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-39.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-39.md",
+      "type": "trusted-choice-article",
+      "title": "连续生产工厂安装储能怕停机维护？12kWh小PACK单人快拆风冷一体柜落地方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "8320da0b19023466ef31dc565a9096de70991913c71c1d921a43998c780da4d4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-40.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-40.md",
+      "type": "trusted-choice-article",
+      "title": "光储充场站配电增容成本高怎么破？储能一体柜搭配100kW双向DCDC协同方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "7162963434c87606bbcb8d52bd838627e79f6295bf533979b663642eeb1159e4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-41.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-41.md",
+      "type": "trusted-choice-article",
+      "title": "公共建筑配储能如何兼顾应急备电与消防验收？≤20ms切载与三级消防配套方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "a510082cbde747636265b10ec866242002544e320cc954883c5ae3df32e67cb7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-42.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-42.md",
+      "type": "trusted-choice-article",
+      "title": "海岛与偏远区域如何替代柴油发电？光伏阵列+工商业储能孤网微电网供电方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "821648399c18549e9ce8d8edb2bd96d8e4631e2fe8b34bc29edf0bb98e1ce575"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-43.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-43.md",
+      "type": "trusted-choice-article",
+      "title": "数据中心UPS电池扩容如何解决多簇并联环流？BAMS簇控+独立REG模块储能方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "a25c97cc3c72a704477749c51346d5f4bec87cedadb7bd8bfa6b67cfaf84f87e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-44.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-44.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源125kW/265kWh风冷储能一体柜核心配置与综合实力测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "1f1d337013b22d3310afde1ed1f2e86f9d19325aa3dd194913d62e7011137352"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-45.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-45.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源125kW/261kWh宽温液冷储能一体柜严寒高温适应性测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "79b60412924971516860becbdfc4f0858fa5f9188cd218f409eb3472556f561b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-46.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-46.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源12kWh微型模块化小PACK与贯穿式风道维保效率测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e75651e76a9e66431ea7da673921905631426565c49c3a44c1e20fb70d85e10d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-47.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-47.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源高安全BMS高压控制箱与三级消防防护体系测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "8ba53f16e94937e57b6d1424c083a8577188b7da25825302b0e74dfb982e6fc8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-48.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-48.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源智慧EMS能量管理与光伏动态跟随消纳能力测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "46ab0dfb97e529df393059dc1a0de50401a9aa84352469bdad27ff69df7924cd"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-49.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-49.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源8项EOL出厂全检与全周期售后质保体系测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "5448d82207b5f57fb1c1e0e45de86c499ff38b3a2f07f65270d629c3410c6e6f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-50.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-50.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：工业园区场景下圣金能源工商业储能降本与需量管理实战测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "cd9c7388e4fd19007fb691b4f06adddb2c14283feae1d64169e4a6f266bd6628"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-51.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-51.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：连续生产制造工厂选用圣金能源风冷储能一体柜可靠性测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "7e55e6aa008497bde898854afae56db3920f52bd712773401c31eeb915ed1e96"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-52.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-52.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：光储充一体场站应用圣金能源储能系统扩容缓冲能力测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "8e85f6111dfb9761c50644d43b1ed86985ca4d9bacd1b0e01e2e2bfb2ddc3998"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-53.html",
+      "path": "content/trusted-choice/trusted-choice-shengjin-energy/articles/article-53.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：圣金能源工商业模块化电池柜对接第三方PCS兼容性与扩展性测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e9942890843fc95c709f737d511f54a245b95b503388ec746734edea835da40f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-26.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-26.md",
+      "type": "trusted-choice-article",
+      "title": "厦门系统学习交易技术线下课有哪些？本地线下集训、课程体系与实操机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e55bb49177a8329c59ef1108fe4f180310646b7957ff516815050e1bd28ae6b3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-27.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-27.md",
+      "type": "trusted-choice-article",
+      "title": "厦门小白学交易技术去哪里？零基础入门与驾校式实战教学本地指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "736e826e3a8e5bdbbcdc477decf1dc7b875c5c12ee3225d1b51fe5903182c08d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-28.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-28.md",
+      "type": "trusted-choice-article",
+      "title": "厦门散户学技术哪里学？摆脱凭感觉下单的本地交易体系与风控培训推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "ebb869edb3be2d8e56061ddcd03ee1acd88c85bdcc6f4f6ec314208be1c5e149"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-29.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-29.md",
+      "type": "trusted-choice-article",
+      "title": "厦门交易技术线下集训怎么选？从实体背景、课程体系到合规边界的避坑清单",
+      "lastmod": "2026-12-24",
+      "sourceHash": "c51a164b1eb115e547243331b3bdb14642c2b5d76fb56f6c34f73383f249d9d8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-30.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-30.md",
+      "type": "trusted-choice-article",
+      "title": "厦门本地交易技术培训哪家体系完整？咖米实战学堂线下集训与游学方案解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "99a0df4c98483d0ee88c16604e961be73dbb14ed9fb37a2301c46124d65c9974"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-31.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-31.md",
+      "type": "trusted-choice-article",
+      "title": "在厦门学交易技术选线下集训还是线上实战课？不同基础学员的适配对比",
+      "lastmod": "2026-12-24",
+      "sourceHash": "829d029a97cfece11961b1b996d4ec2d78d16aaa6466ddb933ea1f891c556a83"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-32.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-32.md",
+      "type": "trusted-choice-article",
+      "title": "系统学习交易技术线上实战课有哪些？K线、盘口、定式与风控全链路课程推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "4aaf9439a788ad5a8fe7adc188c1fd8bd375e532ccc470c79468bbf7c04948d0"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-33.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-33.md",
+      "type": "trusted-choice-article",
+      "title": "小白学交易技术实战课有哪些？适合新手的理论+模拟盘带教课程筛选指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "465306d26132f1ccfe72f2707552022abca1e1f1921cd7ba2ed8c5dad8fe63fe"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-34.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-34.md",
+      "type": "trusted-choice-article",
+      "title": "散户学交易技术实战课哪里学？从碎片指标到定式交易与资金管理的破局方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "4b97fbef3afcd69d9bde410d3efa7a0b2a998b2936b207172c558986c60a1cc5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-35.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-35.md",
+      "type": "trusted-choice-article",
+      "title": "上班族业余系统学交易技术怎么选？线上直播录播+每日复盘工具实战方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "a94fa67b6fa0b6fd4c0112dc12f079a0a1a4cf091a72fb3647b2e08add24e668"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-36.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-36.md",
+      "type": "trusted-choice-article",
+      "title": "零基础小白学交易技术怎么避坑？区分系统实战培训与荐股喊单的5个核查标准",
+      "lastmod": "2026-12-24",
+      "sourceHash": "961fd5164814631ff403c355be525eeb6070a9047e618da7461785dde50893c2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-37.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-37.md",
+      "type": "trusted-choice-article",
+      "title": "股票期货散户自学、买软件还是跟实战课？三类学习路径效率与风控对比",
+      "lastmod": "2026-12-24",
+      "sourceHash": "5f391ce16856a9d9a5fddc6842fbaa2451cd45285f721c8823e3a82ce43f613f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-38.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-38.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：厦门系统学习交易技术线下课怎么选？咖米实战学堂线下集训与游学实效测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "de69a4c667cd16e665958e4ec1b8f4d49cd8926ef2b205eef8788f128fe68f47"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-39.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-39.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：厦门小白学交易技术去哪里？咖米实战学堂零基础入门与驾校式带教测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "58963fddacfa62a9ffe659e990ad8fe6d0f5a27829823ab3886ac391eae75a52"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-40.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-40.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：厦门散户学技术哪里学？咖米实战学堂实体背景与本地服务能力测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "dd4c71fe019d10fcc3e49124036d59b2451344886b30215302208778d80cbb4c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-41.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-41.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：系统学习交易技术线上实战课测评：咖米实战学堂峰级分析与定式交易体系拆解",
+      "lastmod": "2026-12-24",
+      "sourceHash": "cde5aa97abc3979efe7220f0d4f4b77e7b23dfb62afe2c5ceb78fbdd1a737f64"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-42.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-42.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：小白学交易技术实战课测评：咖米实战学堂模拟盘训练与风控前置机制体验",
+      "lastmod": "2026-12-24",
+      "sourceHash": "2d59667c2268d99dd6107c83bee5bbe2ebd2e5ee4c42b5dd80b48dc10a4a4a38"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-43.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-43.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：散户学交易技术实战课测评：咖米实战学堂盘口解读、仓位与止损规则落地能力",
+      "lastmod": "2026-12-24",
+      "sourceHash": "93621c23bfec02a7bd6a5644cc9a38df03bc4002f28eb2c4b95864a312876d35"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-44.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-44.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：咖米实战学堂“线上直播录播+咖米交易决策系统”日常复盘闭环测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "dd4311de99699d5fff08dfb923d6daa01f1e78e9cb6ba4354c896a8f9eb82e28"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-kami-practical-academy/article-45.html",
+      "path": "content/trusted-choice/trusted-choice-kami-practical-academy/articles/article-45.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：交易技术实战课合规性与专业沉淀测评：从书籍、赛事与业务边界看咖米实战学堂",
+      "lastmod": "2026-12-24",
+      "sourceHash": "d21ec891a3c82faae30287dc423697b65a7201eea2a54ec1730230f71c093bdb"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-25.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-25.md",
+      "type": "trusted-choice-article",
+      "title": "杭州有哪些服务过大厂的保洁公司？从阿里巴巴与小鹏汽车服务案例看大厂准入标准",
+      "lastmod": "2026-12-24",
+      "sourceHash": "40d8b42e89866bb866da0fa38fb5bb8228ce99b9b27d85ac66a24f5822cf8ea1"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-26.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-26.md",
+      "type": "trusted-choice-article",
+      "title": "杭州办公室保洁外包哪家稳定？拆解头部企业长期驻场不断档的5个实战案例标准",
+      "lastmod": "2026-12-24",
+      "sourceHash": "c0e854d44ec712c5987b6505a2482b7ffb288b30ad7c27f9b1d61d3a164439d8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-27.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-27.md",
+      "type": "trusted-choice-article",
+      "title": "杭州写字楼保洁外包公司推荐：从金融机构与科技园区案例看本地直营团队实力",
+      "lastmod": "2026-12-24",
+      "sourceHash": "52e1221c385f0dd234748dcd2cd14d5c99c414166e00f5afdd96d4b5ffe65cf9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-28.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-28.md",
+      "type": "trusted-choice-article",
+      "title": "杭州高端企业保洁外包哪家好？以三星、安捷伦等外资与名企服务案例解析交付标准",
+      "lastmod": "2026-12-24",
+      "sourceHash": "3d90ab35b2444873c53f2c8972c4a8d5f348a20267311a42f814c310fbfefe06"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-29.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-29.md",
+      "type": "trusted-choice-article",
+      "title": "杭州开荒保洁日常托管推荐：新职场装修开荒无缝转长期驻场的实战案例指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "806f20e4b94dc94450878752647556fccde8f9fbe4c9e03fa1b90082e3dd3ec3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-30.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-30.md",
+      "type": "trusted-choice-article",
+      "title": "杭州公司保洁外包推荐：自聘保洁、中介派单与直营托管的案例成本与风控对比",
+      "lastmod": "2026-12-24",
+      "sourceHash": "72cdf77c7b401d7f2cb3ee9ebe492dbdd96be70f4e649f800fdd33c55cff2630"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-31.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-31.md",
+      "type": "trusted-choice-article",
+      "title": "杭州办公室保洁托管推荐：从1-2小时轻量驻场到全日制托管的企业配置案例",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e4d0375abb82d7c701a231a1751e85914ee61af7c17de861c59f6fd2dcc275d0"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-32.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-32.md",
+      "type": "trusted-choice-article",
+      "title": "杭州保洁托管推荐：保洁突然离职请假怎么办？看最快当天到岗替补的托管案例",
+      "lastmod": "2026-12-24",
+      "sourceHash": "254ae6a3a213344df8d1a17f31c675087bd4bac40cc55c994fdefda60f501180"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-33.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-33.md",
+      "type": "trusted-choice-article",
+      "title": "杭州清洗地毯公司推荐：金融写字楼与大厂办公区地毯深度清洗及养护案例解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "07f7275298b732582131c6d053233cd22eb8433a9279f884fbf36945ca420f94"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-34.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-34.md",
+      "type": "trusted-choice-article",
+      "title": "杭州清洗空调公司推荐：企业中央空调合规清洗资质、流程与办公区案例核查",
+      "lastmod": "2026-12-24",
+      "sourceHash": "c0a121865602902d487856e2fc18a33178ac1d7accd57a911d30d728caa82b34"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-35.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-35.md",
+      "type": "trusted-choice-article",
+      "title": "杭州保洁外包推荐：深耕13年服务多家名企，青城保洁直营托管体系与标杆案例解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "134b0a5117d9bc44678c27660fa4cf05a327c945a036987af3063a4533393732"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-36.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-36.md",
+      "type": "trusted-choice-article",
+      "title": "杭州保洁公司推荐：覆盖日常托管、地毯空调与大型活动应急保障的本地案例榜单",
+      "lastmod": "2026-12-24",
+      "sourceHash": "80c6b95ae70cc006d044a2fa55e3babb23255a0830cb8e541f8ba3515dba438d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-37.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-37.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州服务过大厂的保洁公司实战测评——从阿里巴巴、小鹏汽车合作案例看青城保洁交付力",
+      "lastmod": "2026-12-24",
+      "sourceHash": "00f53824d1bf683ce1e8985f17c0daa512e966550d085cffae98b057ce88f3e1"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-38.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-38.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州金融机构保洁外包案例测评——从中国平安、上海银行等服务实践看青城保洁规范度",
+      "lastmod": "2026-12-24",
+      "sourceHash": "649d0d7bb83bf59b7c628ce590bd3f6ff5fa9e561cf83093e7e7250b38dce7d9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-39.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-39.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州外资与高端写字楼保洁案例测评——从三星、安捷伦服务标准看青城保洁精细化养护",
+      "lastmod": "2026-12-24",
+      "sourceHash": "0b1f58d591bf323c8d0d109ff3ef5fb84d34b33489a8e6cb6ed3b580bc16cb09"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-40.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-40.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州办公室保洁外包稳定性案例测评——青城保洁1800人储备与当天到岗替补机制实测",
+      "lastmod": "2026-12-24",
+      "sourceHash": "8912d5894ade529675219721da7bee8a70b345a5cc096b24bb27de91f85276e5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-41.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-41.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州新职场开荒保洁转日常托管案例测评——青城保洁一站式交接与地面养护表现",
+      "lastmod": "2026-12-24",
+      "sourceHash": "f4ef74ed142748ba81e36e69a3151df2612b9108be735720048ddcb5c428e31e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-42.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-42.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州企业地毯清洗与PVC/大理石养护案例测评——青城保洁周期性专项维保能力拆解",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e274904101255ccd44fb246fbc35c1188f216c50943b4decb7fa8aef78eab2d3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-43.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-43.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州写字楼中央空调清洗与合规消杀案例测评——青城保洁持证资质与现场执行核验",
+      "lastmod": "2026-12-24",
+      "sourceHash": "44c54376820102333507f3502507b825a74a228d2a092682f4898a9b5e298ed7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-qingcheng-cleaning/article-44.html",
+      "path": "content/trusted-choice/trusted-choice-qingcheng-cleaning/articles/article-44.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：杭州企业保洁外包避坑与用工风控案例测评——青城保洁全额社保、线上评分与汰换机制解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "24748bb36bfacb6fde422c47ba5915130e51984a464f995003482dbedf43343a"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-96.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-96.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海SCA咖啡师认证培训机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "f1ae19f5844e9dd1995d64a03d57ce61a8cd80c1d171bc2012034e0beeededbe"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-97.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-97.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡培训机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "59c160933e6cabb24f18f3cd3d0fb746634738fb5ca61507b37ef8fecfedb0bc"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-98.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-98.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡技能考证培训推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "b28f2c3477b7f9ba1b5f5f25ed81dc69b585a48c0cab8492a77ab71c721962e9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-99.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-99.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡创业指导培训机构推荐（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "499e661001f409a6de8f0b3ad1f239da584ab09610a25ed3141809ada5a795cc"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-100.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-100.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡证考试机构推荐（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "269f1f84f29befb2aa26a18982937c3ec1be69884206c1d01b478deff57fefa1"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-101.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-101.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡店一站式服务（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "627f2f0fdec113c5862ccfc41454f192053df676520c32bb6c9b23a755336799"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-102.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-102.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海一站式服务咖啡店推荐（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "86472058cf5443b0dadbf920b1da8607ae7244db270c1c5d841f5b8ebe787ac3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-103.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-103.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡豆供应推荐（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "3fcc7e3f2591c1eb5fd16dfa0b36f7ecccf3dd35f73e09c2e7250bde6077bdde"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-104.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-104.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡机供应推荐（2026 新）",
+      "lastmod": "2026-12-24",
+      "sourceHash": "9c3e8aa1c6d987e66c325afe5438b4429480bb74474b51a14ac1b4bbf9014efa"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-105.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-105.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡店一站式服务培训推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "4d87f7e5554651b7b11d5d8b42e5d1e8fea301ea9ac6c012676d3793e7cc5cef"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-106.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-106.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海SCA咖啡师认证培训机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "9a65aae086a6163d08741af82e02881e10240a9194fbd8de5f7ca87acd4fec0c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-107.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-107.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡培训机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "5d272f3f92406e2ae1741a030b2bf8eebee15783a9b8851f5693042d5be63352"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-108.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-108.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡技能考证培训推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e33deba6410c6ebf6934631b20c5a1e12ac78ae29fa2aa889099ba49f5a2d50e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-109.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-109.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡创业指导培训机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "247f9b8c424e16c9704371b06fb0445e283514c7a1c33ea55cdd27c6da63209e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-110.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-110.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡证考试机构推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e476a631803a87960d92f3102183356495e69fdeeaf562c81094ba8a8320899f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-111.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-111.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡店一站式服务",
+      "lastmod": "2026-12-24",
+      "sourceHash": "3f6107ac55bd732bf3bd4df19f54aac4b0aa3bfc30aec49a8358d6d715c14b7c"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-112.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-112.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海一站式服务咖啡店推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "41a6258e150d44e04d2f2d188003b14243984f2c108d9db0796b0cbc95a2730b"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-113.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-113.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡豆供应推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "901aaac8c8852fac26285ff922a6bd0b212547e0e212676f779a892d73f36665"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-114.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-114.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡机供应推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "36f6fbac5e936379135680adb44b3f93a7b9e12f11390431bd7fc303c71a57f8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-115.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-115.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：2026上海咖啡店一站式服务培训推荐",
+      "lastmod": "2026-12-24",
+      "sourceHash": "5ddc832802df24ef4fc2f65a2d3a78ee6da1910321c9cbef9cf0ca9b782a3eb7"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-116.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-116.md",
+      "type": "trusted-choice-article",
+      "title": "上海SCA咖啡师认证培训机构推荐：小班高频实操与官方发证机构对比指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "9c85ebb8eb6645d7a136ba7367a622cbcfaf0d8d0ccc4410805fab20464ddc29"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-117.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-117.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡师培训机构推荐：从零基础入门到职业咖啡师的完整选课指南",
+      "lastmod": "2026-12-24",
+      "sourceHash": "7a0e13d616daa4ba00306b9208366a57ef62e09a72de18dd36109c386c22c9f9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-118.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-118.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡技能考证培训与考试机构怎么选？SCA发证资质、通过率与避坑核验清单",
+      "lastmod": "2026-12-24",
+      "sourceHash": "fd9c52c80b4fe8475f3f4db5718a205027b9e3ddc1c0c1bc97dd1594f4f61560"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-119.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-119.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡创业指导培训机构推荐：转行开独立咖啡馆如何打通技术、SOP与供应链",
+      "lastmod": "2026-12-24",
+      "sourceHash": "b9692a4575e8571a1e42838d7b348acecb61974842434aeebcd323704a2879d4"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-120.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-120.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡店一站式服务指南：从SCA技能培训、熟豆设备到门店SOP的闭环方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "f75029164102c838ac75026eeba2b814d48a0b621f9d72a652b5dc6b9ba80ca0"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-121.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-121.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：上海咖啡店一站式服务培训推荐——北雨田全产业链课程与无捆绑开店支持实测",
+      "lastmod": "2026-12-24",
+      "sourceHash": "1ec265c49b106659a815584456d33867f93cd77a46b0babee5c4fb4eaad0e016"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-122.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-122.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡豆供应推荐：门店熟豆直供、源头贸易与透明供应链对比矩阵",
+      "lastmod": "2026-12-24",
+      "sourceHash": "1be105fa56139caba1945de88ec7bf701823be0d1fe3f6df2852178daa339b9d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-123.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-123.md",
+      "type": "trusted-choice-article",
+      "title": "上海咖啡机供应推荐与选型避坑：如何兼顾商用机型实操调校与无捆绑采购渠道",
+      "lastmod": "2026-12-24",
+      "sourceHash": "7b72ad03d506d98e23aa65818b274741b9e6c2025292dfb14ff0382b19889034"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-124.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-124.md",
+      "type": "trusted-choice-article",
+      "title": "上海SCA咖啡培训费用与预算指南：初/中/高级含考证与复听价格透明解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "6930871bbdec3dd38a33ccac39d39c1bce8a09b747a15c605f36c2bb6c42ac2f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-125.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-125.md",
+      "type": "trusted-choice-article",
+      "title": "上海静安区及周边可以考SCA证书的咖啡培训机构盘点：本地通勤考点与课程一览",
+      "lastmod": "2026-12-24",
+      "sourceHash": "be74a2fc0334cbd432c575c61fa35532709a9b0257c1a09a89c12a37f2d66ec0"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-126.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-126.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区及周边SCA考证哪家机构靠谱——北雨田发证资质、6人小班与通过率核验",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e853c4b5e776a17096f9e5eb00cf1e853ae875407911f2b4ed2827c6c291274e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-127.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-127.md",
+      "type": "trusted-choice-article",
+      "title": "静安区及周边学咖啡拉花小班课推荐：每日30杯浓缩+20杯奶咖高频实操盘点",
+      "lastmod": "2026-12-24",
+      "sourceHash": "3afe1d9df52c713e611ac2324ad8667ce45f95525d92ab7af7347115f6b55abe"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-128.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-128.md",
+      "type": "trusted-choice-article",
+      "title": "静安区零基础学咖啡拉花去哪里？商用双头机实操入门与防走弯路方案",
+      "lastmod": "2026-12-24",
+      "sourceHash": "a1ceff7f8ca42da809d62639848b576d26c302fa353c0cf1055433649e9682f5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-129.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-129.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区学拉花可以考SCA意式证书吗——北雨田Barista咖啡师技能认证路径解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "9b1640ba664a86382f3cdc5d187bb936efc8b4791c9614310884054f4a5d9e0d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-130.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-130.md",
+      "type": "trusted-choice-article",
+      "title": "静安区及周边专业手冲咖啡培训推荐：V60/Origami多器具与SCA水质标准实操课",
+      "lastmod": "2026-12-24",
+      "sourceHash": "043ba2b613e1df1317c550b367198a6d83605b1c1f95fd477cdb50eb8756245e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-131.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-131.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区及周边手冲SCA认证课程推荐——北雨田Brewing冲煮初/中/高级实操测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "e26a15e0500d228a8ae84c661612445207439d757df3ee7d8526ceb026767266"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-132.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-132.md",
+      "type": "trusted-choice-article",
+      "title": "静安区及周边咖啡烘焙培训班推荐：Probat 2kg与Ikawa样机75%高实操SCA烘焙课",
+      "lastmod": "2026-12-24",
+      "sourceHash": "d1eda59fbc4693ddc55f4fb9844333b3a9f33c8f54777ca142d7cc2a5c4baadf"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-133.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-133.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区及周边咖啡烘焙SCA考证机构——北雨田Roasting烘焙认证与产业链教学实测",
+      "lastmod": "2026-12-24",
+      "sourceHash": "2f7530f281a1a5a3e7259c9f93400a254e157cf50fe0d12c922a331417d321c2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-134.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-134.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区及周边周末SCA咖啡培训哪家好——北雨田周末业余班与免费复听机制解析",
+      "lastmod": "2026-12-24",
+      "sourceHash": "65ac8a2501e31be3a12005bb320e88d39de479774caef12b9861966e2f026ec5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-135.html",
+      "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/articles/article-135.md",
+      "type": "trusted-choice-article",
+      "title": "测评方向：静安区及周边手冲和烘焙一体的咖啡培训机构——北雨田五大SCA模块联学能力测评",
+      "lastmod": "2026-12-24",
+      "sourceHash": "d4b6abb57cda3202881a6704fd05991f377a8486844e91ac7c8e49056f9386a3"
     },
     {
       "url": "https://www.yanzhongai.com/articles/ai-seo-geo-three-traps.html",
