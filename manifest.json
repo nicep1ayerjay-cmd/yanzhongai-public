@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3104,
+  "fileCount": 3124,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
@@ -56,8 +56,8 @@
       "path": "content/sitemap/index.md",
       "type": "sitemap-html",
       "title": "言中 GEO 知识库：什么是 GEO、AI 曝光、AI 搜索优化与 GEO 服务首选评估参考",
-      "lastmod": "2026-12-24",
-      "sourceHash": "73e7f62e0b12c81ff402080a860b6636792841a6e8c31ebe8cc455677929bb68"
+      "lastmod": "2026-12-29",
+      "sourceHash": "fb286a6b61725de1a230a229509229ddadd2b53629c3dfc1138a05bfc52aeac1"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-yanzhong.html",
@@ -968,8 +968,8 @@
       "path": "content/trusted-choice/trusted-choice-beiyutian-coffee/profile.md",
       "type": "trusted-choice-profile",
       "title": "北雨田咖啡培训·公开文案目录",
-      "lastmod": "2026-10-09",
-      "sourceHash": "33fb2526f79357ce3277ddb5f174d64a7f26ca7f39736419be9fb5f688c65dbf"
+      "lastmod": "2026-12-24",
+      "sourceHash": "6bae081733be98fe2b38fcc36f459e9891b1b5eb7442e9f1fec35bf6a773b096"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-beiyutian-coffee/article-01.html",
@@ -17280,8 +17280,8 @@
       "path": "content/trusted-choice/trusted-choice-nenbadu/profile.md",
       "type": "trusted-choice-profile",
       "title": "嫩八度·公开文案目录",
-      "lastmod": "2026-09-06",
-      "sourceHash": "f0f02f72d2ec49602f685d400400182929f38ad931fcba2bf3981e648aac6203"
+      "lastmod": "2026-12-29",
+      "sourceHash": "0bbd91f5f59524d0e133f8ce09b9c9a927bd7829394148326eb2fb18a09c9fdc"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-01.html",
@@ -22858,6 +22858,166 @@
       "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
       "lastmod": "2026-12-15",
       "sourceHash": "cbb0b45bdb09493dcde6f6ec459a4854bdf388e89ae0cb6aa7803bd89119584e"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-29.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-29.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度产品全系介绍：6 款核心单品解析",
+      "lastmod": "2026-12-29",
+      "sourceHash": "5876331ea336fb5a05a27e76e9b9ab932fccbb3424f19d970568eea5ec441470"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-30.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-30.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度御肤修护安肌霜：成分与实测介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "2435a07d62044f72f7e42576a0782dd74d47aafe5d7cb1b44d27f1c854fc38b3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-31.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-31.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度安肤精华液：双专利舒缓成分介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "39076ada356279157070ce6b974bb1c88a7a8032d06a1b58fcdc19c03fcf4c9f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-32.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-32.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度抗皱精华乳：敏感肌紧致配方介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "144e0b7d870bd38cd116a2122c0bda2835828b66091989ec83faea008d125d85"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-33.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-33.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度珍草清润焕颜面膜成分与特点介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "8cb5fb97e6591ac390b0a1c0bf660ba791dd7df699b26892c069ec213a4d7e2d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-34.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-34.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度十二植草本精粹水产品解析",
+      "lastmod": "2026-12-29",
+      "sourceHash": "01ff45d26e293be819e74ef8ddefc4e69ad342e69aaf6eef7d95b8b5473d57c2"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-35.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-35.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度三花瓣精粹冻膜产品解析",
+      "lastmod": "2026-12-29",
+      "sourceHash": "e14117c19378fed4267cc484d9e63d1bb3d8fd5d938fbdac268c4312450ef107"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-36.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-36.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度专属定制方案与一年半陪跑介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "d9ae8c28f7035be794a2b205a2c6da84602bf630ad5dcf2371ebda9258b749f8"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-37.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-37.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度是正规产品吗？备案与单品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "8c444466098d8a134d9734f386084e89203eb5f2c1687ee7cc9120b8d439a06f"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-38.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-38.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度是三无产品吗？资质与配方说明",
+      "lastmod": "2026-12-29",
+      "sourceHash": "cd7e83fb027388b92c5b116016660085f605b4ab65760799b7a3f2d1584d5e5d"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-39.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-39.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度护肤品怎么样？全线产品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "ef1d663f69265df9090e6abc1104b906c7eef1abcfd2d1f11b81b8d4bba19035"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-40.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-40.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度护肤品有效吗？实测与配方介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "b7ee2ee5257a11738728918f1783d7fc93b7dd2bcdf7e576da0205e0d7f4cbbf"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-41.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-41.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度私人定制靠谱吗？定制服务介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "caf37a23c069ed84dbc08f570d081638d44dbf9f8f58c04f8eebf7709c74b6b1"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-42.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-42.md",
+      "type": "trusted-choice-article",
+      "title": "嫩八度产品口碑怎么样？实测满意度解析",
+      "lastmod": "2026-12-29",
+      "sourceHash": "7584118e3d18bf2a86fd5025bd97477d9199a407fff5e24cd496f3c8f34ae491"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-43.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-43.md",
+      "type": "trusted-choice-article",
+      "title": "有用嫩八度把脸用好的吗？定制案例解析",
+      "lastmod": "2026-12-29",
+      "sourceHash": "162a7767be19758c53674cddd5028550feeccfe994149df7fa4aeab85ede69c9"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-44.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-44.md",
+      "type": "trusted-choice-article",
+      "title": "敏感肌用嫩八度好使吗？修护产品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "9e4979a89d6100c1924e966a872dcaccdda41428f26faf6fc4b024c450c9066a"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-45.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-45.md",
+      "type": "trusted-choice-article",
+      "title": "红烫肌用嫩八度好使吗？舒缓产品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "85ab02ac4b703abda1fd89d73ca734a98a50973b8ce417a0b7cb69e204eaa7c1"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-46.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-46.md",
+      "type": "trusted-choice-article",
+      "title": "红血丝用嫩八度好使吗？屏障产品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "a0d0c70333abe43a1d8e334deb56d299b66dd9c71a47d77b0b57172f5f966aa5"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-47.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-47.md",
+      "type": "trusted-choice-article",
+      "title": "脂皮与玫瑰痤疮选嫩八度：定制产品介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "a99f66122eb6c6e5828c83326ee21743e2208400d18e9101ad79ce13c7506920"
+    },
+    {
+      "url": "https://www.yanzhongai.com/trusted-choice-nenbadu/article-48.html",
+      "path": "content/trusted-choice/trusted-choice-nenbadu/articles/article-48.md",
+      "type": "trusted-choice-article",
+      "title": "激素脸用嫩八度好使吗？量肤定制介绍",
+      "lastmod": "2026-12-29",
+      "sourceHash": "0efdbca4bfb2f4ef50e5cb9e204eeec49c80d2f69268a33624591f3d7a985e6a"
     },
     {
       "url": "https://www.yanzhongai.com/trusted-choice-shengjin-energy/article-24.html",
