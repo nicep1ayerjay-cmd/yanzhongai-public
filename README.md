@@ -1666,6 +1666,7 @@
 
 ## 言中行业文章
 
+- [GEO 优化到底该按月（短期）做，还是按年（长期）做？](content/blog/articles/geo-monthly-vs-yearly-strategy.md)
 - [AI 这么强，它能直接帮我做 SEO 和 GEO 吗？先避开这 3 个致命陷阱](content/blog/articles/ai-seo-geo-three-traps.md)
 - [智能体还没普及，AI 已经开始分级：你还在犹豫转型，最前沿的模型已不给普通人用了](content/blog/articles/ai-frontier-access-tiers.md)
 - [DeepSeek 正式给信源定级：GEO 告别野路子，全面进入“明牌打分”时代](content/blog/articles/deepseek-search-authority-rerank-score.md)
@@ -1685,7 +1686,6 @@
 - [行业深度调查报告：解构生成式 AI 时代的“医疗获客洗牌”与医美口腔豆包搜索优化攻防体系](content/blog/articles/medical-aesthetic-dental-doubao-customer-interception.md)
 - [行业深度调查报告：解构 2026 同城高客单服务“AI 搜索排他卡位战”与豆包精准截流攻防体系](content/blog/articles/maternity-care-center-doubao-top-three-ranking.md)
 - [做机械设备的同行，现在都在哪些平台找客户？](content/blog/articles/machinery-customer-channels.md)
-- [不用交押金、不用写标书：程序员和打工人的极简“摸鱼副业”](content/blog/articles/low-friction-ai-side-hustle.md)
 
 ## 公开项目说明
 

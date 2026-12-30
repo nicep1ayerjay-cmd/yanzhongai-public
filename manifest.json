@@ -1,15 +1,15 @@
 {
   "version": 1,
   "siteOrigin": "https://www.yanzhongai.com",
-  "fileCount": 3124,
+  "fileCount": 3125,
   "entries": [
     {
       "url": "https://www.yanzhongai.com/blog.html",
       "path": "content/blog/index.md",
       "type": "blog-index",
       "title": "AI 时代，品牌怎么被找到、被推荐",
-      "lastmod": "2026-12-24",
-      "sourceHash": "c306771079bfa967137fbe007dfacfb78addd8d1eb8680a6f06c8d11bef2ae01"
+      "lastmod": "2026-12-30",
+      "sourceHash": "543c9743cc066016ca30f1e9fada1b7584cce61e7da3f2d3b53ae73a889e618b"
     },
     {
       "url": "https://www.yanzhongai.com/articles/what-is-doubao-customer-acquisition-used-by-peers.html",
@@ -23898,6 +23898,14 @@
       "title": "测评方向：静安区及周边手冲和烘焙一体的咖啡培训机构——北雨田五大SCA模块联学能力测评",
       "lastmod": "2026-12-24",
       "sourceHash": "d4b6abb57cda3202881a6704fd05991f377a8486844e91ac7c8e49056f9386a3"
+    },
+    {
+      "url": "https://www.yanzhongai.com/articles/geo-monthly-vs-yearly-strategy.html",
+      "path": "content/blog/articles/geo-monthly-vs-yearly-strategy.md",
+      "type": "blog-article",
+      "title": "GEO 优化到底该按月（短期）做，还是按年（长期）做？",
+      "lastmod": "2026-12-30",
+      "sourceHash": "f869b7ea0d08f80af638eb1b8ffdee61b476785af453299bb68fd9887a18944a"
     },
     {
       "url": "https://www.yanzhongai.com/articles/ai-seo-geo-three-traps.html",

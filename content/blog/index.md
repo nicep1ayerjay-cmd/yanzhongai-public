@@ -2,8 +2,8 @@
 title: "AI 时代，品牌怎么被找到、被推荐"
 canonical_url: "https://www.yanzhongai.com/blog.html"
 source_type: "blog-index"
-lastmod: "2026-12-24"
-source_hash: "c306771079bfa967137fbe007dfacfb78addd8d1eb8680a6f06c8d11bef2ae01"
+lastmod: "2026-12-30"
+source_hash: "543c9743cc066016ca30f1e9fada1b7584cce61e7da3f2d3b53ae73a889e618b"
 ---
 博客 · 豆包优化与 GEO 科普
 
@@ -39,7 +39,15 @@ source_hash: "c306771079bfa967137fbe007dfacfb78addd8d1eb8680a6f06c8d11bef2ae01"
 
 每篇针对一个真实问题，适合品牌主、运营和市场团队阅读。
 
-[GEO优化
+[GEO 指南
+
+### GEO 优化到底该按月（短期）做，还是按年（长期）做？
+
+听上去两边都有道理，老板夹在中间反而更懵了： 签年付，怕钱交完对方躺平、规则一变全打水漂；按月签，又怕忙活一两个月看不到水花、白交学费。
+
+2026-12-30 阅读全文 →
+
+](/articles/geo-monthly-vs-yearly-strategy.html)[GEO优化
 
 ### AI 这么强，它能直接帮我做 SEO 和 GEO 吗？先避开这 3 个致命陷阱
 
